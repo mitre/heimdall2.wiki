@@ -1,0 +1,67 @@
+## Files:
+All settings are contained within ``apps/backend/.env``.
+
+## Configuration:
+
+#### Heimdall is configured using environment variables. If you want to use a default value, delete the line.
+
+### Recommended:
+ - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
+ - ``DATABASE_HOST``: The host where your PostgreSQL instance is running (Defaults to ``127.0.0.1``)
+ - ``DATABASE_USERNAME``: Username to authenticate to the database (Defaults to ``postgres``)
+ - ``DATABASE_PASSWORD``: Password to authenticate to the database (Defaults to no password)>
+ - ``DATABASE_NAME``: Name of the database (Defaults to ``heimdall-server-{$NODE_ENV}``)
+ - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``rand -hex 128`` (No default, must be set)
+ - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
+ - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
+ - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
+ - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example https://heimdall.mitre.org (No default, must be set)
+
+
+***
+
+### Alternate Authentication
+Heimdall supports multiple methods of authentication, currently we support:
+ - Local Authentication
+ - LDAP/Active Directory
+ - Google OAuth
+ - GitHub (Public/Enterprise) OAuth 
+ - GitLab OAuth
+ - Okta OAuth
+ - OpenID Connect
+
+#### If you would like support for another system, please open a feature request [here](https://github.com/mitre/heimdall2/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Add%20___%20Authentication%20Support).
+Most strategies has their own values for Client ID, Client Secret, and extras.
+
+#### LDAP:
+The default values are centered towards Active Directory, but Heimdall will work with most standard LDAP setups.
+ - ``LDAP_ENABLED``: If you want to enable LDAP login (Defaults to false)
+ - ``LDAP_HOST``: Your LDAP target server (No default, must be set if using LDAP)
+ - ``LDAP_PORT``: Your LDAP target port (Defaults to 389)
+ - ``LDAP_BINDDN``: The Dn of the user you will use for lookups (No default, must be set if using LDAP)
+ - ``LDAP_PASSWORD``: The password for the previously specified BindDN (No default, must be set if using LDAP)
+ - ``LDAP_SEARCHBASE``: The organizational unit you want to search for users in (If using standard AD configuration you probably want ``"OU=Users, DC=<yourdomain>, DC=local"``. No default, must be set if using LDAP)
+ - ``LDAP_SEARCHFILTER``: Your LDAP search filter (Defaults to ``sAMAccountName={{username}}`` for AD users)
+ - ``LDAP_NAMEFIELD``: The field that contains your LDAP users' full name. (Defaults to ``name`` for AD users)
+ - ``LDAP_MAILFIELD``: The field that contains your LDAP users' email address. (Defaults to ``mail`` for AD users)
+
+#### Google:
+Create a Google Cloud Platform project and enable Oauth 2.0. For more instructions see [this](https://support.google.com/cloud/answer/6158849?hl=en).
+ - ``GOOGLE_CLIENTID``: Your application's client ID (Looks like ``xxxxxxx.apps.googleusercontent.com``. No default, must be set if using Google login)
+- ``GOOGLE_CLIENTSECRET``: Your application's client secret (No default, must be set if using Google Login)
+
+#### GitHub: 
+You can use a GitHub OAuth App for this. Generate one [here](https://github.com/settings/developers).
+ - ``GITHUB_CLIENTID``: Your application's client ID (No default, must be set if using GitHub login)
+ - ``GITHUB_CLIENTSECRET``: Your application's client secret (No default, must be set if using GitHub login)
+
+#### GitLab: 
+Use a GitLab application for this, generate one [here](https://docs.gitlab.com/ee/integration/oauth_provider.html#add-an-application-through-the-profile).
+ - ``GITLAB_CLIENTID``: Your application's client ID (No default, must be set if using GitLab login)
+ - ``GITLAB_CLIENTSECRET``: Your application's client secret (No default, must be set if using GitLab login)
+
+#### Okta:
+Create an OAuth 2.0 app in Okta. For more instructions see [this](https://developer.okta.com/docs/guides/implement-oauth-for-okta/create-oauth-app/).
+ - ``OKTA_DOMAIN``: Your assigned Okta domain (No default, must be set if using Okta login)
+ - ``OKTA_CLIENTID``: Your application's client ID (No default, must be set if using Okta login)
+ - ``OKTA_CLIENTSECRET``: Your application's client secret (No default, must be set if using Okta login)
