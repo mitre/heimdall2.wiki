@@ -1,1 +1,1 @@
-Welcome to the heimdall2 wiki!
+Welcome to the Heimdall wiki!
