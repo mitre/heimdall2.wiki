@@ -15,7 +15,7 @@ All settings are contained within ``apps/backend/.env``.
  - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
  - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
- - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example https://heimdall.mitre.org (No default, must be set)
+ - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example https://heimdall.mitre.org. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
 
 
 ***
