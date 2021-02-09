@@ -1,9 +1,9 @@
 ## Files:
-All settings are contained within ``apps/backend/.env``.
+All settings are contained within ``apps/backend/.env``. If no file exists at ``apps/backend/.env``, then environment variables will be used.
 
 ## Configuration:
 
-#### Heimdall is configured using environment variables. If you want to use a default value, delete the line.
+#### Heimdall is configured using a `.env` config file or environment variables. If any setting described below is not present then a default value will be used.
 
 ### Recommended:
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
