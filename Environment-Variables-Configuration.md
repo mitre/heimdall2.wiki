@@ -19,7 +19,7 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
  - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
  - ``MAX_FILE_UPLOAD_SIZE``: The maximum size for evaluation uploads in megabytes (Defaults to ``50``)
  - ``HEIMDALL_HEADLESS_TESTS``: If integration tests should run in headless mode (Defaults to ``true``)
-
+ - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (Defaults to ``false``)
 
 ***
 
