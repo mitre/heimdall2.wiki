@@ -1,5 +1,5 @@
 ## Files:
-All settings are contained within ``apps/backend/.env``. If no file exists at ``apps/backend/.env``, then environment variables will be used.
+All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when using a Docker production deployment. If no file exists at ``apps/backend/.env``, then environment variables will be used.
 
 ## Configuration:
 
