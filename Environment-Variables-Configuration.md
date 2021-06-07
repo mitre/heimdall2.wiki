@@ -8,6 +8,7 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
 ### Recommended:
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
  - ``DATABASE_HOST``: The host where your PostgreSQL instance is running (Defaults to ``127.0.0.1``)
+ - ``DATABASE_PORT``: The host where your PostgreSQL instance is running (Defaults to ``5432``)
  - ``DATABASE_USERNAME``: Username to authenticate to the database (Defaults to ``postgres``)
  - ``DATABASE_PASSWORD``: Password to authenticate to the database (Defaults to no password)>
  - ``DATABASE_NAME``: Name of the database (Defaults to ``heimdall-server-{$NODE_ENV}``)
@@ -15,8 +16,9 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
  - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
  - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
- - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example https://heimdall.mitre.org. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
+ - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
  - ``MAX_FILE_UPLOAD_SIZE``: The maximum size for evaluation uploads in megabytes (Defaults to ``50``)
+ - ``HEIMDALL_HEADLESS_TESTS``: If integration tests should run in headless mode (Defaults to ``true``)
 
 
 ***
@@ -55,6 +57,8 @@ Create a Google Cloud Platform project and enable Oauth 2.0. For more instructio
 You can use a GitHub OAuth App for this. Generate one [here](https://github.com/settings/developers).
  - ``GITHUB_CLIENTID``: Your application's client ID (No default, must be set if using GitHub login)
  - ``GITHUB_CLIENTSECRET``: Your application's client secret (No default, must be set if using GitHub login)
+ - ``GITHUB_ENTERPRISE_INSTANCE_BASE_URL``: GitHub Enterprise Instance Base URL (Defaults to ``https://github.com/``)
+ - ``GITHUB_ENTERPRISE_INSTANCE_API_URL``: GitHub Enterprise Instance API URL (Defaults to ``https://api.github.com/``)
 
 #### GitLab: 
 Use a GitLab application for this, generate one [here](https://docs.gitlab.com/ee/integration/oauth_provider.html#add-an-application-through-the-profile).
@@ -66,3 +70,13 @@ Create an OAuth 2.0 app in Okta. For more instructions see [this](https://develo
  - ``OKTA_DOMAIN``: Your assigned Okta domain (No default, must be set if using Okta login)
  - ``OKTA_CLIENTID``: Your application's client ID (No default, must be set if using Okta login)
  - ``OKTA_CLIENTSECRET``: Your application's client secret (No default, must be set if using Okta login)
+
+#### Open ID Connect
+Use your own services supporting the [Open ID Connect Standard](https://openid.net/connect/).
+ - ``OIDC_NAME``: What you want your authentication method to be named within Heimdall (No default, must be set if using OIDC login)
+ - ``OIDC_ISSUER``: Your OIDC base URL, for example: ``https://sample.us.auth0.com`` (No default, must be set if using OIDC login)
+ - ``OIDC_AUTHORIZATION_URL``: Your OIDC authorization endpoint, for example: ``https://sample.us.auth0.com/authorize`` (No default, must be set if using OIDC login)
+ - ``OIDC_TOKEN_URL``: Your OIDC token endpoint, for example: ``https://sample.us.auth0.com/oauth/token`` (No default, must be set if using OIDC login)
+ - ``OIDC_USER_INFO_URL``: Your OIDC user info endpoint, for example: ``https://sample.us.auth0.com/userinfo`` (No default, must be set if using OIDC login)
+ - ``OIDC_CLIENTID``: Your OIDC Client ID (No default, must be set if using OIDC login)
+ - ``OIDC_CLIENT_SECRET``: Your OIDC Client Secret (No default, must be set if using OIDC login)
