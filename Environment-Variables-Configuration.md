@@ -64,6 +64,7 @@ You can use a GitHub OAuth App for this. Generate one [here](https://github.com/
 Use a GitLab application for this, generate one [here](https://docs.gitlab.com/ee/integration/oauth_provider.html#add-an-application-through-the-profile).
  - ``GITLAB_CLIENTID``: Your application's client ID (No default, must be set if using GitLab login)
  - ``GITLAB_CLIENTSECRET``: Your application's client secret (No default, must be set if using GitLab login)
+ - ``GITLAB_BASEURL``: The base URL for your Gitlab instance (Defaults to ``https://gitlab.com``)
 
 #### Okta:
 Create an OAuth 2.0 app in Okta. For more instructions see [this](https://developer.okta.com/docs/guides/implement-oauth-for-okta/create-oauth-app/).
