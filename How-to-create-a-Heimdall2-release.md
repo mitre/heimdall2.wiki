@@ -1,7 +1,12 @@
 ##  Prerequisites
+
+* Most recent commit of the heimdall2 repo 
+* An account in Heroku
+* Heroku is connected to GitHub - so it gets updated when we push to main
 Heroku is where the demo dash is located - Heroku promote
 
-Command to build the Docker container while in Zscaler - Yarn repo mirror 
+Command to build the Docker container while in ZScaler - Yarn repo mirror 
+
 
 Build the Docker container
 Change the image version in the old container
@@ -14,4 +19,10 @@ Make sure the migration process works properly by building the new version in do
 
 
 ## Performance Steps
-### Step 1
+* Ensure you have the latest commits: `git pull`
+* Create a release tag and update version numbers: `npx lerna version v2.x.x`
+* Check the docker container builds and verify the deploy preview updates to the latest version:
+
+
+
+
