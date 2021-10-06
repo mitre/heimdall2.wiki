@@ -29,5 +29,5 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 2. Edit `docker-compose.yml`
    - Change `image: mitre/heimdall2:release-latest` to `build: .`
 3. Build the container with `docker-compose build`
-   - If you're behind a VPN that injects self-signed certificates (e.g ZScaler) you can pass a custom Yarn repo with `--build-arg YARNREPO_MIRROR=<URL>` (Hint: FJ: artifactory)
+   - If you're behind a VPN with self-signed certificates (e.g ZScaler) you can pass a custom Yarn repo with `--build-arg YARNREPO_MIRROR=<URL>` (Hint: FJ: artifactory)
 4. Ensure the container starts successfully `docker-compose up`
