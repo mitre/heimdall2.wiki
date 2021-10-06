@@ -4,9 +4,18 @@
 2. Create a release tag with `npx lerna version v2.x.x`
 3. Verify that the container builds successfully (see below)
 4. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
-5. Click `Publish Release`
-![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
+5. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
+   - Uploading an Evaluation and Profile
+   - Compare View
+   - Filtering
+   - Database Storage 
+   - OAuth Login
+   - Results Table / Marking Results as Viewed
+   - Exports
 6. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps) 
+7. Click `Publish Release`
+
+![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
 
 ## Verifying Heimdall Builds Correctly
 
