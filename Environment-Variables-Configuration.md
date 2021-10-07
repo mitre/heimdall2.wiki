@@ -12,7 +12,7 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
  - ``DATABASE_USERNAME``: Username to authenticate to the database (Defaults to ``postgres``)
  - ``DATABASE_PASSWORD``: Password to authenticate to the database (Defaults to no password)>
  - ``DATABASE_NAME``: Name of the database (Defaults to ``heimdall-server-{$NODE_ENV}``)
- - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``rand -hex 128`` (No default, must be set)
+ - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``openssl rand -hex 128`` (No default, must be set)
  - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
  - ``API_KEY_SECRET``: API Key Token Secret (no default, API keys are disabled if this is not set)
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
