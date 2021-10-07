@@ -14,12 +14,17 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
  - ``DATABASE_NAME``: Name of the database (Defaults to ``heimdall-server-{$NODE_ENV}``)
  - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``rand -hex 128`` (No default, must be set)
  - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
+ - ``API_KEY_SECRET``: API Key Token Secret (no default, API keys are disabled if this is not set)
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
+ - ``HEIMDALL_HEADLESS_TESTS``: Run integration tests in a headless browser (defaults to true)
  - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
  - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
+ - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
+ - ``CLASSIFICATION_BANNER_TEXT``: If a sensitivity classification banner should be shown to users, for example FOUO (if nothing is provided, no banner is shown)
+ - ``CLASSIFICATION_BANNER_TEXT_COLOR``: The color of the text on the sensitivity classification banner, if enabled (defaults to white)
+ - ``CLASSIFICATION_BANNER_COLOR``: The color of the sensitivity classification banner, if enabled (defaults to red) 
  - ``MAX_FILE_UPLOAD_SIZE``: The maximum size for evaluation uploads in megabytes (Defaults to ``50``)
- - ``HEIMDALL_HEADLESS_TESTS``: If integration tests should run in headless mode (Defaults to ``true``)
- - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (Defaults to ``false``)
+
 
 ***
 
