@@ -1,3 +1,9 @@
+# Addition steps needed to be added to these instructions (remove when done)
+Dependabot does not update the yarn.lock file (dependencies)<br>
+Need to run ``yarn upgrade`` to clear the lock file
+
+Camden: Please place these steps in the appropriate location in these instructions
+
 ## Creating a Release
 
 1. Ensure you have the most recent commits to Heimdall with `git pull`
