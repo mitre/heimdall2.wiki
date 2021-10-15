@@ -1,16 +1,11 @@
-# Addition steps needed to be added to these instructions (remove when done)
-Dependabot does not update the yarn.lock file (dependencies)<br>
-Need to run ``yarn upgrade`` to clear the lock file
-
-Camden: Please place these steps in the appropriate location in these instructions
-
 ## Creating a Release
 
 1. Ensure you have the most recent commits to Heimdall with `git pull`
-2. Create a release tag with `npx lerna version v2.x.x`
-3. Verify that the container builds successfully (see below)
-4. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
-5. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
+2. Run `yarn upgrade` to refresh the yarn.lock file.
+3. Create a release tag with `npx lerna version v2.x.x`
+4. Verify that the container builds successfully (see below)
+5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
+6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
    - Uploading an Evaluation and Profile
    - Compare View
    - Filtering
@@ -18,8 +13,8 @@ Camden: Please place these steps in the appropriate location in these instructio
    - OAuth Login
    - Results Table / Marking Results as Viewed
    - Exports
-6. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps) 
-7. Click `Publish Release`
+7. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps) 
+8. Click `Publish Release`
 
 ![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
 
