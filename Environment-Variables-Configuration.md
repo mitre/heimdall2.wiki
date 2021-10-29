@@ -20,6 +20,7 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
  - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
  - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
  - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
+ - ``ONE_SESSION_PER_USER``: If users are only allowed to be logged in on one browser (defaults to ``false``)
  - ``CLASSIFICATION_BANNER_TEXT``: If a sensitivity classification banner should be shown to users, for example FOUO (if nothing is provided, no banner is shown)
  - ``CLASSIFICATION_BANNER_TEXT_COLOR``: The color of the text on the sensitivity classification banner, if enabled (defaults to white)
  - ``CLASSIFICATION_BANNER_COLOR``: The color of the sensitivity classification banner, if enabled (defaults to red) 
