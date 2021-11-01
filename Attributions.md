@@ -5,7 +5,7 @@ Heimdall uses many technologies provided by the open-source community, while we 
 * [Bootstrap](https://getbootstrap.com/) - For HTML export formatting
 * [Vuetify](https://vuetifyjs.com/) - For a frontend material design framework
 * [Vue.js](https://vuejs.org/) - For a frontend Javascript framework
-* [Typescript](https://www.typescriptlang.org/) - For a typed Javascript support
+* [Typescript](https://www.typescriptlang.org/) - For typed Javascript support
 * [D3](https://d3js.org/) - For the NIST 800-53 Compliance Treemap
 * [Lodash](https://lodash.com/) - For a modern JavaScript utility library delivering modularity, performance & more
 * [PrismJS](https://prismjs.com/) - For code syntax highlighting
