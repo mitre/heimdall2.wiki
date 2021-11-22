@@ -3,7 +3,7 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
 
 ## Configuration:
 
-#### Heimdall is configured using a `.env` config file or environment variables. If any setting described below is not present then a default value will be used.
+#### Heimdall Server is configured using a `.env` config file or environment variables. If any setting described below is not present then a default value will be used.
 
 ### Recommended:
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
@@ -30,7 +30,7 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
 ***
 
 ### Alternate Authentication
-Heimdall supports multiple methods of authentication, currently we support:
+Heimdall Server supports multiple methods of authentication, currently we support:
  - Local Authentication
  - LDAP/Active Directory
  - Google OAuth
