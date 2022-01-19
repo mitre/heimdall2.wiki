@@ -39,6 +39,8 @@ Heimdall Server supports multiple methods of authentication, currently we suppor
  - Okta OAuth
  - OpenID Connect
 
+Using alternative authentication providers will create a local user that will automatically update user information on every login. Users will not be able to update their information, instead they will be presented with the message "Some of the settings are managed by your identity provider".
+
 #### If you would like support for another system, please open a feature request [here](https://github.com/mitre/heimdall2/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Add%20___%20Authentication%20Support).
 Most strategies has their own values for Client ID, Client Secret, and extras.
 
