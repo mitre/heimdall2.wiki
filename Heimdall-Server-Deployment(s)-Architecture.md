@@ -1,1 +1,1 @@
-![Heimdall Deployments Diagram](https://user-images.githubusercontent.com/13986875/150263500-11487d98-ec92-40b6-a0c4-68529acb80b4.png)
+![Heimdall Deployments Diagram](https://user-images.githubusercontent.com/13986875/150415483-2462f5d2-57b6-45fb-ad07-27fe4755e0f8.png)
