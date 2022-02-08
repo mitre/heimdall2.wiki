@@ -58,15 +58,21 @@ The default values are centered towards Active Directory, but Heimdall will work
 
 #### Google:
 Create a Google Cloud Platform project and enable Oauth 2.0. For more instructions see [this](https://support.google.com/cloud/answer/6158849?hl=en).
- - ``GOOGLE_CLIENTID``: Your application's client ID (Looks like ``xxxxxxx.apps.googleusercontent.com``. No default, must be set if using Google login)
+- ``GOOGLE_CLIENTID``: Your application's client ID (Looks like ``xxxxxxx.apps.googleusercontent.com``. No default, must be set if using Google login)
 - ``GOOGLE_CLIENTSECRET``: Your application's client secret (No default, must be set if using Google Login)
 
+Your callback URL should be `https://<your.heimdall.instance>/authn/google/callback`
+
+
 #### GitHub: 
-You can use a GitHub OAuth App for this. Generate one [here](https://github.com/settings/developers).
+You can use a GitHub OAuth App for this. Generate one [here](https://github.com/settings/developers). 
  - ``GITHUB_CLIENTID``: Your application's client ID (No default, must be set if using GitHub login)
  - ``GITHUB_CLIENTSECRET``: Your application's client secret (No default, must be set if using GitHub login)
  - ``GITHUB_ENTERPRISE_INSTANCE_BASE_URL``: GitHub Enterprise Instance Base URL (Defaults to ``https://github.com/``)
  - ``GITHUB_ENTERPRISE_INSTANCE_API_URL``: GitHub Enterprise Instance API URL (Defaults to ``https://api.github.com/``)
+
+Your callback URL should be `https://<your.heimdall.instance>/authn/github/callback`
+
 
 #### GitLab: 
 Use a GitLab application for this, generate one [here](https://docs.gitlab.com/ee/integration/oauth_provider.html#add-an-application-through-the-profile).
@@ -74,11 +80,17 @@ Use a GitLab application for this, generate one [here](https://docs.gitlab.com/e
  - ``GITLAB_CLIENTSECRET``: Your application's client secret (No default, must be set if using GitLab login)
  - ``GITLAB_BASEURL``: The base URL for your Gitlab instance (Defaults to ``https://gitlab.com``)
 
+Your callback URL should be `https://<your.heimdall.instance>/authn/gitlab/callback`
+
+
 #### Okta:
 Create an OAuth 2.0 app in Okta. For more instructions see [this](https://developer.okta.com/docs/guides/implement-oauth-for-okta/create-oauth-app/).
  - ``OKTA_DOMAIN``: Your assigned Okta domain (No default, must be set if using Okta login)
  - ``OKTA_CLIENTID``: Your application's client ID (No default, must be set if using Okta login)
  - ``OKTA_CLIENTSECRET``: Your application's client secret (No default, must be set if using Okta login)
+
+Your callback URL should be `https://<your.heimdall.instance>/authn/okta/callback`
+
 
 #### Open ID Connect
 Use your own services supporting the [Open ID Connect Standard](https://openid.net/connect/).
@@ -89,3 +101,5 @@ Use your own services supporting the [Open ID Connect Standard](https://openid.n
  - ``OIDC_USER_INFO_URL``: Your OIDC user info endpoint, for example: ``https://sample.us.auth0.com/userinfo`` (No default, must be set if using OIDC login)
  - ``OIDC_CLIENTID``: Your OIDC Client ID (No default, must be set if using OIDC login)
  - ``OIDC_CLIENT_SECRET``: Your OIDC Client Secret (No default, must be set if using OIDC login)
+
+Your callback URL should be `https://<your.heimdall.instance>/authn/oidc/callback`
