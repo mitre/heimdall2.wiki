@@ -17,7 +17,10 @@ All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when u
  - ``API_KEY_SECRET``: API Key Token Secret (no default, API keys are disabled if this is not set)
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
  - ``HEIMDALL_HEADLESS_TESTS``: Run integration tests in a headless browser (defaults to true)
+ - ``ADMIN_EMAIL``: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
+ - ``ADMIN_USES_EXTERNAL_AUTH``: If the default admin user uses alternative authentication (if nothing is provided, defaults to false)
  - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
+- ``LOCAL_LOGIN_DISABLED``: If internal user login should be allowed, if not then only alternative authentication providers can be used, (if nothing provided, defaults to false)
  - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
  - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
  - ``ONE_SESSION_PER_USER``: If users are only allowed to be logged in on one browser (defaults to ``false``)
