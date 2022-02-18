@@ -106,3 +106,5 @@ Use your own services supporting the [Open ID Connect Standard](https://openid.n
  - ``OIDC_CLIENT_SECRET``: Your OIDC Client Secret (No default, must be set if using OIDC login)
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/oidc/callback`
+
+**Note: All user emails must be "verified" by your OIDC provider to prevent unauthorized access. With Keycloak for example, this is a field on the user's page in settings.**
