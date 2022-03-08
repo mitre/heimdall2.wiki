@@ -1,6 +1,6 @@
 Some common issues have occurred while deploying Heimdall. Below are the ones that we know of:
 
-### OpenID Connect/oAuth
+### OpenID Connect/OAuth
 
 Error: Logging in with Keycloak gives an unable to validate state error.
 
