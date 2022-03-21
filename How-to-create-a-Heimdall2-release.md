@@ -30,5 +30,5 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 2. Run `docker build -t heimdall-v2.x.x`
    - If you're behind a VPN with self-signed certificates (e.g ZScaler) you can pass a custom Yarn repo with `--build-arg YARNREPO_MIRROR=<URL>` (Hint: FJ: artifactory)
 3. Edit `docker-compose.yml`
-   - Change `image: mitre/heimdall2:release-latest` to `image: heimdall-v2.x.x`
+   - Change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:heimdall-v2.x.x`
 4. Ensure the container starts successfully `docker-compose up`
