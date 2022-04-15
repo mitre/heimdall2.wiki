@@ -15,6 +15,7 @@
    - Exports
 7. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps) 
 8. Click `Publish Release`
+9. Validate heimdall-lite.mitre.org works
 
 ![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
 
