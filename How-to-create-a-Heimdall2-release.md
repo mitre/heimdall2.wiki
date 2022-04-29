@@ -27,8 +27,7 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 #### Build the Newest Release of Heimdall Locally
 
 1. Make sure you have an existing Heimdall deployment with Docker Compose
-2. Run `docker build -t heimdall-v2.x.x`
-   - If you're behind a VPN with self-signed certificates (e.g ZScaler) you can pass a custom Yarn repo with `--build-arg YARNREPO_MIRROR=<URL>` (Hint: FJ: artifactory)
-3. Edit `docker-compose.yml`
-   - Change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:heimdall-v2.x.x`
-4. Ensure the container starts successfully `docker-compose up`
+2. Edit your `docker-compose.yml` and change `release-latest` to `latest` for your Heimdall image
+3. Run `docker-compose pull`
+4. Remove any existing database: `rm -rf data/`
+5. Ensure the container starts successfully `docker-compose up`
