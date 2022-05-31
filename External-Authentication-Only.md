@@ -6,5 +6,6 @@ To use this feature set the following environment variables:
 * `ADMIN_EMAIL=<Your admin's email address>`
 
 Instead of the standard prompt, you will be given this message and the option to login with your configured authentication providers:
-
+<div align="center">
 <img width="558" alt="image" src="https://user-images.githubusercontent.com/66680985/153283335-11d9aa47-0096-4f4c-9d70-811a808d4d16.png"> 
+</div>
