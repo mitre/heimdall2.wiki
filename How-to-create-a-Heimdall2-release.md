@@ -28,7 +28,6 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 
 1. Make sure you have an existing Heimdall deployment with Docker Compose
 2. Ensure you have setup your docker secrets with `./setup-docker-secrets.sh`
-3. Edit your `docker-compose.yml` and change `release-latest` to `latest` for your Heimdall image
-4. Run `docker-compose pull`
-5. Remove any existing database: `rm -rf data/`
-6. Ensure the container starts successfully `docker-compose up`
+3. Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
+4. Remove any existing database: `rm -rf data/`
+5. Ensure the container starts successfully `docker compose build` and `docker compose up`
