@@ -1,13 +1,17 @@
 In order to generate an API key for a user programmatically, you must create a login session for either the admin account or the account of the user you wish to create an API key for.
 
-To issue a JWT token for the user you wish to use to create the API key:
+## Login:
 ```bash
-curl 'http://localhost:8080/authn/login' \
+curl '<your-heimdall-instance>:<PORT>/authn/login' \
   -H 'Content-Type: application/json' \
   --data-raw '{"email":"<email>","password":"<password>"}'
 ```
+*NOTES:*
+- If you are running Heimdall via a local Docker deployment, you may not need a `PORT`, given that it is likely running on standard `443` or `80`.
+- Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.
+- If your login is done through a third party authentication, follow 
 
-The server will return a live JWT token in response:
+## The server will return a live JWT token in response:
 
 ```json
 {
@@ -16,7 +20,7 @@ The server will return a live JWT token in response:
 }
 ```
 
-The access token can then be used to issue an API key for a user:
+## The access token can then be used to issue an API key for a user:
 ```bash
 curl 'http://localhost:8080/apikeys' \
   -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
@@ -25,7 +29,7 @@ curl 'http://localhost:8080/apikeys' \
   --compressed
 ```
 
-The server will respond with the newly generated API key:
+## The server will respond with the newly generated API key:
 ```json
 {
 	"id": "3",
