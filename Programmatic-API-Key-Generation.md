@@ -9,7 +9,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 *NOTES:*
 - If you are running Heimdall via a local Docker deployment, you may not need a `PORT`, given that it is likely running on standard `443` or `80`.
 - Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.
-- If your login is done through a third party authentication, follow 
+- If your login is handled through a third party authentication service, you must complete the third party login flow programmatically or insert a user record into the database containing the email address of the user for which you wish to create the API key
 
 ## The server will return a live JWT token in response:
 
