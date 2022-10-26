@@ -1,4 +1,4 @@
-In order to generate an API key for a user programmatically, you must create a login session for either the admin account or the account of the user you wish to create an API key for.
+In order to generate an API key for a user programmatically, you must create a login session for either the admin account or the account of the user for which you wish to create an API key.
 
 ## Login:
 ```bash
