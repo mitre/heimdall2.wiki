@@ -25,7 +25,15 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 curl 'http://localhost:8080/apikeys' \
   -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
   -H 'Content-Type: application/json' \
-  --data-raw '{"userId":"2","currentPassword":"<password>"}' \
+  --data-raw '{"userId":"<User ID>","currentPassword":"<Password>"}' \
+  --compressed
+
+or
+
+curl 'http://localhost:8080/apikeys' \
+  -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"userEmail":"<User Email>","currentPassword":"<Password>"}' \
   --compressed
 ```
 
