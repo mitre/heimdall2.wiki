@@ -40,7 +40,7 @@ curl 'http://localhost:8080/apikeys' \
 ## The server will respond with the newly generated API key:
 ```json
 {
-	"id": "3",
+	"id": "3", // This is the ID of the API key
 	"name": null,
 	"apiKey": "eyJhbGciOi...kPrGBVDOU"
 }
