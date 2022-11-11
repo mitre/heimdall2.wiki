@@ -1,7 +1,7 @@
 ## Creating a Release
 
 1. Ensure you have the most recent commits to Heimdall with `git pull`
-2. Update the files `VERSION` and `CHANGELOG`
+2. Update the files `VERSION` (with the new version number) and `CHANGELOG` (just copy paste from the draft release markdown); make sure to commit and push the changes
 3. Create a release tag with `npx lerna version v2.x.x`
 4. Verify that the container builds successfully (see below)
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
@@ -18,6 +18,8 @@
 9. Validate heimdall-lite.mitre.org works
 
 ![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
+
+10. Most probably, you'll also need to update and [release](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI) the SAF CLI as well
 
 ## Verifying Heimdall Builds Correctly
 
