@@ -1,9 +1,6 @@
-## Files:
-All settings are contained within ``apps/backend/.env``, or ``.env-prod`` when using a Docker production deployment. If no file exists at ``apps/backend/.env``, then environment variables will be used.
-
 ## Configuration:
 
-#### Heimdall Server is configured using a `.env` config file or environment variables. If any setting described below is not present then a default value will be used.
+All settings are contained within a ``.env`` file when using a Docker production deployment. The file should exist in the root directory for Heimdall. If no file exists at ``.env``, then local environment variables will be used. If any setting described below is not present in either the ``.env`` file or in local environment variables, then a default value will be used.
 
 ### Recommended:
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
