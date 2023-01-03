@@ -1,7 +1,7 @@
 ## Creating a Release
 
 1. Ensure you have the most recent commits to Heimdall with `git pull`
-   - Note that at the moment, we need a commit in the Heimdall frontend directory so that Heimdall-lite has a version bump.  The reason is that if its release version number doesn't match with the monorepo's as a whole, then it creates a massive 'Heimdall is out of date' banner for no reason.
+   - Note that at the moment, we need a commit in the Heimdall frontend directory so that Heimdall-lite has a version bump.  The reason is that if its release version number doesn't match with the monorepo's as a whole, then it creates a massive 'Heimdall is out of date' banner for no reason. Therefore, if there is no new commit in the Heimdall frontend, make a change to a file in a file within `apps/frontend`, for example, add a real or trivial change to a markdown file, or so on. 
 2. Update the files `VERSION` (with the new version number) and `CHANGELOG` (just copy paste from the draft release markdown); make sure to commit and push the changes
    - Note that at the moment, we have some very brittle, version-checking that occurs in HDF-Converters' ASFF mapper, so we can only do patch version increments (i.e. out of vX.Y.Z, you can only change Z).
 3. Create a release tag with `npx lerna version v2.x.x`
