@@ -8,6 +8,10 @@
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
 4. Verify that the container builds successfully (see below)
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
+   - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
+
+<img width="709" alt="Screen Shot 2023-01-03 at 4 01 02 PM" src="https://user-images.githubusercontent.com/57142072/210441752-b352373c-83bb-4f3f-a5dc-2c5d8b10bbb9.png">
+
 6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
    - Uploading an Evaluation and Profile
    - Compare View
