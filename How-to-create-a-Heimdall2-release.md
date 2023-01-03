@@ -38,6 +38,9 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 
 1. Make sure you have an existing Heimdall deployment with Docker Compose
 2. Ensure you have setup your docker secrets with `./setup-docker-env.sh`
-3. Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
-4. Remove any existing database: `rm -rf data/`
-5. Ensure the container starts successfully `docker compose build` and `docker compose up`
+3. Build (or pull) the image.
+  - If you want to build the image locally for testing, edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
+  - If you want to grab the latest version of Heimdall from DockerHub, edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release.
+  - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; if you are building the Heimdall image locally, make sure to run `docker compose build`.
+4. Remove any existing database content: `rm -rf data/`
+5. Ensure the container starts successfully. Run `docker compose up`. You should be able to access Heimdall in your browser at `https://localhost:443` (note that you will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes).
