@@ -6,6 +6,7 @@
    - Note that at the moment, we have some very brittle, version-checking that occurs in HDF-Converters' ASFF mapper, so we can only do patch version increments (i.e. out of vX.Y.Z, you can only change Z).
 3. Create a release tag with `npx lerna version v2.x.x`
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
+   - Note: Remove"## New Features", include "## What's New" in the description
 4. Verify that the container builds successfully (see below)
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
@@ -13,14 +14,22 @@
 <img width="709" alt="Screen Shot 2023-01-03 at 4 01 02 PM" src="https://user-images.githubusercontent.com/57142072/210441752-b352373c-83bb-4f3f-a5dc-2c5d8b10bbb9.png">
 
 6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
-   - Uploading an Evaluation and Profile
-   - Compare View
-   - Filtering
-   - Database Storage 
-   - OAuth Login
-   - Results Table / Marking Results as Viewed
-   - Exports
-7. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps) 
+  - Go to Heroku directly for deployment of Heimdall staging environment cause sometimes it take a while to automatically push out a new deployment.  
+    - To manually deploy on Heroku:
+
+      - Click on drop down menu then "Deploy a branch..."![Heroku Deploy](https://user-images.githubusercontent.com/112198118/211410566-efe52643-97c0-40fb-8852-c0d306a3d3fe.png)
+      - Make sure that master is selected
+      - You may be prompted by GitHub to login
+  - Verification tests include:
+    - Uploading an Evaluation and Profile
+    - Compare View
+    - Filtering
+    - Database Storage 
+    - OAuth Login
+    - Results Table / Marking Results as Viewed
+    - Exports
+7. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps)
+   - Not all users will have the proper authorization, so you might receive an error
 8. Click `Publish Release`
 9. Validate heimdall-lite.mitre.org works
 
