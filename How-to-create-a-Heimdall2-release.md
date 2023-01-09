@@ -7,7 +7,7 @@
 3. Create a release tag with `npx lerna version v2.x.x`
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
    - Note: Remove"## New Features", include "## What's New" in the description
-4. Verify that the container builds successfully (see below)
+4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
 
