@@ -6,7 +6,7 @@
    - Note that at the moment, we have some very brittle, version-checking that occurs in HDF-Converters' ASFF mapper, so we can only do patch version increments (i.e. out of vX.Y.Z, you can only change Z).
 3. Create a release tag with `npx lerna version v2.x.x`
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
-   - Note: Remove"## New Features", include "## What's New" in the description
+   - Note: Remove "## New Features" header if it's there, include "## What's New" in the description
 4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
@@ -16,7 +16,6 @@
 6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
   - Go to Heroku directly for deployment of Heimdall staging environment cause sometimes it take a while to automatically push out a new deployment.  
     - To manually deploy on Heroku:
-
       - Click on drop down menu then "Deploy a branch..."![Heroku Deploy](https://user-images.githubusercontent.com/112198118/211410566-efe52643-97c0-40fb-8852-c0d306a3d3fe.png)
       - Make sure that master is selected
       - You may be prompted by GitHub to login
@@ -53,3 +52,25 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
   - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; if you are building the Heimdall image locally, make sure to run `docker compose build`.
 4. Remove any existing database content: `rm -rf data/`
 5. Ensure the container starts successfully. Run `docker compose up`. You should be able to access Heimdall in your browser at `https://localhost:443` (note that you will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes).
+
+## Cancelling workflow runs
+
+Dependabot's PRs are currently set to have their CI/CD workflows triggered on every merge into master.  This can be annoying when you're trying to do a release.  Use the following script to cancel all of the dependabot PR based workflows.
+
+```bash
+token=YOUR_GITHUB_PERSONAL_ACCESS_TOKEN # needs the 'repo' scope
+repo=your_user/your_repo # mitre/heimdall2
+
+# get all the workflow run ids -> https://github.com/mitre/heimdall2/actions/runs/{VERY_LONG_ID_NUMBER}
+# might need to add in parameters to increase page size and/or a forloop to iterate over pages OR use the 'gh' tool which seems like it returns all results at once instead of paginating them
+# might need to adjust the filter if it's not precisely cancelling any and all of dependabot's PRs' workflows
+ids=$(curl -s -H "Authorization: token $token" \
+     https://api.github.com/repos/$repo/actions/runs | \
+     jq '.workflow_runs[] | select(([.status] | inside(["in_progress", "queued"])) and (.head_branch | startswith("dependabot/"))) | .id')
+# set ids to be a positional value that the for-loop iterates over
+set -- $ids
+# can't batch cancel workflows so have to iterate
+for i; do curl \
+     -H "Authorization: token $token" \
+     -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
+```
