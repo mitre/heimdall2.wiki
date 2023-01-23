@@ -55,7 +55,7 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 
 ## Cancelling workflow runs
 
-Dependabot's PRs are currently set to have their CI/CD workflows triggered on every merge into master.  This can be annoying when you're trying to do a release.  Use the following script to cancel all of the dependabot PR based workflows.
+Dependabot's PRs are currently set to have their CI/CD workflows triggered on every merge into master.  Use the following script to cancel all of the dependabot PR based workflows.
 
 Script based on this StackOverflow answer: https://stackoverflow.com/a/60766849/645647
 
