@@ -7,11 +7,13 @@
 3. Create a release tag with `npx lerna version v2.x.x`
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
    - Note: Remove "## New Features" header if it's there, include "## What's New" in the description
+   - Note: Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. In order to complete the actions which are actually part of the release process, you might need to cancel the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs))
 4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
 
 <img width="709" alt="Screen Shot 2023-01-03 at 4 01 02 PM" src="https://user-images.githubusercontent.com/57142072/210441752-b352373c-83bb-4f3f-a5dc-2c5d8b10bbb9.png">
+
 
 6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
   - Go to Heroku directly for deployment of Heimdall staging environment cause sometimes it take a while to automatically push out a new deployment.  
@@ -30,6 +32,7 @@
 7. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps)
    - Not all users will have the proper authorization, so you might receive an error
 8. Click `Publish Release`
+  - Note: You may need to cancel extraneous workflows again. ([SEE BELOW](#cancelling-workflow-runs))
 9. Validate heimdall-lite.mitre.org works
 
 ![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
