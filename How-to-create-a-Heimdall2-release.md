@@ -57,6 +57,8 @@ Verify the containers push successfully to Docker Hub by viewing the CI status o
 
 Dependabot's PRs are currently set to have their CI/CD workflows triggered on every merge into master.  This can be annoying when you're trying to do a release.  Use the following script to cancel all of the dependabot PR based workflows.
 
+Script based on this StackOverflow answer: https://stackoverflow.com/a/60766849/645647
+
 ```bash
 token=YOUR_GITHUB_PERSONAL_ACCESS_TOKEN # needs the 'repo' scope
 repo=your_user/your_repo # mitre/heimdall2
