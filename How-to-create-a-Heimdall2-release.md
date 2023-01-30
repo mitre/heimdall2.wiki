@@ -70,7 +70,7 @@ repo=your_user/your_repo # mitre/heimdall2
 # might need to add in parameters to increase page size and/or a forloop to iterate over pages OR use the 'gh' tool which seems like it returns all results at once instead of paginating them
 # might need to adjust the filter if it's not precisely cancelling any and all of dependabot's PRs' workflows
 ids=$(curl -s -H "Authorization: token $token" \
-     https://api.github.com/repos/$repo/actions/runs | \
+     https://api.github.com/repos/$repo/actions/runs?per_page=100 | \
      jq '.workflow_runs[] | select(([.status] | inside(["in_progress", "queued"])) and (.head_branch | startswith("dependabot/"))) | .id')
 # set ids to be a positional value that the for-loop iterates over
 set -- $ids
