@@ -1,26 +1,52 @@
 Some common issues have occurred while deploying Heimdall. Below are the ones that we know of:
 
-### OpenID Connect/OAuth
+<details>
+  <summary>OpenID Connect/OAuth</summary>
+    Error: Logging in with Keycloak gives an unable to validate state error.
 
-Error: Logging in with Keycloak gives an unable to validate state error.
+    Solution: Enable oAuth compatibility mode "Exclude Session State From Authentication Response".
 
-Solution: Enable oAuth compatibility mode "Exclude Session State From Authentication Response".
+   ![image](https://user-images.githubusercontent.com/66680985/157309486-1739f6cd-9fa4-4aa0-b06d-b71505c834be.png)
 
-![image](https://user-images.githubusercontent.com/66680985/157309486-1739f6cd-9fa4-4aa0-b06d-b71505c834be.png)
+   ---
 
----
+   Error: Server is unable to validate session tokens when authenticating with an external provider
 
-Error: Server is unable to validate session tokens when authenticating with an external provider
+   Solution: Ensure the Heimdall server is able to communicate with your authentication provider. If you use your own SSL certificates, ensure they are 
+   accessible within your Heimdall host (server/container) and specify their path as an environment variable with 
+   `NODE_EXTRA_CA_CERTS=/path/to/your/certificate.crt`
 
-Solution: Ensure the Heimdall server is able to communicate with your authentication provider. If you use your own SSL certificates, ensure they are accessible within your Heimdall host (server/container) and specify their path as an environment variable with `NODE_EXTRA_CA_CERTS=/path/to/your/certificate.crt`
+   ---
 
----
+   Error: User emails are not verified by your identity provider.
 
-Error: User emails are not verified by your identity provider.
+   Solution: 
+   The OpenID Connect Standard provides a field for "email_verified", this is validated to ensure that a user cannot add their own unverified email to 
+   your identity provider and use it to login to Heimdall. 
 
-Solution: 
-The OpenID Connect Standard provides a field for "email_verified", this is validated to ensure that a user cannot add their own unverified email to your identity provider and use it to login to Heimdall. 
+
+   Ensure users have the "Email Verified" field enabled:
+   ![image](https://user-images.githubusercontent.com/66680985/157311642-412b2f3b-0ab0-4793-8aff-2dbc94d9d110.png)
+</details>
+<details>
+  <summary>Setting Up Heimdall Server in Windows</summary>
+
+   After downloading the local copy of the repository and invoking the `yarn install` the heimdall2\node_modules\@heimdall lionk directories are not accessible.
+   PROBLEM: heimdall2\node_modules\@heimdall links not visible/accessible
+
+   SOLUTION: Create a Directory Junction hard link using the [mklink command](https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/). 
+
+   Step 1: Go to the  heimdall2\node_modules\@heimdall folder (use file explore)
+
+   Step 2: If the following directories are presented delete them: (cypress-tests, interfaces, and password-complexity)
+
+   Step 3: Open a command prompt with admin privileges' in the @heimdall directory
+
+   Step 4: Create the hard links as follows:
+
+     mklink /J "cypress-tests" "../../test"
+     mklink /J "interfaces" "../../libs/interfaces"
+     mklink /J "password-complexity" "../../libs/password-complexity"
 
 
-Ensure users have the "Email Verified" field enabled:
-![image](https://user-images.githubusercontent.com/66680985/157311642-412b2f3b-0ab0-4793-8aff-2dbc94d9d110.png)
+</details>
