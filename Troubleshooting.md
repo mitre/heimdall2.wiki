@@ -31,7 +31,8 @@ Some common issues have occurred while deploying Heimdall. Below are the ones th
 <details>
   <summary>Setting Up Heimdall Server in Windows</summary>
 
-   After downloading the local copy of the repository and invoking the `yarn install` the heimdall2\node_modules\@heimdall lionk directories are not accessible.
+   After downloading the local copy of the repository and invoking the `yarn install` the `heimdall2\node_modules\@heimdall` and the `heimdall2\apps\backend\node_modules\@heimdall` link directories are not accessible.
+
    PROBLEM: heimdall2\node_modules\@heimdall links not visible/accessible
 
    SOLUTION: Create a Directory Junction hard link using the [mklink command](https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/). 
@@ -48,5 +49,11 @@ Some common issues have occurred while deploying Heimdall. Below are the ones th
      mklink /J "interfaces" "../../libs/interfaces"
      mklink /J "password-complexity" "../../libs/password-complexity"
 
+   PROBLEM: heimdall2\apps\backend\node_modules\@heimdall links not visible/accessible
+
+   SOLUTION: Follow the steps listed above, but only the `interfaces` and `password-complexity` are created and the links are as follows:
+
+     mklink /J "interfaces" "../../../../libs/interfaces"
+     mklink /J "password-complexity" "../../../../libs/password-complexity"
 
 </details>
