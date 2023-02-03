@@ -23,7 +23,7 @@ The following modules, classes were modified
  - evaluations.service.ts
 
 ### Class Diagram
-![Groups_Api_Key_Class_Diagram-Backend drawio](https://user-images.githubusercontent.com/13986875/216518277-69ed1c12-c5d5-43ee-9cd3-2445ce251a16.png)
+![Groups_Api_Key_Class_Diagram-Backend drawio](https://user-images.githubusercontent.com/13986875/216655739-b55ee5c0-8b98-4109-a2a7-388f5cc2adbc.png)
 
 ## Frontend
 The following module was modified
@@ -35,7 +35,7 @@ The following module was added
  - GroupAPIKeysModal.vue
 
 ### Class Diagram
-![Groups_Api_Key_Class_Diagram-Frontend drawio](https://user-images.githubusercontent.com/13986875/216518412-b3e2b503-7c24-401d-8b24-634a37253bbc.png)
+![Groups_Api_Key_Class_Diagram-Frontend drawio](https://user-images.githubusercontent.com/13986875/216643850-0a71b532-515b-4d17-a3bd-ea7274471463.png)
 
 ## Interfaces
 The following interfaces were modified
@@ -44,7 +44,7 @@ The following interfaces were modified
 - libs/interfaces/evaluation/evaluation.interface.ts
 
 ### Class Diagram
-![Groups_Api_Key_Class_Diagram-Heimdall drawio](https://user-images.githubusercontent.com/13986875/216518608-763b8f54-1565-4ba5-a003-56429ccc3709.png)
+![Groups_Api_Key_Class_Diagram-Heimdall drawio](https://user-images.githubusercontent.com/13986875/216643270-9ad909fc-fb8b-403e-865b-656a134035b4.png)
 
 ## Database
 The following database tables were modified
@@ -52,4 +52,6 @@ The following database tables were modified
 - Evaluations (groupId)
 
 ### Class Diagram
-![Groups_Api_Key_Class_Diagram-Database-backend drawio](https://user-images.githubusercontent.com/13986875/216518621-d6710ad9-bff1-4c2d-8f95-527d1db83d57.png)
+![Groups_Api_Key_Class_Diagram-Database-backend drawio](https://user-images.githubusercontent.com/13986875/216644374-05816e40-b433-47fb-9bb8-3a71fee75790.png)
+
+
