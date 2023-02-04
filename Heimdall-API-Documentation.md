@@ -1,5 +1,34 @@
 <details>
+<summary>Heimdall CRUD Capabilities</summary>
+Heimdall provides the following capabilities via CRUD operations:
+
+* Upload scans from a pipeline of command line
+* Programmatic API Key Generation
+* Associate API keys to users and groups
+
+</details>
+
+<details>
 <summary>How to Generate an API Key for a Group</summary>
+Heimdall provides the ability for groups to have API key to be used with the API to communicate with the application via the CLI.
+
+To add a API key to a group, select "My Groups" from the user menu:
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216745957-c8632fe0-50a1-4057-8ccc-c3d2b3dbe480.png">
+</div>
+
+Select the "Edit" pencil icon to open the "Update Groups" dialog window:
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216745900-37ccdf52-ee7f-4b0f-9a72-af7ae8909339.png">
+</div>
+On the "Update Groups" dialog window, click on "Manage API KEYS" link to open the "Group API Keys" dialog window:
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216746343-a416841f-c25e-451b-9c63-06dd37f5134d.png">
+</div>
+The "Group API Keys" dialog window allows the user to do the following:
+* Add an API Key to the group
+* Regenerate an new API Key (if the old one is lost or compromised)
+
 
 </details>
 
