@@ -1,5 +1,8 @@
 <details>
 <summary>Heimdall CRUD Capabilities</summary>
+
+# Heimdall CRUD Capabilities
+
 Heimdall provides the following capabilities via CRUD operations:
 
 * Upload scans from a pipeline of command line
@@ -10,6 +13,9 @@ Heimdall provides the following capabilities via CRUD operations:
 
 <details>
 <summary>How to Generate an API Key for a Group</summary>
+
+# How to Generate an API Key for a Group
+
 Heimdall provides the ability for groups to have API key to be used with the API to communicate with the application via the CLI.
 
 To add a API key to a group, select "My Groups" from the user menu:
@@ -42,6 +48,9 @@ The "Group API Keys" dialog window allows the user to do the following:
 
 <details>
 <summary>Programmatic API Key Generation</summary>
+
+# Programmatic API Key Generation
+
 In order to generate an API key for a user programmatically, you must create a login session for either the admin account or the account of the user for which you wish to create an API key.
 
 ## Login:
