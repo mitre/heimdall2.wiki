@@ -41,10 +41,7 @@ The "Group API Keys" dialog window allows the user to do the following:
  <img src="https://user-images.githubusercontent.com/13986875/216746900-97f06fe5-c204-43b7-8ff7-aaaf4c0b6a79.png">
 </div>
 
-
-
 </details>
-
 
 <details>
 <summary>Programmatic API Key Generation</summary>
@@ -53,7 +50,7 @@ The "Group API Keys" dialog window allows the user to do the following:
 
 In order to generate an API key for a user programmatically, you must create a login session for either the admin account or the account of the user for which you wish to create an API key.
 
-## Login:
+## Login via API
 ```bash
 curl '<your-heimdall-instance>:<PORT>/authn/login' \
   -H 'Content-Type: application/json' \
@@ -64,7 +61,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 - Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.
 - If your login is handled through a third party authentication service, you must complete the third party login flow programmatically or insert a user record into the database containing the email address of the user for which you wish to create the API key
 
-## The server will return a live JWT token in response:
+## The server will return a live JWT token in response
 
 ```json
 {
@@ -73,7 +70,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 }
 ```
 
-## The access token can then be used to issue an API key for a user:
+## The access token can then be used to issue an API key for a user
 ```bash
 curl 'http://localhost:8080/apikeys' \
   -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
@@ -90,7 +87,7 @@ curl 'http://localhost:8080/apikeys' \
   --compressed
 ```
 
-## The server will respond with the newly generated API key:
+## The server will respond with the newly generated API key
 ```json
 {
 	"id": "3", // This is the ID of the API key
