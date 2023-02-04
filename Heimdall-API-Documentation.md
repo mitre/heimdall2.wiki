@@ -28,6 +28,11 @@ On the "Update Groups" dialog window, click on "Manage API KEYS" link to open th
 The "Group API Keys" dialog window allows the user to do the following:
 * Add an API Key to the group
 * Regenerate an new API Key (if the old one is lost or compromised)
+* Delete an API Key 
+
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216746343-a416841f-c25e-451b-9c63-06dd37f5134d.png">
+</div>
 
 
 </details>
