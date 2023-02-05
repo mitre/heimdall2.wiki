@@ -1,50 +1,37 @@
-<details>
-<summary>Heimdall CRUD Capabilities</summary>
-
 # Heimdall CRUD Capabilities
 
 Heimdall provides the following capabilities via CRUD operations:
 
-* Upload scans from a pipeline of command line
-* Programmatic API Key Generation
-* Associate API keys to users and groups
+* [Upload scans from a pipeline or command line](#upload-evaluations-scans-via-curl)
+* [Programmatic API Key Generation](#programmatic-api-key-generation)
+* [Associate API keys to users and groups](#how-to-generate-api-keys-for-groups)
 
-</details>
+How to Generate API Keys for Groups
 
-<details>
-<summary>How to Generate an API Key for a Group</summary>
+# Upload evaluations scans via cURL
+To use API Keys, the environment variable API_KEY_SECRET must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)).
 
-# How to Generate an API Key for a Group
+To create a secret to be used with the API_KEY_SECRET run: `openssl rand -hex 33`
 
-Heimdall provides the ability for groups to have API key to be used with the API to communicate with the application via the CLI.
+Create an API key using the Heimdall frontend (within the edit user profile modal) and upload an evaluation with the following command
+```
+curl -F "data=@<Path to Evaluation File>" -F "filename=<Filename To Show in Heimdall>" -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
+```
+**NOTE the flags formats**
 
-To add a API key to a group, select "My Groups" from the user menu:
-<div align="center">
- <img src="https://user-images.githubusercontent.com/13986875/216745957-c8632fe0-50a1-4057-8ccc-c3d2b3dbe480.png">
-</div>
+|Flags                   | Description              |
+|------------------------|:-------------------------|
+|**-F "data=@ ..."**     |File(s) to be uploaded    |
+|**-F "filename= ..."**  |File(s) display name      |
+|**-H  "Authorization: Api-Key ..."**|API Key value |
 
-Select the "Edit" pencil icon to open the "Update Groups" dialog window:
-<div align="center">
- <img src="https://user-images.githubusercontent.com/13986875/216745900-37ccdf52-ee7f-4b0f-9a72-af7ae8909339.png">
-</div>
-On the "Update Groups" dialog window, click on "Manage API KEYS" link to open the "Group API Keys" dialog window:
-<div align="center">
- <img src="https://user-images.githubusercontent.com/13986875/216746343-a416841f-c25e-451b-9c63-06dd37f5134d.png">
-</div>
-The "Group API Keys" dialog window allows the user to do the following:
 
-* Add an API Key to the group
-* Regenerate an new API Key (if the old one is lost or compromised)
-* Delete an API Key 
+To upload multiple files at once (up to 100) use
+```
+curl -F "data=@<Path to first evaluation File>" -F "data=@<Path to second evaluation File>" ... -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
+```
 
-<div align="center">
- <img src="https://user-images.githubusercontent.com/13986875/216746900-97f06fe5-c204-43b7-8ff7-aaaf4c0b6a79.png">
-</div>
-
-</details>
-
-<details>
-<summary>Programmatic API Key Generation</summary>
+[top](#heimdall-crud-capabilities)
 
 # Programmatic API Key Generation
 
@@ -95,5 +82,34 @@ curl 'http://localhost:8080/apikeys' \
 	"apiKey": "eyJhbGciOi...kPrGBVDOU"
 }
 ```
-</details>
+[top](#heimdall-crud-capabilities)
 
+
+# How to Generate API Keys for Groups
+
+Heimdall provides the ability for groups to have API key to be used with the API to communicate with the application via the CLI.
+
+To add a API key to a group, select "My Groups" from the user menu:
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216745957-c8632fe0-50a1-4057-8ccc-c3d2b3dbe480.png">
+</div>
+
+Select the "Edit" pencil icon to open the "Update Groups" dialog window:
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216745900-37ccdf52-ee7f-4b0f-9a72-af7ae8909339.png">
+</div>
+On the "Update Groups" dialog window, click on "Manage API KEYS" link to open the "Group API Keys" dialog window:
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216746343-a416841f-c25e-451b-9c63-06dd37f5134d.png">
+</div>
+The "Group API Keys" dialog window allows the user to do the following:
+
+* Add an API Key to the group
+* Regenerate an new API Key (if the old one is lost or compromised)
+* Delete an API Key 
+
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/216746900-97f06fe5-c204-43b7-8ff7-aaaf4c0b6a79.png">
+</div>
+
+[top](#heimdall-crud-capabilities)
