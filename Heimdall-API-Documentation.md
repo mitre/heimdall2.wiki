@@ -9,6 +9,8 @@ Heimdall provides the following capabilities via CRUD operations:
 How to Generate API Keys for Groups
 
 # Upload evaluations scans via cURL
+Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line via `Users` or `Groups` API Keys.
+
 To use API Keys, the environment variable API_KEY_SECRET must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)).
 
 To create a secret to be used with the API_KEY_SECRET run: `openssl rand -hex 33`
