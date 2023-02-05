@@ -6,9 +6,8 @@ Heimdall provides the following capabilities via CRUD operations:
 * [Programmatic API Key Generation](#programmatic-api-key-generation)
 * [Associate API keys to users and groups](#how-to-generate-api-keys-for-groups)
 
-How to Generate API Keys for Groups
 
-# Upload evaluations scans via cURL
+## Upload evaluations scans via cURL
 Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line via `Users` or `Groups` API Keys.
 
 To use API Keys, the environment variable API_KEY_SECRET must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)).
@@ -35,11 +34,11 @@ curl -F "data=@<Path to first evaluation File>" -F "data=@<Path to second evalua
 
 [top](#heimdall-crud-capabilities)
 
-# Programmatic API Key Generation
+## Programmatic API Key Generation
 
 In order to generate an API key for a user programmatically, you must create a login session for either the admin account or the account of the user for which you wish to create an API key.
 
-## Login via API
+### Login via API
 ```bash
 curl '<your-heimdall-instance>:<PORT>/authn/login' \
   -H 'Content-Type: application/json' \
@@ -50,7 +49,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 - Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.
 - If your login is handled through a third party authentication service, you must complete the third party login flow programmatically or insert a user record into the database containing the email address of the user for which you wish to create the API key
 
-## The server will return a live JWT token in response
+### The server will return a live JWT token in response
 
 ```json
 {
@@ -59,7 +58,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 }
 ```
 
-## The access token can then be used to issue an API key for a user
+### The access token can then be used to issue an API key for a user
 ```bash
 curl 'http://localhost:8080/apikeys' \
   -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
@@ -76,7 +75,7 @@ curl 'http://localhost:8080/apikeys' \
   --compressed
 ```
 
-## The server will respond with the newly generated API key
+### The server will respond with the newly generated API key
 ```json
 {
 	"id": "3", // This is the ID of the API key
@@ -87,7 +86,7 @@ curl 'http://localhost:8080/apikeys' \
 [top](#heimdall-crud-capabilities)
 
 
-# How to Generate API Keys for Groups
+## How to Generate API Keys for Groups
 
 Heimdall provides the ability for groups to have API key to be used with the API to communicate with the application via the CLI.
 
