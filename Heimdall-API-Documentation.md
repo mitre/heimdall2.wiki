@@ -94,23 +94,36 @@ To add a API key to a group, select "My Groups" from the user menu:
 <div align="center">
  <img src="https://user-images.githubusercontent.com/13986875/216745957-c8632fe0-50a1-4057-8ccc-c3d2b3dbe480.png">
 </div>
-
+<br>
 Select the "Edit" pencil icon to open the "Update Groups" dialog window:
 <div align="center">
  <img src="https://user-images.githubusercontent.com/13986875/216745900-37ccdf52-ee7f-4b0f-9a72-af7ae8909339.png">
 </div>
+<br>
 On the "Update Groups" dialog window, click on "Manage API KEYS" link to open the "Group API Keys" dialog window:
 <div align="center">
  <img src="https://user-images.githubusercontent.com/13986875/216746343-a416841f-c25e-451b-9c63-06dd37f5134d.png">
 </div>
+<br>
 The "Group API Keys" dialog window allows the user to do the following:
 
 * Add an API Key to the group
 * Regenerate an new API Key (if the old one is lost or compromised)
 * Delete an API Key 
 
+***NOTE*** To create a new API Key users must provide their password 
+
 <div align="center">
- <img src="https://user-images.githubusercontent.com/13986875/216746900-97f06fe5-c204-43b7-8ff7-aaaf4c0b6a79.png">
+ <img src="https://user-images.githubusercontent.com/13986875/217095674-5c670fa5-5f98-42e4-bbb5-1dcac45e728c.png">
 </div>
 
+<br>
+Once the Add API Key is clicked a new API Key is generated. Provide a name for the key, copy and store the key value.
+
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/13986875/217097910-6fbf478e-ea53-428c-b3f6-249f1ff9ec9d.png">
+</div>
+
+***NOTE*** Currently the copy API Key button is not working all of the time, it copies the key separately, so please select the API key content and use the Copy keyboard (ctrl+c)
+ 
 [top](#heimdall-crud-capabilities)
