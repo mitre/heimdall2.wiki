@@ -8,6 +8,7 @@
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
    - Note: Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. In order to complete the actions which are actually part of the release process, you might need to cancel the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs))
 4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
+   - Note: make sure to actually run the container - don't assume that successfully building it is sufficient
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
    - Remove "## New Features" header if it's there, include "## What's New" in the description
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
