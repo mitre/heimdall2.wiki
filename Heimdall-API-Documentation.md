@@ -6,15 +6,14 @@ Heimdall provides the following capabilities via CRUD operations:
 * [Programmatic API Key Generation](#programmatic-api-key-generation)
 * [Associate API keys to users and groups](#how-to-generate-api-keys-for-groups)
 
+***NOTE:***
+* To use any available CRUD capabilities provided by Heimdall, the environment variable `API_KEY_SECRET` must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)). 
+* To create a secret to be used with the API_KEY_SECRET run: `openssl rand -hex 33` then assing the value to the variable in the .env configuration file:
+  - `API_KEY_SECRET=91f82f...082fee`
 
 ## Upload evaluations scans via cURL
-Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line via `Users` or `Groups` API Keys.
+Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line using `Users` or `Groups` API Keys.
 
-To use API Keys, the environment variable API_KEY_SECRET must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)).
-
-To create a secret to be used with the API_KEY_SECRET run: `openssl rand -hex 33`
-
-Create an API key using the Heimdall frontend (within the edit user profile modal) and upload an evaluation with the following command
 ```
 curl -F "data=@<Path to Evaluation File>" -F "filename=<Filename To Show in Heimdall>" -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
@@ -49,7 +48,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 - Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.
 - If your login is handled through a third party authentication service, you must complete the third party login flow programmatically or insert a user record into the database containing the email address of the user for which you wish to create the API key
 
-### The server will return a live JWT token in response
+### The server returns a live [JWT](https://jwt.io/) access token in response
 
 ```json
 {
@@ -58,16 +57,20 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 }
 ```
 
-### The access token can then be used to issue an API key for a user
+### The access token is used to issue an API key
+*NOTE:* Use the returned `accessToken` for the `-H 'Authorization: Bearer <accessToken>'`
+
+Issue an API key utilizing user identification (userID), the one returned by the login API call use:
 ```bash
 curl 'http://localhost:8080/apikeys' \
   -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
   -H 'Content-Type: application/json' \
   --data-raw '{"userId":"<User ID>","currentPassword":"<Password>"}' \
   --compressed
+```
 
-or
-
+Issue an API key utilizing the user email used for the login API call
+```bash
 curl 'http://localhost:8080/apikeys' \
   -H 'Authorization: Bearer eyJhbGc...rqA3Zo' \
   -H 'Content-Type: application/json' \
