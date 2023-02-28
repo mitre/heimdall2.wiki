@@ -19,7 +19,7 @@
 <img width="709" alt="Screen Shot 2023-01-03 at 4 01 02 PM" src="https://user-images.githubusercontent.com/57142072/210441752-b352373c-83bb-4f3f-a5dc-2c5d8b10bbb9.png">
 
 
-6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly
+6. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) works correctly by following the steps below.
   - Go to Heroku directly for deployment of Heimdall staging environment cause sometimes it take a while to automatically push out a new deployment.  
     - To manually deploy on Heroku:
       - Click on drop down menu then "Deploy a branch..."![Heroku Deploy](https://user-images.githubusercontent.com/112198118/211410566-efe52643-97c0-40fb-8852-c0d306a3d3fe.png)
