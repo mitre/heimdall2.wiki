@@ -1,10 +1,10 @@
-# Heimdall CRUD Capabilities
+# Heimdall API Capabilities
 
 Heimdall provides the following capabilities via CRUD operations:
 
-* [Upload scans from a pipeline or command line](#upload-evaluations-scans-via-curl)
-* [Programmatic API Key Generation](#programmatic-api-key-generation)
-* [Associate API keys to users and groups](#how-to-generate-api-keys-for-groups)
+* [Upload scans from a pipeline or Command Line (CMD)](#upload-evaluations-scans-via-curl)
+* [Programmatic User API Key Generation](#programmatic-api-key-generation)
+* [Generate Group API Keys](#how-to-generate-api-keys-for-groups)
 
 ***NOTE:***
 * To use any available CRUD capabilities provided by Heimdall, the environment variable `API_KEY_SECRET` must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)). 
@@ -91,9 +91,9 @@ curl 'http://localhost:8080/apikeys' \
 
 ## How to Generate API Keys for Groups
 
-Heimdall provides the ability for groups to have API key to be used with the API to communicate with the application via the CLI.
+Heimdall provides the ability for groups to have API key(s) that can be used to communicate with the application via the CLI.
 
-To add a API key to a group, select "My Groups" from the user menu:
+To add an API key to a group, select "My Groups" from the user menu:
 <div align="center">
  <img src="https://user-images.githubusercontent.com/13986875/216745957-c8632fe0-50a1-4057-8ccc-c3d2b3dbe480.png">
 </div>
