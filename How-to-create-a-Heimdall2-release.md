@@ -13,6 +13,7 @@
 4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
    - Note: make sure to actually run the container - don't assume that successfully building it is sufficient
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
+   - There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)
    - Remove "## New Features" header if it's there, include "## What's New" in the description
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
 
