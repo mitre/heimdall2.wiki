@@ -7,13 +7,13 @@
      - *Note: When running the `lerna` command in step 3, you will see what will be released. If the frontend is not one of those items, return to the instructions above (step 1.3).*
 2. Update the files `VERSION` (with the new version number) and `CHANGELOG` (just copy paste from the draft release markdown); make sure to commit and push the changes. You can commit directly to master.
    - Note that at the moment, we have some very brittle, version-checking that occurs in HDF-Converters' ASFF mapper, so we can only do patch version increments (i.e. out of vX.Y.Z, you can only change Z).
+   - Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)
 3. Create a release tag with `npx lerna version v2.x.x`
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
    - Note: Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. In order to complete the actions which are actually part of the release process, you might need to cancel the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs))
 4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
    - Note: make sure to actually run the container - don't assume that successfully building it is sufficient
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
-   - There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)
    - Remove "## New Features" header if it's there, include "## What's New" in the description
    - There is a dropdown on the draft release page that is used to do this. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string and pick the correct version from the list that should appear.
 
