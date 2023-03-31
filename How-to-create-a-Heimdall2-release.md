@@ -39,9 +39,10 @@
    - Not all users will have the proper authorization, so you might receive an error
 8. Click `Publish Release`
   - Note: You may need to cancel extraneous workflows again. ([SEE BELOW](#cancelling-workflow-runs))
-9. Validate heimdall-lite.mitre.org works
 
 ![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
+
+9. Validate heimdall-lite.mitre.org works
 
 10. Most probably, you'll also need to update and [release](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI) the SAF CLI as well
 
