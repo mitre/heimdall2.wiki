@@ -1,5 +1,9 @@
+<details>
+  <summary>Group API Key Class Diagram</summary>
+
 ## Backend
-The following modules, classes were modified
+The following modules, classes were contain actions that direct impact the Group API capability 
+
 ### apps/backend/src/apikeys/
  - apikey.controller.ts
  - apikey.model.ts
@@ -26,7 +30,7 @@ The following modules, classes were modified
 ![Groups_Api_Key_Class_Diagram-Backend drawio](https://user-images.githubusercontent.com/13986875/216655739-b55ee5c0-8b98-4109-a2a7-388f5cc2adbc.png)
 
 ## Frontend
-The following module was modified
+The following module was modified implementing the Group API capability 
 ### apps/frontend/src/components/global/groups/
  - GroupModal.vue
 
@@ -53,5 +57,5 @@ The following database tables were modified
 
 ### Class Diagram
 ![Groups_Api_Key_Class_Diagram-Database-backend drawio](https://user-images.githubusercontent.com/13986875/216644374-05816e40-b433-47fb-9bb8-3a71fee75790.png)
-
+</details>
 
