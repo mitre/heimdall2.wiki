@@ -1,5 +1,26 @@
 <details>
-  <summary>Group API Key Class Diagram</summary>
+  <summary>Tenable.SC Connection Capability</summary>
+
+## Additional Supporting `npm` package
+Added the [adm-zip](https://github.com/cthackers/adm-zip) library used to decompress (in memory) the received zip file from the `/scanResults{id}/downloads` endpoint
+### Installation
+```
+$ npm install adm-zip
+```
+### Frontend
+The following modules, classes contain actions that direct impact the Tenable.SC Connection capability 
+
+### apps/frontend/src/components/global/
+  - UploadNexus.vue
+
+The UploadNexus.vue is where the upload tabs are defined (Local Files, S3 Bucket, Splunk, Tenable, Samples)
+
+
+
+</details>
+
+<details>
+  <summary>Group API Capability</summary>
 
 ## Backend
 The following modules, classes were contain actions that direct impact the Group API capability 
