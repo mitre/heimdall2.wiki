@@ -6,15 +6,38 @@ Added the [adm-zip](https://github.com/cthackers/adm-zip) library used to decomp
 ### Installation
 ```
 $ npm install adm-zip
+and
+npm install --save-dev @types/node
 ```
 ### Frontend
 The following modules, classes contain actions that direct impact the Tenable.SC Connection capability 
 
-### apps/frontend/src/components/global/
+#### apps/frontend/src/components/global/
   - UploadNexus.vue
 
 The UploadNexus.vue is where the upload tabs are defined (Local Files, S3 Bucket, Splunk, Tenable, Samples)
+The Tenable.SC upload option is defined in this file file.
 
+### Tenable.SC GUI modules
+
+#### apps/frontend/src/components/global/upload_tabs/tenable
+  - TenableReader.vue
+  - AuthStep.vue
+  - FileList.vue
+
+***TenableReader.vue***: The main GUI for displaying the tenable query scans. Provides a step component displays progress through authentication and displaying scan results. Calls the authorization module authenticate the user 
+
+***AuthStep.vue***: Validates the inputted authentication tokens by login into the provided tenable instances (URL)
+
+***FileList.vue***: Main module that controls the options sent to the tenable_utils
+
+#### apps/frontend/src/utilities
+  - tenable_utils.ts
+
+***tenable_utils.ts***: Module containing the connections to the tenable instance via axios. Executes all queries.
+
+### Class Diagram
+![Tenable sc_Class_Diagram drawio](https://user-images.githubusercontent.com/13986875/236720470-d576c951-9996-4654-9415-8618657e234a.png)
 
 
 </details>
