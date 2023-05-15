@@ -1,10 +1,9 @@
 # Welcome to the Heimdall Wiki!
 
 
-The Heimdall Wiki provides a collection of content that informs about the capabilities and defines instruction on specifics of the Heimdall application.
+The Heimdall Wiki provides a collection of content that informs about the capabilities and defines instruction for the Heimdall application.
 
-The following content is provided:
-
+---
 |Content|Description |
 |-------|------------|
 |[Attribution](https://github.com/mitre/heimdall2/wiki/Attributions)|List main modules dependencies|
@@ -17,5 +16,5 @@ The following content is provided:
 |[Heimdall Server Deployment(s) Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Deployment(s)-Architecture)|Depicts the different methods of deployment for Heimdall|
 |[Heimdall Server Logical Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Logical-Architecture)|Depicts the Heimdall process and business logic (WIP)|
 |[How to create a Heimdall2 release](https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release)|Documents the process for creating a Heimdall release|
-|[Manual Attestations}(https://github.com/mitre/heimdall2/wiki/Manual-Attestations)|Defines instruction on how to conduct manual attestations (WIP)|
+|[Manual Attestations](https://github.com/mitre/heimdall2/wiki/Manual-Attestations)|Defines instruction on how to conduct manual attestations (WIP)|
 |[Troubleshooting](https://github.com/mitre/heimdall2/wiki/Troubleshooting)|List known issues while deploying Heimdall (WIP)|
