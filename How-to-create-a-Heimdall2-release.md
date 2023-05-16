@@ -4,13 +4,22 @@
     1. Ensure you have the most recent commits to Heimdall with `git pull`. 
     2. Run `yarn install`. Note that this may take a while and could require you to fix broken dependencies. If you have a yarn.lock file in your repo already, you can delete it before doing the `yarn install`.
     3. Make a new commit in `frontend`, if there hasn't been one already since the last release. At the moment, we need a commit in the Heimdall frontend directory so that Heimdall-lite has a version bump.  The reason is that if its release version number doesn't match with the monorepo's as a whole, then it creates a massive 'Heimdall is out of date' banner for no reason. Therefore, if there is no new commit in the Heimdall frontend, make a change to a file in a file within `apps/frontend`. For example, add a real or trivial change to a markdown file, or so on. 
-     - *Note: When running the `lerna` command in step 3, you will see what will be released. If the frontend is not one of those items, return to the instructions above (step 1.3).*
+     - *Note: When running the `lerna` command in step 3, you will see what will be released. If the frontend (`@mitre/heimdall-lite`) is not one of those items, return to the instructions above (step 1.3).*
 2. Update the files `VERSION` (with the new version number) and `CHANGELOG` (just copy paste from the draft release markdown); make sure to commit and push the changes. You can commit directly to master.
    - Note that at the moment, we have some very brittle, version-checking that occurs in HDF-Converters' ASFF mapper, so we can only do patch version increments (i.e. out of vX.Y.Z, you can only change Z).
    - Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)
 3. Create a release tag with `npx lerna version v2.x.x`
    - Note that we want to be very wary of doing a major version increment - please discuss internally before doing so.
    - Note: Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. In order to complete the actions which are actually part of the release process, you might need to cancel the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs))
+   - The results from the lerna command should like something like below. If `@mitre/heimdall-lite` is not shown, go back to step 1.
+```sh
+lerna notice cli v5.6.2
+lerna info current version 2.6.47
+lerna info Looking for changed packages since v2.6.47
+
+Changes:
+ - @mitre/heimdall-lite: 2.6.47 => 2.6.48
+```
 4. Verify that the container builds successfully ([SEE BELOW](#verifying-heimdall-builds-correctly))
    - Note: make sure to actually run the container - don't assume that successfully building it is sufficient
 5. Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
