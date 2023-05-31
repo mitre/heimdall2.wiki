@@ -55,6 +55,9 @@ Changes:
 
 10. Most probably, you'll also need to update and [release](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI) the SAF CLI as well
 
+The npm workflows will need to finish before moving forward with the SAF-CLI release. Reviewing the [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion.  
+_Note: This action may fail if HDF-Converters and/or InspectJS does not have a version update. Refer to the results of the `lerna` command previously ran_
+
 ## Verifying Heimdall Builds Correctly
 
 #### Push to Docker Hub
