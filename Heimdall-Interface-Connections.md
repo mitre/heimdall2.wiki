@@ -2,7 +2,7 @@
 <details>
   <summary>Instruction</summary>
 
-These instructions are for creating a `Splunk Docker Container` and connecting an Heimdall Lite for testing the interface.
+These instructions are for creating a `Splunk Docker Container` and connecting to Heimdall Lite for interface testing.
 
 ### Set Up Heimdall Lite
 1. To install and run Heimdall Lite in `Development Mode` following these steps:
@@ -14,11 +14,11 @@ These instructions are for creating a `Splunk Docker Container` and connecting a
       ```
       yarn install
       ```
-    - **Step 3**. Use the following command in the Heimdall2 directory to start up 'Development Mode':
+    - **Step 3**. Use the following command in the Heimdall2 directory to start up `Development Mode`:
       ```
       yarn start:dev
       ```
-    ***NOTE***: [refer here for more detailed instructions](https://github.com/mitre/heimdall2#for-developers).
+    ***NOTE***: [For additional instructions reference the official documentation for Heimdall2](https://github.com/mitre/heimdall2#for-developers).
 
 2. [Install Docker](https://docs.docker.com/get-docker/).
 
@@ -27,7 +27,7 @@ These instructions are for creating a `Splunk Docker Container` and connecting a
       ```
       docker pull splunk/splunk:latest
       ```
-    - **Step 2**. Create a `default.yml` file with the following content. These [custom configurations](https://github.com/mitre/saf/wiki/Splunk-Configuration) are used to allow the generated Splunk Enterprise container connectivity to the Heimdall instances.
+    - **Step 2**. Create a `default.yml` file with the following content. These [custom configurations](https://github.com/mitre/saf/wiki/Splunk-Configuration) are used to allow the generated Splunk Enterprise container to connect to the Heimdall Lite instance.
       ```
       splunk:
         conf:
@@ -72,12 +72,12 @@ These instructions are for creating a `Splunk Docker Container` and connecting a
 
         - `-e 'SPLUNK_PASSWORD=<PASSWORD>'` sets the password for the `admin` user.
 
-        - `-v '/ABSOLUTE/PATH/TO/default.yml:/tmp/defaults/default.yml'` mounts the `default.yml` file onto the container which then adjusts the default configuration files according to the settings in `default.yml`.
+        - `-v '/ABSOLUTE/PATH/TO/default.yml:/tmp/defaults/default.yml'` mounts the `default.yml` file onto the container which then adjusts the default configuration files according to the specified settings in `default.yml`.
 
     - **Steps 4**. Docker should now be starting up the container. Use the command `docker ps` to check the status of the container. When the container's status is `healthy`, it is ready to use.
 
 
-    ***NOTE***: [For additional instructions reference the official documentation](https://hub.docker.com/r/splunk/splunk/).
+    ***NOTE***: [For additional instructions reference the official documentation for Splunk in Docker](https://hub.docker.com/r/splunk/splunk/).
 
 ### Connecting Heimdall Lite to a Splunk Enterprise Container
 
