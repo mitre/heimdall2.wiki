@@ -35,9 +35,9 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
             value:
               directory: /opt/splunk/etc/system/default
               content:
-              kv:
-                limit: 10000000
-                maxchars: 1000000
+                kv:
+                  limit: 10000000
+                  maxchars: 1000000
           - key: props
             value:
               directory: /opt/splunk/etc/system/default
