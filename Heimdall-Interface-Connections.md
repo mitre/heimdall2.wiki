@@ -39,22 +39,22 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
                 limit: 10000000
                 maxchars: 1000000
           - key: props
-          value:
-            directory: /opt/splunk/etc/system/default
+            value:
+              directory: /opt/splunk/etc/system/default
               content:
-              HDF2Splunk:
-                SHOULD_LINEMERGE: false
-                EVENT_BREAKER_ENABLE: true
-                EVENT_BREAKER: ([\n]+)
-                TRUNCATE: 0
+                HDF2Splunk:
+                  SHOULD_LINEMERGE: false
+                  EVENT_BREAKER_ENABLE: true
+                  EVENT_BREAKER: ([\n]+)
+                  TRUNCATE: 0
           - key: server
-          value:
-            directory: /opt/splunk/etc/system/default
-            content:
-            httpServer:
-              crossOriginSharingPolicy: "*"
-              crossOriginSharingHeaders: "*"
-              disabled: 0
+            value:
+              directory: /opt/splunk/etc/system/default
+              content:
+                httpServer:
+                  crossOriginSharingPolicy: "*"
+                  crossOriginSharingHeaders: "*"
+                  disabled: 0
       ```
     - **Step 3**. Create a Splunk Enterprise container using the following command, replace `<PASSWORD>` with a [Splunk Enterprise compliant password](https://docs.splunk.com/Documentation/Splunk/latest/Security/Configurepasswordsinspecfile) and specify the absolute path to the `default.yml` file.
 
