@@ -9,6 +9,12 @@ JSONIX has the capability of using the XML Schema as a mapping object for forwar
 `docker run --rm -v "$(pwd)":/jsonix/ -w /jsonix eclipse-temurin:8-jre java -jar jsonix-schema-compiler-full-2.3.9.jar -generateJsonSchema -p CHECKLIST U_Checklist_Schema_V2.xsd`
 </details>
 
+This will generate the following files in the directory using the name provided in the `-p` flag:
+```bash
+|--- CHECKLIST.js
+|--- CHECKLIST.jsonschema
+```
+
 # Use JSONIX mapping object
 
 * Access the resulting .js file.
