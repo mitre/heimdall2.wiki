@@ -4,7 +4,7 @@
 
 These instructions are for creating a `Splunk Docker Container` and connecting to Heimdall Lite for interface testing.
 
-### Set Up Heimdall Lite
+### Set Up Heimdall Lite and the Splunk Enterprise Container
 1. To install and run Heimdall Lite in `Development Mode` following these steps:
     - **Step 1**. Retrieve the repository from GitHub using the following command:
       ```
@@ -56,15 +56,15 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
                   crossOriginSharingHeaders: "*"
                   disabled: 0
       ```
-    - **Step 3**. Create a Splunk Enterprise container using the following command, replace `<PASSWORD>` with a [Splunk Enterprise compliant password](https://docs.splunk.com/Documentation/Splunk/latest/Security/Configurepasswordsinspecfile) and specify the absolute path to the `default.yml` file.
+    - **Step 3**. Create a Splunk Enterprise container using the following command, replace `<PASSWORD>` with a [Splunk Enterprise compliant password](https://docs.splunk.com/Documentation/Splunk/latest/Security/Configurepasswordsinspecfile) and specify the path to the `default.yml` file.
 
         - OSX/Linux:
           ```
-          sudo docker run -d -p 8000:8000 -p 8089:8089 -e 'SPLUNK_START_ARGS=--accept-license' -e 'SPLUNK_PASSWORD=<PASSWORD>' -v '/ABSOLUTE/PATH/TO/default.yml:/tmp/defaults/default.yml' splunk/splunk:latest
+          sudo docker run -d -p 8000:8000 -p 8089:8089 -e 'SPLUNK_START_ARGS=--accept-license' -e 'SPLUNK_PASSWORD=<PASSWORD>' -v '/ENTER/PATH/TO/default.yml:/tmp/defaults/default.yml' splunk/splunk:latest
           ```
         - Windows:
           ```
-          docker run -d -p 8000:8000 -p 8089:8089 -e 'SPLUNK_START_ARGS=--accept-license' -e 'SPLUNK_PASSWORD=<PASSWORD>' -v '\ABSOLUTE\PATH\TO\default.yml:/tmp/defaults/default.yml' splunk/splunk:latest
+          docker run -d -p 8000:8000 -p 8089:8089 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=<PASSWORD>" -v "\ENTER\PATH\TO\default.yml:/tmp/defaults/default.yml" splunk/splunk:latest
           ```
         Command breakdown:
         - `-p 8000:8000 -p 8089:8089` exposes a port mapping from the host's 8000 and 8089 ports to the container's 8000 (user friendly frontend) and 8089 (REST API access) ports respectively.
@@ -72,14 +72,15 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
 
         - `-e 'SPLUNK_PASSWORD=<PASSWORD>'` sets the password for the `admin` user.
 
-        - `-v '/ABSOLUTE/PATH/TO/default.yml:/tmp/defaults/default.yml'` mounts the `default.yml` file onto the container which then adjusts the default configuration files according to the specified settings in `default.yml`.
+        - `-v '/ENTER/PATH/TO/default.yml:/tmp/defaults/default.yml'` mounts the `default.yml` file onto the container which then adjusts the default configuration files according to the specified settings in `default.yml`.
 
-    - **Steps 4**. Docker should now be starting up the container. Use the command `docker ps` to check the status of the container. When the container's status is `healthy`, it is ready to use.
+    - **Step 4**. Docker should now be starting up the container. Use the command `docker ps` to check the status of the container. When the container's status is `healthy`, it is ready to use.
 
+    - **Step 5**. Access `http://localhost:8000` and `https://localhost:8089` to ensure that the Splunk Enterprise container is accessible from your host ports. Log in on `http://localhost:8000` to access the Splunk Enterprise web interface.
 
     ***NOTE***: [For additional instructions reference the official documentation for Splunk in Docker](https://hub.docker.com/r/splunk/splunk/).
 
-### Connecting Heimdall Lite to a Splunk Enterprise Container
+### Connecting Heimdall Lite to the Splunk Enterprise Container
 
 1. Disable CORS on your browser. This can be achieved with Google Chrome using the following command to open a CORS-disabled tab:
 
