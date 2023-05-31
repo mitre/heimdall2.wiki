@@ -56,6 +56,8 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
                   crossOriginSharingHeaders: "*"
                   disabled: 0
       ```
+      ***NOTE***: The default.yml content is used to modify the appropriate `splunk` configuration. The `key:` tags specify the file to modify and the `directory:` tag specifies the file location.
+
     - **Step 3**. Create a Splunk Enterprise container using the following command, replace `<PASSWORD>` with a [Splunk Enterprise compliant password](https://docs.splunk.com/Documentation/Splunk/latest/Security/Configurepasswordsinspecfile) and specify the path to the `default.yml` file.
 
         - OSX/Linux:
@@ -64,15 +66,16 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
           ```
         - Windows:
           ```
-          docker run -d -p 8000:8000 -p 8089:8089 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=<PASSWORD>" -v "\ENTER\PATH\TO\default.yml:/tmp/defaults/default.yml" splunk/splunk:latest
+          docker run -d -p 8000:8000 -p 8089:8089 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=<PASSWORD>" -v "ENTER\PATH\TO\default.yml:/tmp/defaults/default.yml" splunk/splunk:latest
           ```
         Command breakdown:
+        - `-d` start the docker deamon. When combined with `docker run -d [other options] <image_name>` it runs the container in the background
         - `-p 8000:8000 -p 8089:8089` exposes a port mapping from the host's 8000 and 8089 ports to the container's 8000 (user friendly frontend) and 8089 (REST API access) ports respectively.
         - `-e 'SPLUNK_START_ARGS=--accept-license'` accepts the license agreement. This must be accepted to start up the container.
 
         - `-e 'SPLUNK_PASSWORD=<PASSWORD>'` sets the password for the `admin` user.
 
-        - `-v '/ENTER/PATH/TO/default.yml:/tmp/defaults/default.yml'` mounts the `default.yml` file onto the container which then adjusts the default configuration files according to the specified settings in `default.yml`.
+        - `-v` mount a volume (absolute paths needed). We can use `%cd%` (windows) or `$PWD` (OSX/Linux) to specify the current directory. In the given example `'/ENTER/PATH/TO/default.yml:/tmp/defaults/default.yml'` mounts the `default.yml` file onto the container which then adjusts the default configuration files according to the specified settings in `default.yml`.
 
     - **Step 4**. Docker should now be starting up the container. Use the command `docker ps` to check the status of the container. When the container's status is `healthy`, it is ready to use.
 
