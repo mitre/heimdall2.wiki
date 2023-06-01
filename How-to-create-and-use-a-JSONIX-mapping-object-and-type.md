@@ -24,7 +24,7 @@ This will generate the following files in the directory using the name provided 
 ## Create expected type from unmarshalling command
 
 To use the mapping object, a type must be generated and passed to the `jsonix-converter.ts`.  
-This type can be auto-generated using the QuickType library with the .jsonschema file created from the 
+This type can be auto-generated using the QuickType library with the .jsonschema file created from the above command
 
 <details><summary><h3>Example of Checklist jsonschema</h3></summary>
 
