@@ -1946,7 +1946,7 @@ This type can be auto-generated using the QuickType library with the .jsonschema
 </details>
 
 Use the following command line syntax to generate a file with the type structure to use.  
-`npx quicktype -l ts -s schema --src <PATH-TO-JSONSCHEMA-FILE> -o <PATH-TO-CREATE-FILE.ts> --runtime-typecheck`
+`npx quicktype -l ts -s schema --src <PATH-TO-JSONSCHEMA-FILE.jsonschema> -o <PATH-TO-CREATE-FILE.ts> --runtime-typecheck`
 
 You may find you will have to install quicktype if not install if you receive this message:  
 ```bash
