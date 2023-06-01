@@ -1956,4 +1956,5 @@ Ok to proceed? (y)
 ```
 The resulting file will contain both the type structure and a class for parsing json strings. This class is not necessary for Heimdall and can be removed.  
 The types should be updated to tighten the types from `any` by removing and/or updating the indexable fields (i.e. `[property: string]: any`).  
-Store the contents of the type in a `<FILE-NAME>.d.ts` file under the /types directory
+Store the contents of the type in a `<FILE-NAME>.d.ts` file under the /types directory.  
+Update from interface to types.
