@@ -1956,9 +1956,11 @@ Ok to proceed? (y)
 ```
 The resulting file will contain both the type structure and a class for parsing json strings. This class is not necessary for Heimdall and can be removed.  
 The types should be tightened up in a few ways.  For example, `any` should be substituted with actual types or `unknown`, allowance for generic indexable fields (i.e. `[property: string]: any`) should be removed unless that type is intended on being expandable in that fashion, and the syntax should be changed from `interface` to `type`.
-Store the contents of the type in a `<FILE-NAME>.d.ts` file under the /types directory.  
+
 ```js
 export interface Name { ...
 TO
 export type Name = { ...
 ```
+
+Store the contents of the type in a `<FILE-NAME>.d.ts` file under the /types directory.  
