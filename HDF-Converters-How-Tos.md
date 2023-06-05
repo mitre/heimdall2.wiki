@@ -2059,28 +2059,12 @@ The spreadsheet below contains the following headers and are defined as follows:
 
 
 <details><summary>Correlation Spreadsheet</summary>
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
-xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
-
-<meta name=ProgId content=OneNote.File>
-<meta name=Generator content="Microsoft OneNote 15">
-</head>
-
-<body lang=en-US style='font-family:Calibri;font-size:11.0pt'>
-<!--StartFragment-->
-
-<div style='direction:ltr'>
-
-
-
-Checklist | ChecklistFile     (intermediate Object found in Passthrough) | Typical Values   and/or StigViewer area | is Searchable? | HDF | Notes
--- | -- | -- | -- | -- | --
+Checklist | ChecklistFile     (intermediate Object found in Passthrough) | Typical Values   and/or StigViewer area | is Searchable? | HDF | Notes 
+-- | -- | -- | -- | -- | -- 
 ASSET | ChecklistAsset |   |   |   |  
 ROLE | role | Default None \|   Workstation \| Member Server \| Domain Controller |   |   |  
-ASSET_TYPE | assettype | Target Data   (Computing \| Non-Computing) |   |   |  
+ASSET_TYPE | assettype | Target Data   (Computing \| Non-Computing) |   |   |  |
 MARKING | marking | Target Data   (default CUI) |   |   | Hardcoded   to CUI:     private String marking = "CUI";
 HOST_NAME | hostname | Target Data |   |   |  
 HOST_IP | hostip | Target Data |   |   |  
@@ -2143,13 +2127,5 @@ COMMENTS | comments | Comments |   | profiles.controls.descriptions   as commen
 SEVERITY_OVERRIDE | severityOverride | ''\| low \| medium \|   high |   | profiles.controls.impact   through transformer | Does not have a   good display that the original severity was changed
 SEVERITY_JUSTIFICATION | severityJustification | Reason for   changing severity |   | profiles.controls.tags.severity_justification | Is not displayed   anywhere
 
-
-
-</div>
-
-<!--EndFragment-->
-</body>
-
-</html>
 
 </details>
