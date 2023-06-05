@@ -30,7 +30,7 @@ JSONIX has the capability of using the XML Schema as a mapping object for forwar
 
 ```mermaid
 graph TD;
-XLM_Schema --> Jsonix-schema-complier;
+XML_Schema --> Jsonix-schema-complier;
 Jsonix-schema-complier --> Mapping_Object;
 Jsonix-schema-complier --> JSON_Schema;
 JSON_Schema --> QuickType;
