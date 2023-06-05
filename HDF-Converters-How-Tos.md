@@ -9,7 +9,7 @@
     - [JSONIX Type Creation](#jsonixtype)
 - [Supplemental Information](#supp)
   - [Details on `jsonix-converter.ts` file](#jsonixconv)
-  - [Details on `jsonix-converter.ts` file](#jsonxintconv)
+  - [Details on `jsonix-intermediate-converter.ts` file](#jsonxintconv)
   - [Checklist](#checklist)
     - [StigViewer UI to CKL Mapping](#stigtockl)
 
