@@ -26,6 +26,26 @@ A collection of more specific types of mappers.
 
 JSONIX has the capability of using the XML Schema as a mapping object for forward and reverse translation of data. Since JSON objects are used in hdf-converters, the XML Schema needs to be converted to a JSON object that is used for the JSONIX library as a Context. There is a flag to also generate a `.jsonschema` that can be used to create a strongly typed object ensuring the results of the JSONIX library are correct.
 
+<details><summary>A visualization for how the JSONIX library is connected to the HDF-Converters:</summary>
+
+```mermaid
+graph TD;
+XLM_Schema --> Jsonix-schema-complier;
+Jsonix-schema-complier --> Mapping_Object;
+Jsonix-schema-complier --> JSON_Schema;
+JSON_Schema --> QuickType;
+QuickType --> JSONIX_Unmarshall_Type_Object;
+XML_String --> jsonix-converter.ts;
+JSONIX_Unmarshall_Type_Object --> jsonix-converter.ts;
+Mapping_Object --> jsonix-converter.toJsonix;
+jsonix-converter.ts --> jsonix-converter.toJsonix;
+jsonix-converter.toJsonix --> MAPPER;
+jsonix-converter.toJsonix -- Optional .-> jsonix-intermediate-converter.toIntermediateObject;
+Custom_Intermediate_Type_Object --> jsonix-intermediate-converter.toIntermediateObject;
+jsonix-intermediate-converter.toIntermediateObject --> MAPPER;
+```
+</details>
+
 #### JSONIX Mapping Object Creation <a name="jsonixmap"></a>
 
 * Use the [map generation page](https://github.com/mitre/jsonix/wiki/Create-JSONIX-Mapping) found on the JSONIX wiki to generate the module factory file with the `-generateJsonSchema` flag to create an additional file used to create a type for marshalling/unmarshalling functions.
