@@ -15,7 +15,7 @@
 
 ## Introduction <a name="intro"></a>
 
-The purpose of this page is to contain content for how-tos and/or links to step by step instructions for some of the more specific HDF-Converter Maps. If you are just getting started on making mappers for HDF-Converters, please visit [Editing HDF Mapper and Converter Creation Guide](https://github.com/mitre/saf/wiki/HDF-Mapper-and-Converter-Creation-Guide-(for-SAF-CLI-&-Heimdall2)).  
+The purpose of this page is to assist developer with creation of HDF Converters and Mappers contain content for how-tos and/or links to step by step instructions for some of the more specific HDF-Converter Maps. If you are just getting started on making mappers for HDF-Converters, please visit [Editing HDF Mapper and Converter Creation Guide](https://github.com/mitre/saf/wiki/HDF-Mapper-and-Converter-Creation-Guide-(for-SAF-CLI-&-Heimdall2)).  
 This page also contains information to help explain some of the mapping decisions.
 
 ## How-Tos <a name="howto"></a>
