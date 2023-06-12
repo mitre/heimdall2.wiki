@@ -24,7 +24,8 @@ A collection of more specific types of mappers.
 
 ### JSONIX Library <a name="jsonix"></a>
 
-JSONIX has the capability of using the XML Schema as a mapping object for forward and reverse translation of data. Since JSON objects are used in hdf-converters, the XML Schema needs to be converted to a JSON object that is used for the JSONIX library as a Context. There is a flag to also generate a `.jsonschema` that can be used to create a strongly typed object ensuring the results of the JSONIX library are correct.
+JSONIX has the capability of using the XML Schema as a mapping object for forward and reverse translation of data. Since JSON objects are used in hdf-converters, the XML Schema needs to be converted to a JSON object that is used for the JSONIX library as a Context. There is a flag to also generate a `.jsonschema` that can be used to create a strongly typed object ensuring the results of the JSONIX library are correct.  
+These files can be saved in the HDF Converters library under `schemas`.
 
 <details><summary>A visualization for how the JSONIX library is connected to the HDF-Converters:</summary>
 
