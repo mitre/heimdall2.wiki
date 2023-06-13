@@ -49,14 +49,15 @@ Changes:
 
 ![Build Status Indicators](https://raw.githubusercontent.com/mitre/docs-mitre-inspec/master/images/Verify%20Heimdall%20Docker%20Hub%20Build%20Passes.png)
 
-2. Make sure you have an existing Heimdall deployment with Docker Compose
-3. Ensure you have setup your docker secrets with `./setup-docker-env.sh`
-4. Build (or pull) the image.
-  - If you want to build the image locally for testing, edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
-  - If you want to grab the latest version of Heimdall from DockerHub, edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release.
-  - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; if you are building the Heimdall image locally, make sure to run `docker compose build`.
-5. Remove any existing database content: `rm -rf data/`
-6. Ensure the container starts successfully. Run `docker compose up`. You should be able to access Heimdall in your browser at `https://localhost:443` (note that you will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes).
+_NOTE: If this is your first time running Heimdall via the docker image, consider referencing the [README](https://github.com/mitre/heimdall2#heimdall-server---docker)._
+
+2. Ensure you have setup your docker secrets with `./setup-docker-env.sh`
+3. Build (or pull) the image.
+    - If you want to build the image locally for testing, edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
+    - If you want to use the latest version of Heimdall from DockerHub, edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release.
+    - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; if you are building the Heimdall image locally, make sure to run `docker compose build`.
+4. Remove any existing database content: `rm -rf data/`
+5. Ensure the container starts successfully. Run `docker compose up`. You should be able to access Heimdall in your browser at `https://localhost:443` (note that you will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes).
 
 </details>
 
@@ -81,7 +82,7 @@ Changes:
     - Results Table / Marking Results as Viewed
     - Exports
 3. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps)
-    - Not all users will have the proper authorization, so you might receive an error
+    - _Note: If you receive an error rather than the picture below, you may not have the proper authorization. In this case, reach out to the team to request proper authorization._
 ![Screenshot 2023-06-13 at 9 20 43 AM](https://github.com/mitre/heimdall2/assets/32680215/7a442916-acdc-48bc-b7d0-7e52e23b16dc)
 
 
@@ -107,17 +108,18 @@ Changes:
 <details>
   <summary>7. Validate heimdall-lite.mitre.org works</summary>
 
-- Go to heimdall-lite.mitre.org.
+- Go to [heimdall-lite.mitre.org.](https://heimdall-lite.mitre.org/)
 - Hard refresh the website to get the latest (you may have to wait several minutes for the Heroku promotion to be in effect).
 - Confirm that there is no warning message about the version on the screen.
 
 </details>
 
 <details>
-  <summary>8. *Recommended*: Update and [release](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI) the SAF CLI as well</summary>
+  <summary>8. *Recommended*: Update and Release the SAF CLI</summary>
 
-The npm workflows will need to finish before moving forward with the SAF-CLI release. Reviewing the [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion.  
-_Note: This action may fail if HDF-Converters and/or InspectJS does not have a version update. Refer to the results of the `lerna` command previously ran_
+- Wait for the npm workflows to finish before releasing the SAF-CLI release. Monitor [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion.
+- Follow the [SAF CLI release instructions](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI)
+- _Note: This action may fail if HDF-Converters and/or InspectJS does not have a version update. Refer to the results of the `lerna` command previously ran_
 
 </details>
 
