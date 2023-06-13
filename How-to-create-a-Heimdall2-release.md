@@ -117,7 +117,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 <details>
   <summary>8. *Recommended*: Update and Release the SAF CLI</summary>
 
-- Wait for the npm workflows to finish before releasing the SAF-CLI release. Monitor [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion.
+- Wait for the npm workflows to finish before releasing the SAF-CLI release. Monitor [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion. _Note: Any components of the monorepo that do not have a new version (ex: InSpecJS, HDF Converters) may appropriately fail to push to npm because they do not have an updated version._
 - Follow the [SAF CLI release instructions](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI)
 - _Note: This action may fail if HDF-Converters and/or InspectJS does not have a version update. Refer to the results of the `lerna` command previously ran_
 
