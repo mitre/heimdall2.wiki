@@ -11,6 +11,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |[Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)|Full list of available variables utilized to configure Heimdall|
 |[External Authentication Only](https://github.com/mitre/heimdall2/wiki/External-Authentication-Only)|How to configure Heimdall for external authentication|
 |[HDF Converters How Tos](https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos)|How tos for HDF Converters|
+|[HDF Converter Mappings](https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings)|Mappings between 3rd party formats and HDF|
 |[Heimdall API Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation)|List of Heimdall CRUD operations|
 |[Heimdall Class Diagrams](https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams)|The Heimdall architecture, classes and entity relationship diagram (DRAFT)|
 |[Heimdall Processes Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation)|Documents logic updates implemented to Heimdall, includes class and module diagrams|
