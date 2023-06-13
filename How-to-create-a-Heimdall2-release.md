@@ -5,8 +5,10 @@
     
 1. Ensure you have the most recent commits to Heimdall with `git pull`. 
 2. Run `yarn install`. Note that this may take a while and could require you to fix broken dependencies. If you have a yarn.lock file in your repo already, you can delete it before doing the `yarn install`.
-3. Make a new commit in `frontend`, if there hasn't been one already since the last release. At the moment, we need a commit in the Heimdall frontend directory so that Heimdall-lite has a version bump.  The reason is that if its release version number doesn't match with the monorepo's as a whole, then it creates a massive 'Heimdall is out of date' banner for no reason. Therefore, if there is no new commit in the Heimdall frontend, make a change to a file in a file within `apps/frontend`. For example, add a real or trivial change to a markdown file, or so on. 
-     - *Note: When running the `lerna` command in step 3, you will see what will be released. If the frontend (`@mitre/heimdall-lite`) is not one of those items, return to the instructions above (step 1.3).*
+3. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none (ex: the latest commit in frontend is v2.X.X), make a new commit in `frontend`. 
+     - **Explanation**: At the moment, a commit in the Heimdall frontend directory is required so that Heimdall-lite has a version bump, allowing the Heimdall-lite version number to match the overall repository version number. If the version numbers do not match, a warning message reading 'Heimdall is out of date' will display on Heimdall-lite. 
+     - **What to Change**: If there is no new commit in the Heimdall frontend, make a change to a file in a file within `apps/frontend`. For example, you could add a real or trivial change to a markdown file, .gitignore file, etc. 
+     - *Note: You can verify this step when running the `lerna` command in step 3, where you will see what will be released. If the frontend (`@mitre/heimdall-lite`) is not one of those items, return to the instructions above (step 1.3).*
 </details>
 
 <details>
@@ -24,7 +26,7 @@
    
    - Run `npx lerna version v2.x.x`
    - _Note: Major version increments are a significant decision - please discuss internally before considering changing the major version._
-   - _Note: Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. In order to complete the actions which are actually part of the release process, you might need to cancel the Dependabot PRs._ ([SEE BELOW](#cancelling-workflow-runs))
+   - Consider prioritizing the actions required for the release by canceling the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs)). Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. 
    - The results from the lerna command should like something like below. If `@mitre/heimdall-lite` is not shown, go back to step 1.
 
 ```sh
