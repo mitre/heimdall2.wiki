@@ -5,6 +5,7 @@
 
 
 scanner results properties
+```
 "archive_ts": tags.archive_ts
 "classification": tags.classification
 "created": preserved``
@@ -29,9 +30,10 @@ scanner results properties
 "sha256": id
 "size": tags.size
 "type": name
+```
 
 moldy properties:
-"score": impact
+``` "score": impact
 "sections": [
 	{
 		"auto_collapse": always null not preserved
@@ -50,11 +52,11 @@ moldy properties:
 		"title_text": code_desc
 	}
 ]
-
+```
 stigma properties:
 
 
-	"score": impact
+        "score": impact
 	"sections": [
 		{
 			"auto_collapse": always false not preserved
