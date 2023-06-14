@@ -8,7 +8,7 @@ scanner results properties
 ```
 "archive_ts": tags.archive_ts
 "classification": tags.classification
-"created": preserved``
+"created": tags.created
 "drop_file": always false not preserved
 "expiry_ts": tags.expiry_ts
 "response": {
@@ -17,12 +17,12 @@ scanner results properties
 		"service_completed": start_time
 		"service_started": run_time (as service_started-service_completed)
 	},
-	"service_context": (alwasy null not preserved)
-	"service_debug_info": (alwasy null not preserved)
+	"service_context": tags.service_context
+	"service_debug_info": tags.service_debug_info
 	"service_name": title``
-	"service_tool_version": (alwasy empty not preserved)
+	"service_tool_version": tags.service_tool_version
 	"service_version": saved as version for hdf
-	"supplementary": (alwasy empty not preserved)
+	"supplementary": tags.supplementary
 },
 "result": {
 {<shown by scanner below>}
