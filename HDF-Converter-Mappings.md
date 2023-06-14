@@ -1,7 +1,7 @@
 # Details on the mappings between 3rd party formats and the Heimdall Data Format
 
 ## Conveyor
-   in the controls, properties that are not able to map directly into a heimdall property are put into the code_desc, additionally a handful of properties are not saved, as they are always empty in the orignal file. The below shows properties for an indiviudal scanner, (one control in heimdall) 
+   in the controls, properties that are not able to map directly into a heimdall property are put into the code_desc, additionally a handful of properties are not saved, as they are always empty in the original file. The below shows properties for an individual scanner, (one control in heimdall). All data is still preserved in the passthrough of the hdf.
 
 
 scanner results properties
