@@ -76,7 +76,7 @@ stigma properties:
 		}
 	]
 
-	CodeQuality properites
+CodeQuality properites
 
 	"score": impact
 	"sections": [
