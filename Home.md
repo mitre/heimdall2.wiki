@@ -14,6 +14,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |[HDF Converter Mappings](https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings)|Mappings between 3rd party formats and HDF|
 |[Heimdall API Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation)|List of Heimdall CRUD operations|
 |[Heimdall Class Diagrams](https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams)|The Heimdall architecture, classes and entity relationship diagram (DRAFT)|
+|[Heimdall Interface Connections](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections)| Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)
 |[Heimdall Processes Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation)|Documents logic updates implemented to Heimdall, includes class and module diagrams|
 |[Heimdall Server Deployment(s) Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Deployment(s)-Architecture)|Depicts the different methods of deployment for Heimdall|
 |[Heimdall Server Logical Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Logical-Architecture)|Depicts the Heimdall process and business logic (WIP)|
