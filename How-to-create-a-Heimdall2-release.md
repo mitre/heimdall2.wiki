@@ -81,6 +81,9 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
     - OAuth Login
     - Results Table / Marking Results as Viewed
     - Exports
+    - Tags
+    - Groups
+    - API keys
 3. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps)
     - _Note: If you receive an error rather than the picture below, you may not have the proper authorization. In this case, reach out to the team to request proper authorization._
 ![Screenshot 2023-06-13 at 9 20 43 AM](https://github.com/mitre/heimdall2/assets/32680215/7a442916-acdc-48bc-b7d0-7e52e23b16dc)
