@@ -20,4 +20,5 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |[Heimdall Server Logical Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Logical-Architecture)|Depicts the Heimdall process and business logic (WIP)|
 |[How to create a Heimdall2 release](https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release)|Documents the process for creating a Heimdall release|
 |[Manual Attestations](https://github.com/mitre/heimdall2/wiki/Manual-Attestations)|Defines instruction on how to conduct manual attestations (WIP)|
+|[Splunk Interfacing Guide](https://github.com/mitre/heimdall2/wiki/Splunk-Interfacing-Guide)|Information and instructions on interfacing with Splunk using Heimdall|
 |[Troubleshooting](https://github.com/mitre/heimdall2/wiki/Troubleshooting)|List known issues while deploying Heimdall (WIP)|
