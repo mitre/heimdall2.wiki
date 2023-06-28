@@ -109,7 +109,19 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 </details>
 
 <details>
-  <summary>7. Validate heimdall-lite.mitre.org works</summary>
+
+  <summary>7. Validate that the workflows associated with the release succeeded.</summary>
+
+<img width="635" alt="image" src="https://github.com/mitre/heimdall2/assets/2015821/d6f84d3e-a282-4a71-837d-7d7d1b015666">
+
+   - Heimdall Lite and Heimdall Server should both have successfully been pushed to the appropriate repositories (Dockerhub, Ironbank, hopefully Github Container Registry soon)
+   - The 'Deploy to Github Pages' workflow completing triggers the 'pages build and deployment' workflow, which is what actually updates heimdall-lite.mitre.org (see #8)
+   - The Github Packages/NPM workflow will most probably fail at the top level - this is fine - you need to click into it to see that the packages that were updated this release were actually published, the other ones will try to publish and correctly fail at doing so
+
+</details>
+
+<details>
+  <summary>8. Validate heimdall-lite.mitre.org works</summary>
 
 - Go to [heimdall-lite.mitre.org.](https://heimdall-lite.mitre.org/)
 - Hard refresh the website to get the latest (you may have to wait several minutes for the Heroku promotion to be in effect).
@@ -118,7 +130,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 </details>
 
 <details>
-  <summary>8. *Recommended*: Update and Release the SAF CLI</summary>
+  <summary>9. *Recommended*: Update and Release the SAF CLI</summary>
 
 - Wait for the npm workflows to finish before releasing the SAF-CLI release. Monitor [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion. _Note: Any components of the monorepo that do not have a new version (ex: InSpecJS, HDF Converters) may appropriately fail to push to npm because they do not have an updated version._
 - Follow the [SAF CLI release instructions](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI)
