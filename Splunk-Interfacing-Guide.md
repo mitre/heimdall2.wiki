@@ -2,8 +2,7 @@
 
 ## Table of Contents
 
-- [Splunk Interfacing Guide](#splunk-interfacing-guide)
-  - [Table of Contents](#table-of-contents)
+- [Splunk Interfacing Guide]
   - [Login via Heimdall](#login-via-heimdall)
   - [Splunk Set Up](#splunk-set-up)
   - [Splunk Data](#splunk-data)
