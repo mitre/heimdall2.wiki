@@ -2,11 +2,10 @@
 
 ## Table of Contents
 
-- [Splunk Interfacing Guide]
-  - [Login via Heimdall](#login-via-heimdall)
-  - [Splunk Set Up](#splunk-set-up)
-  - [Splunk Data](#splunk-data)
-  - [Splunk Indexes](#splunk-indexes)
+- [Login via Heimdall](#login-via-heimdall)
+- [Splunk Set Up](#splunk-set-up)
+- [Splunk Data](#splunk-data)
+- [Splunk Indexes](#splunk-indexes)
 
 ## Login via Heimdall
 
