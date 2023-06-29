@@ -18,6 +18,10 @@ Accessing a Splunk instance from Heimdall requires the input of the following in
 - `hostname`: The domain name for the desired Splunk instance. Include port number if available.
 - `index`: A valid index name within the referenced Splunk instance. [See section 'Splunk Indexes' for more details](#splunk-indexes)
 
+An example of a valid login response in Heimdall:
+
+<img width="1201" alt="login" src="https://github.com/mitre/heimdall2/assets/106095667/06074c12-c255-464e-ac08-038d8c1ce336">
+
 ## Splunk Set Up
 
 The default configuration for a Splunk instance can result in data loss or interfacing errors when communicating with Heimdall. It is highly recommended to [change these default configurations as specified here](https://github.com/mitre/saf/wiki/Splunk-Configuration).
