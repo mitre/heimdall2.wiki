@@ -55,6 +55,7 @@ The default values are centered towards Active Directory, but Heimdall will work
  - ``LDAP_SEARCHFILTER``: Your LDAP search filter (Defaults to ``sAMAccountName={{username}}`` for AD users)
  - ``LDAP_NAMEFIELD``: The field that contains your LDAP users' full name. (Defaults to ``name`` for AD users)
  - ``LDAP_MAILFIELD``: The field that contains your LDAP users' email address. (Defaults to ``mail`` for AD users)
+**Note: Make sure you set EXTERNAL_URL properly as well.
 
 #### Google:
 Create a Google Cloud Platform project and enable Oauth 2.0. For more instructions see [this](https://support.google.com/cloud/answer/6158849?hl=en).
@@ -62,6 +63,7 @@ Create a Google Cloud Platform project and enable Oauth 2.0. For more instructio
 - ``GOOGLE_CLIENTSECRET``: Your application's client secret (No default, must be set if using Google Login)
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/google/callback`
+**Note: Make sure you set EXTERNAL_URL properly as well.
 
 
 #### GitHub: 
@@ -72,6 +74,7 @@ You can use a GitHub OAuth App for this. Generate one [here](https://github.com/
  - ``GITHUB_ENTERPRISE_INSTANCE_API_URL``: GitHub Enterprise Instance API URL (Defaults to ``https://api.github.com/``)
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/github/callback`
+**Note: Make sure you set EXTERNAL_URL properly as well.
 
 
 #### GitLab: 
@@ -81,6 +84,7 @@ Use a GitLab application for this, generate one [here](https://docs.gitlab.com/e
  - ``GITLAB_BASEURL``: The base URL for your Gitlab instance (Defaults to ``https://gitlab.com``)
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/gitlab/callback`
+**Note: Make sure you set EXTERNAL_URL properly as well.
 
 
 #### Okta:
@@ -90,6 +94,7 @@ Create an OAuth 2.0 app in Okta. For more instructions see [this](https://develo
  - ``OKTA_CLIENTSECRET``: Your application's client secret (No default, must be set if using Okta login)
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/okta/callback`
+**Note: Make sure you set EXTERNAL_URL properly as well.
 
 
 #### Open ID Connect
@@ -103,5 +108,6 @@ Use your own services supporting the [Open ID Connect Standard](https://openid.n
  - ``OIDC_CLIENT_SECRET``: Your OIDC Client Secret (No default, must be set if using OIDC login)
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/oidc/callback`
+**Note: Make sure you set EXTERNAL_URL properly as well.
 
 **Note: All user emails must be "verified" by your OIDC provider to prevent unauthorized access. With Keycloak for example, this is a field on the user's page in settings.**
