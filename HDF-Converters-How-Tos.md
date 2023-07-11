@@ -1,3 +1,5 @@
+<details><summary>Common HDF-Converters Information</summary>
+
 # Index for how-to guides for HDF Converters
 
 ## Table of Contents
@@ -2127,6 +2129,9 @@ FINDING_DETAILS | findingDetails | Findings |   | profiles.controle.results.cod
 COMMENTS | comments | Comments |   | profiles.controls.descriptions   as comments | Displayed as   Comments full text area and uses setCheckComment as updater
 SEVERITY_OVERRIDE | severityOverride | ''\| low \| medium \|   high |   | profiles.controls.impact   through transformer | Does not have a   good display that the original severity was changed
 SEVERITY_JUSTIFICATION | severityJustification | Reason for   changing severity |   | profiles.controls.tags.severity_justification | Is not displayed   anywhere
+</details>
+</details>
 
+<details><summary>Nessus Converter Information</summary>
 
 </details>
