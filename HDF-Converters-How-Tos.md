@@ -2135,7 +2135,7 @@ SEVERITY_JUSTIFICATION | severityJustification | Reason for   changing severity 
 <details><summary>Nessus Converter Information</summary>
 
 Nessus scan reports (`.nessus` files) are XML files. The basic structure of a Nessus scan report is as follows. 
-```
+```xml
 <Report>
     <ReportHost>
         <HostProperties>
@@ -2153,7 +2153,7 @@ Note that a report can have more than one `<ReportHost>` element, to represent a
 Each control checked as part of a scan profile is recorded as a `<ReportItem>` element. Nessus scans are conducted as a set of plugins, where each plugin can run an arbitrary number of controls.
 
 A sample of an individual `<ReportItem>` will look something like the following:
-```
+```xml
 <ReportItem port="0" svc_name="general" protocol="tcp" severity="3" pluginID="21157" pluginName="Unix Compliance Checks" pluginFamily="Policy Compliance">
 <cm:compliance-check-name>RHEL-08-040341 - The RHEL 8 SSH daemon must prevent remote hosts from connecting to the proxy display.</cm:compliance-check-name>
 <cm:compliance-benchmark-version>1.9.0</cm:compliance-benchmark-version>
