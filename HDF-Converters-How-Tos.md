@@ -2212,7 +2212,6 @@ X11UseLocalhost yes</cm:compliance-solution>
 The Nessus mapper that parses these files can be found at at `libs/hdf-converters/src/nessus-mapper.ts`. 
 
 Notes:
-- The Nessus mapper strips off the namespace of each element when it loads the scan as XML (ex. the `cm:` in the elements like `cm:compliance-full-id>` in the example above).
+- The Nessus mapper strips off the namespace of each element when it loads the scan as XML (ex. the `cm:` in the elements like <`cm:compliance-full-id>` in the example above will be removed).
 - The Nessus mapper populates the OHDF schema using the fields starting with `compliance-*`. If for any reason it cannot find those fields, it falls back on using the overall plugin information in the attributes of the `<ReportItem>` tag.
-- 
 </details>
