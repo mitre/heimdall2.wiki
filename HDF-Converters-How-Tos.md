@@ -2134,6 +2134,8 @@ SEVERITY_JUSTIFICATION | severityJustification | Reason for   changing severity 
 
 <details><summary>Nessus Converter Information</summary>
 
+# How to Convert a nessus XML to HDF
+
 Nessus scan reports (`.nessus` files) are XML files. The basic structure of a Nessus scan report is as follows. 
 ```xml
 <Report>
