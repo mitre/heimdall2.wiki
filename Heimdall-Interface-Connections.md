@@ -4,7 +4,6 @@
 
 ## Splunk Interfacing Guide
 ## Table of Contents
-
 - [Login via Heimdall](#login-via-heimdall)
 - [Splunk Set Up](#splunk-set-up)
 - [Splunk Data](#splunk-data)
@@ -186,4 +185,48 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
 ### AWS S3
 <details>
   <summary>Instruction</summary>
+
+## Table of Contents
+- [Login via Heimdall](#login-via-heimdall)
+- [CORS Configuration](#cors-configuration)
+
+
+## Login via Heimdall
+
+Accessing an AWS S3 bucket via the Heimdall interface requires the input of the following information:
+
+- `User Account Access Token`: The user that has access to the required buckets Access Token.
+- `User Account Secret Token`: The user that has access to the required buckets Secret Token.
+- `Bucket Region`: The region name where the bucket is located, defaults to us-east-1.
+![image](https://github.com/mitre/heimdall2/assets/13986875/584b5a5e-0de5-4f70-b43e-292c13e0fac3)
+
+- `Basic Login`: Allows for the connection to occur without using multi-factor-authentication (MFA)
+- `Bucket name`: The bucket name containing scans to be imported into Heimdall
+![image](https://github.com/mitre/heimdall2/assets/13986875/48a2bc05-8a46-48f4-9284-9c94ca75ca3a)
+
+
+## CORS Configuration
+In order to allow Heimdall to connect to an AWS S3 bucket, we need to [add a Cross-Origin Resource Sharing policy](https://docs.aws.amazon.com/AmazonS3/latest/userguide/enabling-cors-examples.html) within the AWS Console.
+Some examples on how to accomplish is provide in the [CORS configuration](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html#cors-example-1) web page
+
+The following rule configuration is sufficient, however the allowed origin attribute (AllowedOrigins) needs to reflect the domain where Heimdall is deployed.
+```
+[
+    {
+        "AllowedHeaders": [
+            "*"
+        ],
+        "AllowedMethods": [
+            "GET",
+            "HEAD"
+        ],
+        "AllowedOrigins": [
+            "https://heimdall.your.site.here/"
+        ],
+        "ExposeHeaders": [],
+        "MaxAgeSeconds": 3000
+    }
+]
+```
+
 </details>
