@@ -27,7 +27,7 @@ An example of a valid login request in Heimdall:
 
 The default configuration for a Splunk instance can result in data loss or interfacing errors when communicating with Heimdall. It is highly recommended to [change these default configurations as specified here](https://github.com/mitre/saf/wiki/Splunk-Configuration).
 
-To use a Splunk Docker Image for the purpose of testing the interface, references the instruction provide in the [Splunk Docker Image](#splunk-docker-image) section in this document.
+To use a Splunk Docker Image for the purpose of testing the interface, reference the instructions provided in the [Splunk Docker Image](#splunk-docker-image) section.
 
 ## Splunk Data
 
