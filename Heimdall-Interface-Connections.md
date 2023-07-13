@@ -202,7 +202,7 @@ Once the API Keys are available authenticate to tenable.sc by providing the foll
 
 ![image](https://github.com/mitre/heimdall2/assets/13986875/5e87c53e-66d7-4cea-a4ff-d2c1051bdf19)
 
-## Import Sans from Tenable.SC
+## Import Scans from Tenable.SC
 To download scans from the tenable.sc select one of the options `Today's`, `30 Days`,  `60 Days`, or `90 Days`.
 
 To load available scans select the scans and click on the into Heimdall click on the `Load Selected` icon
