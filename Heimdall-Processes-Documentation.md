@@ -46,7 +46,7 @@ The Tenable.SC upload option is defined in this file file.
   <summary>Group API Capability</summary>
 
 ## Backend
-The following modules, classes were contain actions that direct impact the Group API capability 
+The following modules, classes were modified implementing the Group API capability 
 
 ### apps/backend/src/apikeys/
  - apikey.controller.ts
