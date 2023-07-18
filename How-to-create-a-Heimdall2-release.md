@@ -54,11 +54,11 @@ Changes:
 _NOTE: If this is your first time running Heimdall via the docker image, consider referencing the [README](https://github.com/mitre/heimdall2#heimdall-server---docker)._
 
 2. Ensure you have setup your docker secrets with `./setup-docker-env.sh`
-3. Build (or pull) the image.
-    - If you want to build the image locally for testing:
+3. Build (or pull) the image for testing.
+    - If you want to build the image locally:
        - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
        - Run `docker compose build`.
-    - If you want to use the latest version of Heimdall from DockerHub
+    - If you want to pull the latest version of Heimdall from DockerHub
        - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. _Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release._
        - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; 
 4. Remove any existing database content: `rm -rf data/`
