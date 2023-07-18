@@ -59,7 +59,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
        - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
        - Run `docker compose build`.
     - If you want to use the latest version of Heimdall from DockerHub
-       - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release.
+       - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. _Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release._
        - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; 
 4. Remove any existing database content: `rm -rf data/`
 5. Ensure the container starts successfully. Run `docker compose up`. You should be able to access Heimdall in your browser at `https://localhost:443` (note that you will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes).
