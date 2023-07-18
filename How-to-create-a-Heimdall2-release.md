@@ -26,6 +26,8 @@
   <summary>3. Create a release tag using lerna</summary>
    
    - Run `npx lerna version v2.x.x`
+     - You will be asked - `? Are you sure you want to create these versions?` type `y` for Yes
+     - To check if the step finished successfully go to the [Releases](https://github.com/mitre/heimdall2/tags) page and ensure that a Tag with the same name you created is there (example v2.x.x).
    - _Note: Major version increments are a significant decision - please discuss internally before considering changing the major version._
    - Consider prioritizing the actions required for the release by canceling the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs)). Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. 
    - The results from the lerna command should like something like below. If `@mitre/heimdall-lite` is not shown, go back to step 1.
