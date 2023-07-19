@@ -125,7 +125,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 
    - Heimdall Lite and Heimdall Server should both have successfully been pushed to the appropriate repositories (Dockerhub, Ironbank, hopefully Github Container Registry soon)
    - The 'Deploy to Github Pages' workflow completing triggers the 'pages build and deployment' workflow, which is what actually updates heimdall-lite.mitre.org (see #8)
-   - The Github Packages/NPM workflow will most probably fail at the top level - this is fine - you need to click into it to see that the packages that were updated this release were actually published, the other ones will try to publish and correctly fail at doing so
+   - The Github Packages/NPM workflow will probably fail at the top level - this is fine - you need to click into it to see that the packages that were updated this release were actually published, the other ones will try to publish and correctly fail at doing so
 
 </details>
 
