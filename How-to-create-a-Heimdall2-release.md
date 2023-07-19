@@ -112,7 +112,8 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
    - Click `Publish Release`
      - _Note: You may need to cancel extraneous workflows again._ ([SEE BELOW](#cancelling-workflow-runs))
 
-![Publish Release Button](https://github.com/mitre/docs-mitre-inspec/blob/master/images/Publish%20Button.png?raw=true)
+![PublishRelease](https://github.com/mitre/heimdall2/assets/13986875/0bed1ef4-f9d2-43a3-8270-aaf9748d79fc)
+
 
 </details>
 
