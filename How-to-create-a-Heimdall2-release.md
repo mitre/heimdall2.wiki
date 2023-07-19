@@ -125,7 +125,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 
    - Heimdall Lite and Heimdall Server should both have successfully been pushed to the appropriate repositories (Dockerhub, Ironbank, hopefully Github Container Registry soon)
    - The 'Deploy to Github Pages' workflow completing triggers the 'pages build and deployment' workflow, which is what actually updates heimdall-lite.mitre.org (see #8)
-   - The Github Packages/NPM workflow may fail. This is expected because the overall workflow attempts to publish individual components (Heimdall Lite, InSpecJS, HDF Converters) and the overall workflow will fail if one of the components has not been updated this release. Click on the [workflow that ran](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) to confirm the components that were updated this release were actually published.
+   - The Github Packages/NPM workflow may fail. This is expected because the overall workflow attempts to publish individual components (Heimdall Lite, InSpecJS, HDF Converters) and the overall workflow will fail if one of the components has not been updated in this release. Click on the [workflow that ran](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) to confirm the components that were updated this release were actually published.
 
 </details>
 
