@@ -72,7 +72,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 <details>
   <summary>5. Validate and promote the Heroku deployment</summary>
 
-1. It can take some time to automatically push out a new deployment. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) has been deployed by checking the version number. **If has automatically deployed, move to step 5.2. If it has not updated, you can manually deploy it with the instructions below (5.1).** 
+1. It can take some time to automatically push out a new deployment. Verify that [mitre-heimdall-staging](https://mitre-heimdall-staging.herokuapp.com/) has been deployed by checking the version number. **If it has been automatically deployed, move to step 5.2. If it has not updated, you can manually deploy it with the instructions below (5.1).** 
      - To manually deploy on Heroku:
       - Login to [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps):
       - Click the mitre-saf workspace if it is not already selected ![Heroku Login](https://github.com/mitre/heimdall2/assets/32680215/ac1f62cc-3a55-4cb9-9799-0ba50caeddf3)
