@@ -7,7 +7,7 @@
 2. If you have a `yarn.lock` file in your repo already, delete it.
 3. Run `yarn install`. Note that this may take a while and could require you to fix broken dependencies. 
     - Make sure that the `yarn install` completes successfully.
-    - If the cypress command fails (exit code 1) turn cypress checking off by setting the following variable in the terminal that the yrn command is being executed:
+    - If the cypress command fails (exit code 1) turn cypress checking off by setting the `CYPRESS_INSTALL_BINARY` variable on the terminal that the `yarn` command is being executed:
       - Windows: `set CYPRESS_INSTALL_BINARY=0`
       - Mac: `export CYPRESS_INSTALL_BINARY=0`
 4. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none (ex: the latest commit in frontend is v2.X.X), make a new commit in `frontend`. 
