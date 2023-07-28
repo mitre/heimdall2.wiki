@@ -21,16 +21,21 @@ After filling out all the fields, click "Save" to create your new group. You sho
 ## Deleting Groups
 To delete a group, simply click on the "Delete" icon indicated in the screenshot below:
 
-<img width="1680" alt="Screenshot 2023-07-28 at 11 50 13 AM" src="https://github.com/mitre/heimdall2/assets/38306648/7e80d27f-625b-42f9-99db-155975a3c4ec">
+<img width="1680" alt="Delete Group Icon" src="https://github.com/mitre/heimdall2/assets/38306648/7e80d27f-625b-42f9-99db-155975a3c4ec">
 
 This will activate a popup which asks for user confirmation. Click "OK" to remove your group from the table. 
 
-<img width="1680" alt="Screenshot 2023-07-28 at 11 51 26 AM" src="https://github.com/mitre/heimdall2/assets/38306648/9f0f5cb6-8198-45b5-bb8c-831b54807227">
+<img width="1680" alt="Confirm Delete Group" src="https://github.com/mitre/heimdall2/assets/38306648/9f0f5cb6-8198-45b5-bb8c-831b54807227">
 
 
 ## Adding Users to Groups
+Users can be added to a group at any time. To add a user, bring up the groups modal by either creating a new group (See [Creating Groups](Creating Groups) for more info) or by clicking the "Edit" icon indicated in the screenshot below:
 
+<img width="1680" alt="Edit Group" src="https://github.com/mitre/heimdall2/assets/38306648/8d298267-22fc-4eaa-a2f5-d1db1886357f">
 
+Then, click the "Add Users" dropdown and select the desired users. 
+
+<img width="1680" alt="Screenshot 2023-07-28 at 11 56 15 AM" src="https://github.com/mitre/heimdall2/assets/38306648/94b553bd-f264-4793-82ee-62c89205f378">
 
 
 ## Management Details
