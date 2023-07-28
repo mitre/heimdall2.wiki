@@ -11,5 +11,5 @@
 # Users
 ## Management Details:
 * System administrators will have read/write access to ALL users. 
-* In the event a user is forcibly removed from the system (i.e. through API or by a system administrator), groups that belonged solely to the user will have their ownership transferred to the default system administrator. If a system administrator is not specified in `.env`,ownership will be transferred to the earliest-created administrator. 
+* In the event a user is forcibly removed from the system (i.e. through API or by a system administrator), groups that belonged solely to the user will have their ownership transferred to the default system administrator. If a system administrator is not specified in `.env`, ownership will be transferred to the earliest-created administrator. 
 
