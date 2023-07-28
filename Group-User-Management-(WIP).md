@@ -29,7 +29,7 @@ This will activate a popup which asks for user confirmation. Click "OK" to remov
 
 
 ## Adding Users to Groups
-Users can be added to a group at any time. To add a user, bring up the groups modal by either creating a new group (See [Creating Groups](Creating Groups) for more info) or by clicking the "Edit" icon indicated in the screenshot below:
+Users can be added to a group at any time. To add a user, bring up the groups modal by either creating a new group (See [Creating Groups](https://github.com/mitre/heimdall2/wiki/Group-User-Management-(WIP)#creating-new-groups) for more info) or by clicking the "Edit" icon indicated in the screenshot below:
 
 <img width="1680" alt="Edit Group" src="https://github.com/mitre/heimdall2/assets/38306648/8d298267-22fc-4eaa-a2f5-d1db1886357f">
 
