@@ -7,6 +7,9 @@
 * System administrators will have read/write access to ALL groups, regardless of their membership.
 * If the sole owner of a group decides to remove themselves, they must promote another member to `Owner` before doing so. 
 
+<img width="1676" alt="Owner Demotion" src="https://github.com/mitre/heimdall2/assets/38306648/3444338a-1787-4bb2-a3d0-b1ed273165f9">
+
+
 ***
 # Users
 ## Management Details:
