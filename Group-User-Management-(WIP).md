@@ -37,6 +37,9 @@ Then, click the "Add Users" dropdown and select the desired users.
 
 <img width="1680" alt="Screenshot 2023-07-28 at 11 56 15 AM" src="https://github.com/mitre/heimdall2/assets/38306648/94b553bd-f264-4793-82ee-62c89205f378">
 
+## Generating Group API Keys
+For instructions on how to generate an API key for a group, see "[How to Generate API Keys for Groups](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation#how-to-generate-api-keys-for-groups)"
+
 
 ## Management Details
 * System administrators will have read/write access to ALL groups through the Admin Panel, regardless of their membership.
