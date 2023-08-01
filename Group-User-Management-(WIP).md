@@ -57,10 +57,12 @@ For instructions on how to generate an API key for a group, see "[How to Generat
 ## OIDC_EXTERNAL_GROUPS
 When ``OIDC_EXTERNAL_GROUPS`` is set to true, Heimdall will sync users' group membership from the configured OIDC provider. There are a few limitations of this capability:
 * Manual Group Creation
-    - Groups mapped into Heimdall must be manually created in Heimdall as well as the OIDC provider. For example, group "A" must first be created in the OIDC provider, and then manually created in Heimdall as well. 
-    - If a group is manually created in Heimdall which does not exist in the OIDC provider, then, upon the group creator's next login, the creator of the group will be removed from the group and ownership will be transferred to the default admin user (typically the admin associated with the ``ADMIN_EMAIL``).
-    - Once the group is created in both the OIDC provider and Heimdall, group membership will synced as users login.
+  - Groups mapped into Heimdall must be manually created in Heimdall as well as the OIDC provider. For example, group "A" must first be created in the OIDC provider, and then manually created in Heimdall as well. 
+  - If a group is manually created in Heimdall which does not exist in the OIDC provider, then, upon the group creator's next login, the creator of the group will be removed from the group and ownership will be transferred to the default admin user (typically the admin associated with the ``ADMIN_EMAIL``).
+  - Once the group is created in both the OIDC provider and Heimdall, group membership will synced as users login.
 * Manual Group Deletion
-    - Heimdall currently has no mechanism to detect if a group was deleted on the OIDC provider. This means that groups deleted from the OIDC provider must be manually deleted from Heimdall as well.
+  - Heimdall currently has no mechanism to detect if a group was deleted on the OIDC provider. This means that groups deleted from the OIDC provider must be manually deleted from Heimdall as well.
 * Group information is only synced per-user upon login
-    - With this functionality enabled, Heimdall currently utilizes the "groups" client scope as part of the OIDC login process. This means that groups are only synced on a per-user basis, and only when a user logs on. This means that group membership will not be updated during an active session (the user would need to re-login in order to restore proper group membership).
+  - With this functionality enabled, Heimdall currently utilizes the "groups" client scope as part of the OIDC login process. This means that groups are only synced on a per-user basis, and only when a user logs on. This means that group membership will not be updated during an active session (the user would need to re-login in order to restore proper group membership).
+* Multiple authentication methods
+  - It is not recommended to use this with other authentication methods enabled at this time.
