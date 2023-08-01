@@ -106,6 +106,7 @@ Use your own services supporting the [Open ID Connect Standard](https://openid.n
  - ``OIDC_USER_INFO_URL``: Your OIDC user info endpoint, for example: ``https://sample.us.auth0.com/userinfo`` (No default, must be set if using OIDC login)
  - ``OIDC_CLIENTID``: Your OIDC Client ID (No default, must be set if using OIDC login)
  - ``OIDC_CLIENT_SECRET``: Your OIDC Client Secret (No default, must be set if using OIDC login)
+ - ``OIDC_EXTERNAL_GROUPS``: Synchronize user groups from external OIDC provider; Groups are not created automatically, users are only mapped into existing groups - true or false (defaults to false if not provided).  NOTE: Not recommended if you have any other authentication methods enabled.
 
 Your callback URL should be `https://<your.heimdall.instance>/authn/oidc/callback`
 **Note: Make sure you set EXTERNAL_URL properly as well.
