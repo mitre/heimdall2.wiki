@@ -12,7 +12,9 @@ Then, click on the "Create New Group" button to bring up the group creation moda
 
 <img width="1679" alt="Create New Group" src="https://github.com/mitre/heimdall2/assets/38306648/2b9ee423-8824-41c3-be7c-5390e9e8f8d8">
 
-After filling out all the fields, click "Save" to create your new group. You should now see your new group present in the table. 
+After filling out all the fields, click "Save" to create your new group. You should now see your new group present in the table.
+
+NOTE: Group names must be unique.
 
 <img width="1680" alt="Save Group" src="https://github.com/mitre/heimdall2/assets/38306648/7a60e851-81fe-40d3-a2a3-87ae83ed4711">
 
