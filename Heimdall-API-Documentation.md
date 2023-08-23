@@ -31,7 +31,7 @@ To upload multiple files at once (up to 100) use
 curl -F "data=@<Path to first evaluation File>" -F "data=@<Path to second evaluation File>" ... -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
 
-[top](#heimdall-crud-capabilities)
+[top](#heimdall-api-capabilities)
 
 ## Programmatic API Key Generation
 
@@ -86,7 +86,7 @@ curl 'http://localhost:8080/apikeys' \
 	"apiKey": "eyJhbGciOi...kPrGBVDOU"
 }
 ```
-[top](#heimdall-crud-capabilities)
+[top](#heimdall-api-capabilities)
 
 
 ## How to Generate API Keys for Groups
@@ -129,4 +129,4 @@ Once the Add API Key is clicked a new API Key is generated. Provide a name for t
 
 ***NOTE*** Currently the copy API Key button is not working all of the time, it copies the key separately, so please select the API key content and use the Copy keyboard (ctrl+c)
  
-[top](#heimdall-crud-capabilities)
+[top](#heimdall-api-capabilities)
