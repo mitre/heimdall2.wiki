@@ -1,7 +1,7 @@
 ## Creating a Release
 
 <details>
-  <summary>1. Make sure your local Heimdall repo is up-to-date.</summary>
+  <summary>1. Make sure your local Heimdall repo is up-to-date, install dependencies, and check latest commit.</summary>
     
 1. Ensure you have the most recent commits to Heimdall with `git pull`. 
 2. If you have a `yarn.lock` file in your repo already, delete it.
