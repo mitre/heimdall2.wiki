@@ -21,9 +21,8 @@
   <summary>2. Update the necessary files</summary> 
 
 - `VERSION` (with the new version number) 
-- `CHANGELOG` (Copy and paste from the draft release markdown)
+- `CHANGELOG` (Copy and paste from the draft release markdown) _Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)_
 - Commit and push the changes. You can commit directly to master.
-- _Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)_
 </details>
 
 <details>
