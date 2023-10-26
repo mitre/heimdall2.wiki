@@ -16,7 +16,6 @@ Heimdall is able to display a classification banner.
 Node and environment
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
- - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. It is also used to generate shareable links for results sets.  (No default, must be set)
 
 Default administrator
  - ``ADMIN_EMAIL``: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
@@ -65,6 +64,9 @@ Using alternative authentication providers will create a local user that will au
 
 #### If you would like support for another system, please open a feature request [here](https://github.com/mitre/heimdall2/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Add%20___%20Authentication%20Support).
 Most strategies has their own values for Client ID, Client Secret, and extras.
+
+
+ - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
 
 #### LDAP:
 The default values are centered towards Active Directory, but Heimdall will work with most standard LDAP setups.
