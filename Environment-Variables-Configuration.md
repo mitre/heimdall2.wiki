@@ -13,20 +13,24 @@ Heimdall is able to display a classification banner.
  - ``CLASSIFICATION_BANNER_COLOR``: The color of the sensitivity classification banner, if enabled (defaults to red)
 
 #### Backend
-Node and environment configuration
+Node and environment
  - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
  - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. It is also used to generate shareable links for results sets.  (No default, must be set)
 
+Default administrator
+ - ``ADMIN_EMAIL``: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
+ - ``ADMIN_USES_EXTERNAL_AUTH``: If the default admin user uses alternative/external authentication (if nothing is provided, defaults to false)
+ - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
 
-User account configuration
+User account
  - ``LOCAL_LOGIN_DISABLED``: If internal user login should be allowed, if not then only alternative authentication providers can be used, (if nothing provided, defaults to false)
  - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
  - ``ONE_SESSION_PER_USER``: If users are only allowed to be logged in on one browser (defaults to ``false``)
  - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``openssl rand -hex 128`` (No default, must be set)
  - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
 
-API configuration
+API
  - ``API_KEY_SECRET``: API Key Token Secret (no default, API keys are disabled if this is not set)
  - ``MAX_FILE_UPLOAD_SIZE``: The maximum size for evaluation uploads in megabytes (Defaults to ``50``)
 
