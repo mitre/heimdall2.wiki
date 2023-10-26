@@ -1,35 +1,53 @@
 ## Configuration:
 
-All settings are contained within a ``.env`` file when using a Docker production deployment. The file should exist in the root directory for Heimdall. If no file exists at ``.env``, then local environment variables will be used. If any setting described below is not present in either the ``.env`` file or in local environment variables, then a default value will be used.
+All settings are contained within a ``.env`` file.  If doing a local/development deployment, then this file should be in the ``./apps/backend/``.  If doing a Docker production deployment, the file should be in the root directory for Heimdall (``.``).  Locally declared environment variables will take precedence over variables defined in the ``.env`` file. If any setting described below is not present in either the ``.env`` file or in local environment variables, then a default value will be used if applicable.
 
-### Recommended:
+Please see the `setup-dev-env.sh` and `setup-docker-env.sh` scripts which can build up a partial `.env` file on your behalf as well as do some other environment configuration.
+
+### Services
+
+#### Frontend
+Heimdall is able to display a classification banner.
+ - ``CLASSIFICATION_BANNER_TEXT``: If a sensitivity classification banner should be shown to users, for example FOUO (if nothing is provided, no banner is shown)
+ - ``CLASSIFICATION_BANNER_TEXT_COLOR``: The color of the text on the sensitivity classification banner, if enabled (defaults to white)
+ - ``CLASSIFICATION_BANNER_COLOR``: The color of the sensitivity classification banner, if enabled (defaults to red)
+
+#### Backend
+Node and environment configuration
+ - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
  - ``PORT``: The port that Heimdall starts up on. (Defaults to port ``3000``)
+ - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. It is also used to generate shareable links for results sets.  (No default, must be set)
+
+
+User account configuration
+ - ``LOCAL_LOGIN_DISABLED``: If internal user login should be allowed, if not then only alternative authentication providers can be used, (if nothing provided, defaults to false)
+ - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
+ - ``ONE_SESSION_PER_USER``: If users are only allowed to be logged in on one browser (defaults to ``false``)
+ - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``openssl rand -hex 128`` (No default, must be set)
+ - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
+
+API configuration
+ - ``API_KEY_SECRET``: API Key Token Secret (no default, API keys are disabled if this is not set)
+ - ``MAX_FILE_UPLOAD_SIZE``: The maximum size for evaluation uploads in megabytes (Defaults to ``50``)
+
+#### Database
  - ``DATABASE_HOST``: The host where your PostgreSQL instance is running (Defaults to ``127.0.0.1``)
  - ``DATABASE_PORT``: The host where your PostgreSQL instance is running (Defaults to ``5432``)
  - ``DATABASE_USERNAME``: Username to authenticate to the database (Defaults to ``postgres``)
  - ``DATABASE_PASSWORD``: Password to authenticate to the database (Defaults to no password)>
  - ``DATABASE_NAME``: Name of the database (Defaults to ``heimdall-server-{$NODE_ENV}``)
- - ``JWT_SECRET``: JSON Web Token Secret, you can quickly generate this by running ``openssl rand -hex 128`` (No default, must be set)
- - ``JWT_EXPIRE_TIME``: How long you want each user session to last (e.g 30m, 1h, 1d. Default is ``60s``)
- - ``API_KEY_SECRET``: API Key Token Secret (no default, API keys are disabled if this is not set)
- - ``NODE_ENV``: The environment you're deploying Heimdall in, for general deployment use ``production`` (No default, must be set)
- - ``HEIMDALL_HEADLESS_TESTS``: Run integration tests in a headless browser (defaults to true)
- - ``ADMIN_EMAIL``: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
- - ``ADMIN_USES_EXTERNAL_AUTH``: If the default admin user uses alternative authentication (if nothing is provided, defaults to false)
- - ``ADMIN_PASSWORD``: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
-- ``LOCAL_LOGIN_DISABLED``: If internal user login should be allowed, if not then only alternative authentication providers can be used, (if nothing provided, defaults to false)
- - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
- - ``REGISTRATION_DISABLED``: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
- - ``ONE_SESSION_PER_USER``: If users are only allowed to be logged in on one browser (defaults to ``false``)
- - ``CLASSIFICATION_BANNER_TEXT``: If a sensitivity classification banner should be shown to users, for example FOUO (if nothing is provided, no banner is shown)
- - ``CLASSIFICATION_BANNER_TEXT_COLOR``: The color of the text on the sensitivity classification banner, if enabled (defaults to white)
- - ``CLASSIFICATION_BANNER_COLOR``: The color of the sensitivity classification banner, if enabled (defaults to red) 
- - ``MAX_FILE_UPLOAD_SIZE``: The maximum size for evaluation uploads in megabytes (Defaults to ``50``)
+ - ``DATABASE_SSL``: Whether or not to use SSL certificate authentication (if nothing is provided, defaults to false)
+ - ``DATABASE_SSL_INSECURE``: Whether or not to ignore SSL issues (security risk if enabled, if nothing is provided, defaults to false)
+ - ``DATABASE_SSL_KEY``: Full path to SSL key OR the key itself (no default, must be set if using SSL)
+ - ``DATABASE_SSL_CERT``: Full path to SSL certificate OR the certificate itself (no default, must be set if using SSL)
+ - ``DATABASE_SSL_CA``: Full path to SSL certificate authority OR the certificate authority itself (no default, must be set if using SSL)
 
+#### Reverse proxy
+ - ``NGINX_HOST``: Templated out as the 'server_name' for the NGINX configuration (no default, must be set if using the provided example NGINX configuration)
 
 ***
 
-### Alternate Authentication
+### Authentication
 Heimdall Server supports multiple methods of authentication, currently we support:
  - Local Authentication
  - LDAP/Active Directory
