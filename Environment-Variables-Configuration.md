@@ -63,10 +63,9 @@ Heimdall Server supports multiple methods of authentication, currently we suppor
 Using alternative authentication providers will create a local user that will automatically update user information on every login. Users will not be able to update their information, instead they will be presented with the message "Some of the settings are managed by your identity provider".
 
 #### If you would like support for another system, please open a feature request [here](https://github.com/mitre/heimdall2/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Add%20___%20Authentication%20Support).
-Most strategies has their own values for Client ID, Client Secret, and extras.
 
-
- - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. When setting up alternate authentication, you should use this host as a valid callback domain. (No default, must be set)
+Most strategies has their own values for Client ID, Client Secret, and extras (detailed below).  However, when setting up alternate authentication, you often need to set a host as a valid callback domain. 
+ - ``EXTERNAL_URL``: The external URL for your Heimdall deployment, for example ``https://heimdall.mitre.org``. (No default, must be set)
 
 #### LDAP:
 The default values are centered towards Active Directory, but Heimdall will work with most standard LDAP setups.
