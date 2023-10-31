@@ -79,6 +79,9 @@ The default values are centered towards Active Directory, but Heimdall will work
  - ``LDAP_NAMEFIELD``: The field that contains your LDAP users' full name. (Defaults to ``name`` for AD users)
  - ``LDAP_MAILFIELD``: The field that contains your LDAP users' email address. (Defaults to ``mail`` for AD users)
 **Note: Make sure you set EXTERNAL_URL properly as well.
+ - ``LDAP_SSL``: Whether or not to use SSL certificate authentication (if nothing is provided, defaults to false)>
+ - ``LDAP_SSL_INSECURE``: Whether or not to ignore SSL issues (security risk if enabled, if nothing is provided, defaults to false)>
+ - ``LDAP_SSL_CA``: Full path to SSL certificate authority OR the certificate authority itself (no default, must be set if using SSL)>
 
 #### Google:
 Create a Google Cloud Platform project and enable Oauth 2.0. For more instructions see [this](https://support.google.com/cloud/answer/6158849?hl=en).
