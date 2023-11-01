@@ -1,7 +1,16 @@
-Heimdall supports multiple authentication modes
+Heimdall supports multiple authentication methods:
+  - External URL
+  - LDAP
+  - OAuth Client ID (Google, GitHub, Okta Domain)
+  - Custom OIDC Service
+  - Password-based authentication (Local Authentication)
+
 
 # Local Authentication
-Local authentication is accomplished via username password 
+Local authentication is the minimal and lowest level of authentication, it is accomplished via username password. Strong passwords are enforced.
+Passwords are encrypted and stored on the application database (only applicable if deployed in server mode). 
+
+***NOTE***: Password encryption is being changed to a FIPS compliant algorithm, for this reason current deployment of Heimdall that make use of Local Authentication must ensure that all users change their passwords during the transition period.
 
 # External Authentication Only
 
