@@ -9,7 +9,8 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |[Attribution](https://github.com/mitre/heimdall2/wiki/Attributions)|List main modules dependencies|
 |[Control Correlation Identifies (CCI) Converter](https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter)|Provides instruction on how to prepare CCI's to be imported into Heimdall|
 |[Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)|Full list of available variables utilized to configure Heimdall|
-|[External Authentication Only](https://github.com/mitre/heimdall2/wiki/External-Authentication-Only)|How to configure Heimdall for external authentication|
+|[Group and User Management](https://github.com/mitre/heimdall2/wiki/Group-and-User-Management)|Documentation about internal and external group management| 
+|[Heimdall Authentication Methods](https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods)|How to configure Heimdall for local and external authentication|
 |[HDF Converters How Tos](https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos)|How tos for HDF Converters|
 |[HDF Converter Mappings](https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings)|Mappings between 3rd party formats and HDF|
 |[Heimdall API Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation)|List of Heimdall CRUD operations|
