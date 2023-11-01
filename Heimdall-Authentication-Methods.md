@@ -1,3 +1,10 @@
+Heimdall supports multiple authentication modes
+
+# Local Authentication
+Local authentication is accomplished via username password 
+
+# External Authentication Only
+
 Heimdall Server supports disabling local user logins via environment variables. This means only external authentication providers (such as OpenID Connect or LDAP) can be used to login to the server.
 
 To use this feature set the following environment variables:
