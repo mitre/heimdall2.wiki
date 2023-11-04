@@ -14,11 +14,10 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |[HDF Converters How Tos](https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos)|How tos for HDF Converters|
 |[HDF Converter Mappings](https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings)|Mappings between 3rd party formats and HDF|
 |[Heimdall API Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation)|List of Heimdall CRUD operations|
+|[Heimdall Architecture Information](https://github.com/mitre/heimdall2/wiki/Heimdall-Architecture-Information)|Provides information about Heimdall architecture, physical, logical, and deployment|
 |[Heimdall Class Diagrams](https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams)|The Heimdall architecture, classes and entity relationship diagram (DRAFT)|
 |[Heimdall Interface Connections](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections)| Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)
 |[Heimdall Processes Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation)|Documents logic updates implemented to Heimdall, includes class and module diagrams|
-|[Heimdall Server Deployment(s) Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Deployment(s)-Architecture)|Depicts the different methods of deployment for Heimdall|
-|[Heimdall Server Logical Architecture](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Logical-Architecture)|Depicts the Heimdall process and business logic (WIP)|
 |[How to create a Heimdall2 release](https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release)|Documents the process for creating a Heimdall release|
 |[Manual Attestations](https://github.com/mitre/heimdall2/wiki/Manual-Attestations)|Defines instruction on how to conduct manual attestations (WIP)|
 |[Troubleshooting](https://github.com/mitre/heimdall2/wiki/Troubleshooting)|List known issues while deploying Heimdall (WIP)|
