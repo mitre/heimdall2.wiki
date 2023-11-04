@@ -1,0 +1,51 @@
+<details>
+ <summary><h2>Application Structure</h2></summary>
+Heimdall is a Vue application that can be instantiated as a Stand-alone (Heimdall-Lite) or Sever Application (Heimdall-Server)
+
+Instructions listed here are not intended to teach the technologies being used by the application, it is intended simply to show how the main components are structure and located.
+
+<details>
+  <summary><h3>Heimdall-Lite</h3></summary>
+
+It is a Vue (lightweight JavaScript framework) application built on reactive web user interfaces that make up the front-end. It uses Node.js Express  used to build a single page, multipage, and hybrid web application that defines the Heimdall-Lite.
+
+**Entry Point** – `app/frontend/main.ts ( new Vue({ … }).$mount(’#app’)`
+
+**Supporting components:**
+* router.js -> Defines the Vue Router, allows for application navigation from one page to another without reloading the pages. It also implements a listener for routing events globally across the application
+* server.js -> Starts the express server where the application will run, default port 8000
+
+</details>
+
+<details>
+  <summary><h3>Heimdall-Server</h3></summary>
+
+It is a Node.js TypeScript-based, server-side applications that implements the  NestJS back-end framework, the Heimdall-Lite front-end, and a Postgres Server.
+
+**Entry Point** – `apps/backend/main.ts (async function bootstrap() { … }` uses the core function NestFactory to create a Nest application instance.
+
+**Controller** - `apps/backend/app.controller.ts` contain basic controller logic for a single route `/server` starts the frontend.
+
+**Module** - `apps/backend/app.module.ts` is the root module of the application, defines what controller to use and what modules to import.
+
+**Services** - `apps/backend/app.service.ts` is the service/data model logic of the application.
+<p align="center">
+
+  <img src=https://github.com/mitre/heimdall2/assets/13986875/3f3d0122-e8ab-4dc9-9435-2fd5f9ae9b58 />
+</p>
+
+</details>
+</details>
+
+<details>
+  <summary><h2>Server Deployment(s) Diagram</h2></summary>
+
+![Heimdall Deployments Diagram](https://user-images.githubusercontent.com/13986875/150415483-2462f5d2-57b6-45fb-ad07-27fe4755e0f8.png)
+</details>
+
+
+<details>
+  <summary><h2>Server Logic Diagram</h2></summary>
+
+![Heimdall Diagram](https://user-images.githubusercontent.com/13986875/150212511-95136e6e-ca1a-4193-9002-b7fc81849a3c.png)
+</details>
