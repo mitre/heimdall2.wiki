@@ -33,11 +33,11 @@ Some common issues have occurred while deploying Heimdall. Below are the ones th
 
    After downloading the local copy of the repository and invoking the `yarn install` the `heimdall2\node_modules\@heimdall` and the `heimdall2\apps\backend\node_modules\@heimdall` link directories are not accessible.
 
-   PROBLEM: heimdall2\node_modules\@heimdall links not visible/accessible
+   PROBLEM: heimdall2\node_modules\\@heimdall links not visible/accessible
 
    SOLUTION: Create a Directory Junction hard link using the [mklink command](https://www.howtogeek.com/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/). 
 
-   Step 1: Go to the  heimdall2\node_modules\@heimdall folder (use file explore)
+   Step 1: Go to the  heimdall2\node_modules\\@heimdall folder (use file explore)
 
    Step 2: If the following directories are presented delete them: (cypress-tests, interfaces, and password-complexity)
 
@@ -49,11 +49,12 @@ Some common issues have occurred while deploying Heimdall. Below are the ones th
      mklink /J "interfaces" "../../libs/interfaces"
      mklink /J "password-complexity" "../../libs/password-complexity"
 
-   PROBLEM: heimdall2\apps\backend\node_modules\@heimdall links not visible/accessible
+   PROBLEM: heimdall2\apps\backend\node_modules\\@heimdall links not visible/accessible
 
-   SOLUTION: Follow the steps listed above, but only the `interfaces` and `password-complexity` are created and the links are as follows:
+   SOLUTION: Follow the steps listed above to delete the directories (`interfaces` and `password-complexity`) and create the links as follows:
 
      mklink /J "interfaces" "../../../../libs/interfaces"
      mklink /J "password-complexity" "../../../../libs/password-complexity"
 
+*NOTE* make sure to be in the heimdall2\apps\backend\node_modules\\@heimdall before creating the links
 </details>
