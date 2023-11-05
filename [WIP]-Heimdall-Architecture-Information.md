@@ -22,7 +22,7 @@ It is a Vue (lightweight JavaScript framework) application built on reactive web
 </p>
 
 ### Components
-* Login
+* [Login](https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components#local-login)
 
 </details>
 
