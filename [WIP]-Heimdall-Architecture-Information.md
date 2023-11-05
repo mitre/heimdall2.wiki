@@ -7,13 +7,18 @@ Instructions listed here are not intended to teach the technologies being used b
 <details>
   <summary><h3>Heimdall-Lite</h3></summary>
 
-It is a Vue (lightweight JavaScript framework) application built on reactive web user interfaces that make up the front-end. It uses Node.js Express  used to build a single page, multipage, and hybrid web application that defines the Heimdall-Lite.
+It is a Vue (lightweight JavaScript framework) application built on reactive web user interfaces that make up the front-end. It is a Single-Page-Application (SPA) containing 1 main shell page () and multiple User Interface (UI) components ( a tree of components) that are loaded in response to user actions.
 
 **Entry Point** – `app/frontend/main.ts ( new Vue({ … }).$mount(’#app’)`
 
 **Supporting components:**
 * router.js -> Defines the Vue Router, allows for application navigation from one page to another without reloading the pages. It also implements a listener for routing events globally across the application
 * server.js -> Starts the express server where the application will run, default port 8000
+
+<p align="center">
+
+  <img src=https://github.com/mitre/heimdall2/assets/13986875/5a5408a8-ff93-426a-a542-0cd16e9bb686 />
+</p>
 
 </details>
 
