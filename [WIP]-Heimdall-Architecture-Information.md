@@ -15,10 +15,14 @@ It is a Vue (lightweight JavaScript framework) application built on reactive web
 * router.js -> Defines the Vue Router, allows for application navigation from one page to another without reloading the pages. It also implements a listener for routing events globally across the application
 * server.js -> Starts the express server where the application will run, default port 8000
 
+### Frontend High Level Architecture
 <p align="center">
 
   <img src=https://github.com/mitre/heimdall2/assets/13986875/5a5408a8-ff93-426a-a542-0cd16e9bb686 />
 </p>
+
+### Components
+* Login
 
 </details>
 
@@ -34,6 +38,9 @@ It is a Node.js TypeScript-based, server-side applications that implements the  
 **Module** - `apps/backend/app.module.ts` is the root module of the application, defines what controller to use and what modules to import.
 
 **Services** - `apps/backend/app.service.ts` is the service/data model logic of the application.
+
+### Backend High Level Architecture
+
 <p align="center">
 
   <img src=https://github.com/mitre/heimdall2/assets/13986875/3f3d0122-e8ab-4dc9-9435-2fd5f9ae9b58 />
