@@ -17,7 +17,6 @@ It is a Vue (lightweight JavaScript framework) application built on reactive web
 
 ### Frontend High Level Architecture
 <p align="center">
-
   <img src=https://github.com/mitre/heimdall2/assets/13986875/5a5408a8-ff93-426a-a542-0cd16e9bb686 />
 </p>
 
@@ -42,7 +41,6 @@ It is a Node.js TypeScript-based, server-side applications that implements the  
 ### Backend High Level Architecture
 
 <p align="center">
-
   <img src=https://github.com/mitre/heimdall2/assets/13986875/3f3d0122-e8ab-4dc9-9435-2fd5f9ae9b58 />
 </p>
 
@@ -51,13 +49,15 @@ It is a Node.js TypeScript-based, server-side applications that implements the  
 
 <details>
   <summary><h2>Server Deployment(s) Diagram</h2></summary>
-
-![Heimdall Deployments Diagram](https://user-images.githubusercontent.com/13986875/150415483-2462f5d2-57b6-45fb-ad07-27fe4755e0f8.png)
+<p align="center">
+  <img src=https://user-images.githubusercontent.com/13986875/150415483-2462f5d2-57b6-45fb-ad07-27fe4755e0f8.png />
+</p>
 </details>
 
 
 <details>
   <summary><h2>Server Logic Diagram</h2></summary>
-
-![Heimdall Diagram](https://user-images.githubusercontent.com/13986875/150212511-95136e6e-ca1a-4193-9002-b7fc81849a3c.png)
+<p align="center">
+  <img src=https://user-images.githubusercontent.com/13986875/150212511-95136e6e-ca1a-4193-9002-b7fc81849a3c.png />
+</p>
 </details>
