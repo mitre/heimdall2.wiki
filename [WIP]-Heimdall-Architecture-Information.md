@@ -28,15 +28,15 @@ It is a Typescript and Vue (lightweight JavaScript framework) application built 
 <details>
   <summary><h3>Heimdall-Server</h3></summary>
 
-It is a Node.js TypeScript-based, server-side applications that implements the  NestJS back-end framework, the Heimdall-Lite front-end, and a Postgres Server.
+It is a TypeScript and NestJs based, server-side application that leverages the Heimdall-Lite front-end and a Postgres DB.
 
 **Entry Point** – `apps/backend/main.ts (async function bootstrap() { … }` uses the core function NestFactory to create a Nest application instance.
 
-**Controller** - `apps/backend/app.controller.ts` contain basic controller logic for a single route `/server` starts the frontend.
+**Controller** - `apps/backend/app.controller.ts` contains basic controller logic for a single route `/server` which contains configuration information to instantiate the Heimdall-Lite frontend as the Heimdall Server frontend instead.
 
-**Module** - `apps/backend/app.module.ts` is the root module of the application, defines what controller to use and what modules to import.
+**Module** - `apps/backend/app.module.ts` is the root module of the application, defines what controller to use and what modules to import (including the path to the frontend distribution).
 
-**Services** - `apps/backend/app.service.ts` is the service/data model logic of the application.
+**Services** - `apps/backend/app.service.ts` sets up the logger and some lifecycle hooks.
 
 ### Backend High Level Architecture
 
