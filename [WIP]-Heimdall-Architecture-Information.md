@@ -1,19 +1,19 @@
 <details>
  <summary><h2>Application Structure</h2></summary>
-Heimdall is a Vue application that can be instantiated as a Stand-alone (Heimdall-Lite) or Sever Application (Heimdall-Server)
+Heimdall is a Nest.js/Vue application that can be instantiated as a stand-alone, browser-only application called Heimdall-Lite or as a server based application called Heimdall Server or Heimdall with Backend.
 
-Instructions listed here are not intended to teach the technologies being used by the application, it is intended simply to show how the main components are structure and located.
+Instructions listed here are not intended to teach the technologies being used by the application; they are simply intended to show how the main components are structured and located.
 
 <details>
   <summary><h3>Heimdall-Lite</h3></summary>
 
-It is a Vue (lightweight JavaScript framework) application built on reactive web user interfaces that make up the front-end. It is a Single-Page-Application (SPA) containing 1 main shell page () and multiple User Interface (UI) components ( a tree of components) that are loaded in response to user actions.
+It is a Typescript and Vue (lightweight JavaScript framework) application built on reactive web user interfaces that make up the front-end. It is a Single-Page-Application (SPA) containing 1 main shell page and multiple User Interface (UI) components that are loaded in response to user actions.
 
 **Entry Point** – `app/frontend/main.ts ( new Vue({ … }).$mount(’#app’)`
 
 **Supporting components:**
 * router.js -> Defines the Vue Router, allows for application navigation from one page to another without reloading the pages. It also implements a listener for routing events globally across the application
-* server.js -> Starts the express server where the application will run, default port 8000
+* server.js -> Starts the Express server where the application will run, default port 8000 - used as an entrypoint for the npx deployment strategy.
 
 ### Frontend High Level Architecture
 <p align="center">
