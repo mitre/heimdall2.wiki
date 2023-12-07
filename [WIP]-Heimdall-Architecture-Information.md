@@ -17,7 +17,7 @@ It is a Typescript and Vue (lightweight JavaScript framework) application built 
 
 ### Frontend High Level Architecture
 <p align="center">
-  <img src=https://github.com/mitre/heimdall2/assets/13986875/5a5408a8-ff93-426a-a542-0cd16e9bb686 />
+  <img src=https://github.com/mitre/heimdall2/assets/13986875/48886cb8-7481-4900-a883-7a2c76fb024a />
 </p>
 
 ### Components
