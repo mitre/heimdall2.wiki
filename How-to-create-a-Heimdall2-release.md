@@ -12,7 +12,8 @@
     - If the cypress command fails (exit code 1) turn cypress checking off by setting the `CYPRESS_INSTALL_BINARY` variable on the terminal that the `yarn` command is being executed:
       - Windows: `set CYPRESS_INSTALL_BINARY=0`
       - Mac: `export CYPRESS_INSTALL_BINARY=0`
-4. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none (ex: the latest commit in frontend is v2.X.X), make a new commit in `frontend`. 
+4. Run `yarn frontend build`.  This will build the latest version of the Tailwind css for inclusion within Heimdall / the HTML export.  Make sure to commit the changes!
+5. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none (ex: the latest commit in frontend is v2.X.X), make a new commit in `frontend`. 
      - **Explanation**: At the moment, a commit in the Heimdall frontend directory is required so that Heimdall-lite has a version bump, allowing the Heimdall-lite version number to match the overall repository version number. If the version numbers do not match, a warning message reading 'Heimdall is out of date' will display on Heimdall-lite. 
      - **What to Change**: If there is no new commit in the Heimdall frontend, make a change to a file in a file within `apps/frontend`. For example, you could add a real or trivial change to a markdown file, .gitignore file, etc. 
      - *Note: You can verify this step when running the `lerna` command in step 3, where you will see what will be released. If the frontend (`@mitre/heimdall-lite`) is not one of those items, return to the instructions above (step 1.4).*
