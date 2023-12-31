@@ -1,7 +1,7 @@
 <details>
   <summary>Database ERD</summary>
 
-![Heimdall_ERD_1](https://user-images.githubusercontent.com/13986875/216717239-b4ef0b58-a5e0-4226-8a3d-24e13cf58903.jpeg)
+![Heimdall_ERD_2](https://github.com/mitre/heimdall2/assets/13986875/eed4d80c-7a4d-4c9a-810a-d77f7b6fb6e9)
 
 </details>
 
