@@ -14,8 +14,8 @@ Table schema
 | id            |bigint                  |         | true   | true       |nextval('"Evaluations_id_seq"'::regclass)|
 |userId         |bigint                  |         | false  |            |                                         |either userId or groupId must be set|
 |groupId        |bigint                  |         | false  |            |                                         |either groupId or userId must be set|
-|evaluationTagId|bigint                  |         | false  |            |                                         |
-|public         |boolean                 |         | true   |            | false                                        |
+|evaluationTagId|bigint                  |         | false  |            |                                         |field is not used, when an evaluation is added to the database and entry is added to the EvaluationTags table 
+|public         |boolean                 |         | true   |            | false                                   |
 |filename       |character varying       |255      | true   |            |                                         |
 |data           |json                    |         | true   |            |                                         |
 |createdAt      |timestamp with time zone|         | true   |            |                                         |
