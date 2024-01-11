@@ -98,7 +98,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
     - OAuth Login
     - Results Table / Marking Results as Viewed
     - Exports
-    - Tags
+    - Tags (note: you can change tags from the Load modal and from inside the results view itself in the top left of the screen; try both)
     - Groups
     - API keys
 3. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps)
