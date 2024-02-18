@@ -12,8 +12,8 @@ Table schema
 |Name           | Data Type              |Precision|Not NULL| Primary Key| Default                                 |Notes              |
 |---------------|------------------------|---------|--------|------------|-----------------------------------------|-------------------|
 | id            |bigint                  |         | true   | true       |nextval('"Evaluations_id_seq"'::regclass)|
-|userId         |bigint                  |         | false  |            |                                         |either userId or groupId must be set|
-|groupId        |bigint                  |         | false  |            |                                         |either groupId or userId must be set|
+|userId         |bigint                  |         | false  |            |                                         |*either userId or groupId must be set|
+|groupId        |bigint                  |         | false  |            |                                         |*either groupId or userId must be set|
 |evaluationTagId|bigint                  |         | false  |            |                                         |field is not used, when an evaluation is added to the database and entry is added to the EvaluationTags table 
 |public         |boolean                 |         | true   |            | false                                   |
 |filename       |character varying       |255      | true   |            |                                         |
@@ -22,7 +22,7 @@ Table schema
 |updatedAt      |timestamp with time zone|         | true   |            |                                         |
 
 
-
+NOTE (*): An evaluation is either uploaded by a user or a group (via API key, or directly loading the scan into the application). Group evaluations can only be uploaded vi API.
 
 SQL Script
 ```sql
