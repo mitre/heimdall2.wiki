@@ -127,6 +127,5 @@ Once the Add API Key is clicked a new API Key is generated. Provide a name for t
  <img src="https://user-images.githubusercontent.com/13986875/217097910-6fbf478e-ea53-428c-b3f6-249f1ff9ec9d.png">
 </div>
 
-***NOTE*** Currently the copy API Key button is not working all of the time, it copies the key separately, so please select the API key content and use the Copy keyboard (ctrl+c)
  
 [top](#heimdall-api-capabilities)
