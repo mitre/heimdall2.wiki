@@ -4,7 +4,7 @@
   <summary>1. Make sure your local Heimdall repo is up-to-date, install dependencies, and check latest commits.</summary>
     
 1. Ensure you have the most recent commits to Heimdall with `git pull`. 
-2. If you have a `yarn.lock` file in your repo already, delete it.
+2. Do not delete or modify the `yarn.lock` file, it should be identical to the one pulled from main.
 3. Run `yarn install --registry https://registry.npmjs.org`. Note that this may take a while and could require you to fix broken dependencies. 
     - We're using the `--registry` flag because using the regular yarn registry caused OpenSSL errors.
     - If you receive an openssl error, try referencing guidance in [this closed issue](https://github.com/yarnpkg/yarn/issues/6029)
