@@ -30,7 +30,7 @@ Instead of the standard prompt, you will be given this message and the option to
 ### Testing Heimdall Server Integration with Okta
 
 > [!NOTE]
-> **This integration was tested with the MITRE network disabled and did not operate successfully behind the MITRE network. Consider this when testing.**
+> **This integration was tested without a network proxy and may not operate successfully behind a network proxy. Consider this when testing.**
 
 _**Okta is an enterprise service which does not have open source testing servers. To test the Heimdall - Okta integration follow these steps:**_ 
 
