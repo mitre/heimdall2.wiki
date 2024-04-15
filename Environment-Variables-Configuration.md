@@ -115,6 +115,8 @@ Your callback URL should be `https://<your.heimdall.instance>/authn/gitlab/callb
 #### Okta:
 Create an OAuth 2.0 app in Okta. For more instructions see [this](https://developer.okta.com/docs/guides/implement-oauth-for-okta/create-oauth-app/).
 
+Okta integration is only successful with SSL enabled Heimdall deployments, i.e. https://<your-heimdall-instance>.
+
 *During the process of adding a client application (Heimdall) to use the Okta APIs the `Client Id` and `Client Secret` values are generated.*
  - ``OKTA_DOMAIN``: Your assigned Okta domain (No default, must be set if using Okta login)
  - ``OKTA_CLIENTID``: Your application's client ID (No default, must be set if using Okta login)
