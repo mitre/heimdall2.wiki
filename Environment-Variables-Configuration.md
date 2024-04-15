@@ -125,6 +125,8 @@ Okta integration is only successful with SSL enabled Heimdall deployments, i.e. 
 Your callback URL should be `https://<your.heimdall.instance>/authn/okta/callback`
 **Note: Make sure you set EXTERNAL_URL properly as well.
 
+To test development for Okta integration, reference [this wiki](https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods#testing).
+
 
 #### Open ID Connect
 Use your own services supporting the [Open ID Connect Standard](https://openid.net/connect/).
