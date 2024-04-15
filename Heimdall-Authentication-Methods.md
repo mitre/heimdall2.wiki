@@ -47,7 +47,17 @@ __NOTE: The Heimdall deployment needs to be SSL enabled, meaning an `https` buil
 
 </details>
 
-4. Store the client id, client secret, external url, and Okta domain as env variables for Heimdall. Make sure the Okta domain is written without the `https://` because the code appends this on. Additionally, make sure the Okta domain is not that for the admin.
+4. Store the client id, client secret, external url, and Okta domain as env variables for Heimdall. Make sure the Okta domain is written without the `https://` because the code appends this on. Additionally, make sure the Okta domain is what the regular user would need to login rather than the admin domain used for updating the configuration. For example, the Okta domain should be set to something like `dev-39038161.okta.com`. 
+
+<details>
+<summary>Finding the Okta domain</summary>
+
+This domain name can be found in the admin console under the user profile:
+
+<img width="318" alt="Screenshot 2024-04-15 at 10 32 48 AM" src="https://github.com/mitre/heimdall2/assets/32680215/bdc93cf0-2ebd-4736-9476-ca6263d8160c">
+
+</details>
+
 
 <details>
 <summary>Example environment variables:</summary>
