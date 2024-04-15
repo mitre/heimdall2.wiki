@@ -29,7 +29,8 @@ Instead of the standard prompt, you will be given this message and the option to
 ## Testing
 ### Testing Heimdall Server Integration with Okta
 
-__NOTE :book: : This integration was tested with the MITRE network disabled and did not operate successfully behind the MITRE network. Consider this when testing.__
+> [!NOTE]
+> **This integration was tested with the MITRE network disabled and did not operate successfully behind the MITRE network. Consider this when testing.**
 
 Okta is an enterprise service which does not have open source testing servers. To test the Heimdall - Okta integration: 
 
@@ -37,7 +38,8 @@ Okta is an enterprise service which does not have open source testing servers. T
 2. Make sure you login to the admin console of your Okta developer edition account. It should have a URL like `https://dev-39038161-admin.okta.com/admin/getting-started`.
 3. Follow [these instructions from the Okta documentation](https://developer.okta.com/docs/guides/implement-oauth-for-okta/main/#create-an-oauth-2-0-app-in-okta) to create a Heimdall app integration. If you are doing development, this will likely be integrated with your local Heimdall build. Most importantly, the Client ID and Client Secret will be needed as environment variables in the Heimdall deployment and the callback will need to be set appropriately in the Okta integration.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__NOTE :open_book: : The Heimdall deployment needs to be SSL enabled, meaning an `https` build. One way to build Heimdall with https is to use the docker build.__
+> [!WARNING]
+> **The Heimdall deployment needs to be SSL enabled, meaning an `https` build. One way to build Heimdall with https is to use the docker build.**
 <block> 
 <details>
 <summary>Example Screenshots of Okta integration for local Heimdall app build.</summary>
