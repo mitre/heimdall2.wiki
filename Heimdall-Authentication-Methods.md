@@ -32,23 +32,25 @@ Instead of the standard prompt, you will be given this message and the option to
 > [!NOTE]
 > **This integration was tested with the MITRE network disabled and did not operate successfully behind the MITRE network. Consider this when testing.**
 
-Okta is an enterprise service which does not have open source testing servers. To test the Heimdall - Okta integration: 
+_**Okta is an enterprise service which does not have open source testing servers. To test the Heimdall - Okta integration follow these steps:**_ 
 
-1. Make a Dev account with Okta that provides a development Okta server. [Login or Sign Up Here](https://developer.okta.com/login/)
-2. Make sure you login to the admin console of your Okta developer edition account. It should have a URL like `https://dev-39038161-admin.okta.com/admin/getting-started`.
-3. Follow [these instructions from the Okta documentation](https://developer.okta.com/docs/guides/implement-oauth-for-okta/main/#create-an-oauth-2-0-app-in-okta) to create a Heimdall app integration. If you are doing development, this will likely be integrated with your local Heimdall build. Most importantly, the Client ID and Client Secret will be needed as environment variables in the Heimdall deployment and the callback will need to be set appropriately in the Okta integration.
+**1.** Make a Dev account with Okta that provides a development Okta server. [Login or Sign Up Here](https://developer.okta.com/login/)
+
+**2.** Make sure you login to the admin console of your Okta developer edition account. It should have a URL like `https://dev-39038161-admin.okta.com/admin/getting-started`.
+
+**3.** Follow [these instructions from the Okta documentation](https://developer.okta.com/docs/guides/implement-oauth-for-okta/main/#create-an-oauth-2-0-app-in-okta) to create a Heimdall app integration. If you are doing development, this will likely be integrated with your local Heimdall build. Most importantly, the Client ID and Client Secret will be needed as environment variables in the Heimdall deployment and the callback will need to be set appropriately in the Okta integration.
 
 > [!WARNING]
 > **The Heimdall deployment needs to be SSL enabled, meaning an `https` build. One way to build Heimdall with https is to use the docker build.**
-<block> 
 <details>
 <summary>Example Screenshots of Okta integration for local Heimdall app build.</summary>
   <img width="1392" alt="Screenshot 2024-04-15 at 9 20 31 AM" src="https://github.com/mitre/heimdall2/assets/32680215/67a7a85f-08a8-4f53-8dfc-91510bc4d559">
   <img width="1392" alt="Screenshot 2024-04-15 at 9 20 40 AM" src="https://github.com/mitre/heimdall2/assets/32680215/5e08e064-5868-498b-840f-e4eb6d8b4367">
   <img width="1392" alt="Screenshot 2024-04-15 at 9 20 49 AM" src="https://github.com/mitre/heimdall2/assets/32680215/a36b334c-1491-480b-8d83-a8043133b7db">
 </details>
-</block>
-4. Store the client id, client secret, external url, and Okta domain as env variables for Heimdall. Make sure the Okta domain is written without the `https://` because the code appends this on. Additionally, make sure the Okta domain is what the regular user would need to login rather than the admin domain used for updating the configuration. For example, the Okta domain should be set to something like `dev-39038161.okta.com`. 
+
+
+**4.** Store the client id, client secret, external url, and Okta domain as env variables for Heimdall. Make sure the Okta domain is written without the `https://` because the code appends this on. Additionally, make sure the Okta domain is what the regular user would need to login rather than the admin domain used for updating the configuration. For example, the Okta domain should be set to something like `dev-39038161.okta.com`. 
 
 <details>
 <summary>Finding the Okta domain</summary>
@@ -73,8 +75,8 @@ EXTERNAL_URL=https://localhost
 ```
 </details>
 
-5. Build Heimdall, for example, using the docker build to allow for https (http does not work with the Okta integration)
-6. Create users in Okta and assign them to the Heimdall application. Users must have a username for it to work correctly.
+**5.** Build Heimdall, for example, using the docker build to allow for https (http does not work with the Okta integration)
+**6.** Create users in Okta and assign them to the Heimdall application. Users must have a username for it to work correctly.
 
 <details>
 <summary>Example Okta Users:</summary>
