@@ -40,7 +40,7 @@
 <details>
   <summary>3. Create a release tag using lerna</summary>
    
-  - Run `npx lerna version v2.x.x`
+  - Run `npx lerna version v2.x.x` within the application root directory. Use the same version number that you used from the VERSION and CHANGELOG file changes.
   - You will be asked - `? Are you sure you want to create these versions?` type `y` for Yes
     - The results from the lerna command should like something like below. If `@mitre/heimdall-lite` is not shown, go back to step 1.
 
