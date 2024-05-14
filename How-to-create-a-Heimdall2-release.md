@@ -28,7 +28,7 @@
   <summary>2. Update the necessary files in the root directory of the Heimdall2 repository</summary> 
 
 - `VERSION` (with the new version number) 
-     - The new version number will follow semantic versioning rules of incrementing the version number X.Y.Z (Major.Minor.Patch). 
+     - The new version number will follow semantic versioning rules by incrementing one of three numbers of the format X.Y.Z (Major.Minor.Patch). 
          - If the new release only contains bug fixes to existing features (or dependency updates from dependabot), then increment he patch number (Z) by 1. 
          - If the new release contains new features that are backwards-compatible then increment the minor version (Y). 
          - If the new release contains new features that significantly alter the core functionality of the application that aren't backwards compatible, then increment the major version (X). 
