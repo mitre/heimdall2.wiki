@@ -3,18 +3,23 @@
 <details>
   <summary>1. Make sure your local Heimdall repo is up-to-date, install dependencies, and check latest commits.</summary>
     
-1. Ensure you have the most recent commits to Heimdall with `git pull`. 
+1. Ensure you have the latest version of the Heimdall repository's master branch.
+    - Use the command `git pull origin master` within the root directory.
 2. Do not delete or modify the `yarn.lock` file, it should be identical to the one pulled from main.
+    - If you are using Windows, then delete the `yarn.lock` file 
 3. Run `yarn install --registry https://registry.npmjs.org`. Note that this may take a while and could require you to fix broken dependencies. 
+    - It is recommended to delete the `node_modules` folder if it exists before installing dependencies in order to prevent conflicts.
     - We're using the `--registry` flag because using the regular yarn registry caused OpenSSL errors.
     - If you receive an openssl error, try referencing guidance in [this closed issue](https://github.com/yarnpkg/yarn/issues/6029)
     - Make sure that the `yarn install` completes successfully.
     - If the cypress command fails (exit code 1) turn cypress checking off by setting the `CYPRESS_INSTALL_BINARY` variable on the terminal that the `yarn` command is being executed:
       - Windows: `set CYPRESS_INSTALL_BINARY=0`
-      - Mac: `export CYPRESS_INSTALL_BINARY=0`
+      - Linux / Mac: `export CYPRESS_INSTALL_BINARY=0`
 4. Run `yarn frontend build`.  This will build the latest version of the Tailwind css for inclusion within Heimdall / the HTML export.  Make sure to commit the changes! (changes are commit directly to master)
+     - use `git status` within the application's root directory to check for changes. If there are changes, use `git add <file1 file2 file3>` for all files that have changed, then `git commit -m "<message>"` followed by `git push` to commit these changes to master
 5. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none (ex: the latest commit in frontend is v2.X.X), make a new commit in `frontend`. 
      - **Explanation**: At the moment, a commit in the Heimdall frontend directory is required so that Heimdall-lite has a version bump, allowing the Heimdall-lite version number to match the overall repository version number. If the version numbers do not match, a warning message reading 'Heimdall is out of date' will display on Heimdall-lite. 
+     - use `git status` within the application's frontend directory (heimdall2/apps/frontend/) to check for changes. If there are changes, use the same steps as stated in the previous step.
      - **What to Change**: If there is no new commit in the Heimdall frontend, make a change to a file in a file within `apps/frontend`. For example, you could add a real or trivial change to a markdown file, .gitignore file, etc. 
      - *Note: You can verify this step when running the `lerna` command in step 3, where you will see what will be released. If the frontend (`@mitre/heimdall-lite`) is not one of those items, return to the instructions above (step 1.4).*
 </details>
