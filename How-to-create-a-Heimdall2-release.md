@@ -25,7 +25,7 @@
 </details>
 
 <details>
-  <summary>2. Update the necessary files</summary> 
+  <summary>2. Update the necessary files in the root directory of the Heimdall2 repository</summary> 
 
 - `VERSION` (with the new version number) 
 - `CHANGELOG` (Copy and paste from the draft release markdown) _Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)_
