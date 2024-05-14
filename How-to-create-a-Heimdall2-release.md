@@ -33,6 +33,7 @@
          - If the new release contains new features that are backwards-compatible, then increment the minor version (Y). 
          - If the new release contains new features that significantly alter the core functionality of the application that aren't backwards compatible, then increment the major version (X). 
 - `CHANGELOG` (Copy and paste from the draft release markdown) _Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)_
+     - Ensure that the text for the new release follows the same format as the text contained by the previous releases in this file.
 - Commit and push the changes. You can commit directly to master.
 </details>
 
