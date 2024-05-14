@@ -28,7 +28,10 @@
   <summary>2. Update the necessary files in the root directory of the Heimdall2 repository</summary> 
 
 - `VERSION` (with the new version number) 
-     - the new version number will follow semantic versioning rules of incrementing the version number X.Y.Z (Major.Minor.Patch). If the new release only contains bug fixes to existing features (or dependency updates from dependabot), then increment he patch number (Z) by 1. If the new release contains new features that are backwards-compatible then increment the minor version (Y). If the new release contains new features that significantly alter the core functionality of the application that aren't backwards compatible, then increment the major version (X). 
+     - The new version number will follow semantic versioning rules of incrementing the version number X.Y.Z (Major.Minor.Patch). 
+         - If the new release only contains bug fixes to existing features (or dependency updates from dependabot), then increment he patch number (Z) by 1. 
+         - If the new release contains new features that are backwards-compatible then increment the minor version (Y). 
+         - If the new release contains new features that significantly alter the core functionality of the application that aren't backwards compatible, then increment the major version (X). 
 - `CHANGELOG` (Copy and paste from the draft release markdown) _Note: There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow)_
 - Commit and push the changes. You can commit directly to master.
 </details>
