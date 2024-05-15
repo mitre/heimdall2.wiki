@@ -74,8 +74,9 @@ Changes:
 
 _NOTE: If this is your first time running Heimdall via the docker image, consider referencing the [README](https://github.com/mitre/heimdall2#heimdall-server---docker)._
 
-2. Ensure you have setup your docker secrets with `./setup-docker-env.sh`
-    - When running this script, input `1d` for the JWT_EXPIRE_TIME, `y` for enabling API keys, and `localhost` for FQDN/hostname/IP.
+2. Generate the docker secrets by executing the script `./setup-docker-env.sh`
+    - The script creates a .env (same directory that the script is executed) with all of the necessary key-pair values to run the docker container. 
+    - When running this script, input `1d` for the JWT_EXPIRE_TIME, `y` for enabling API keys, and `127.0.0.1` for FQDN/hostname/IP.
     - Be sure to delete the `/data` directory beforehand if it exists.
 3. Pull the image for testing.
     - To pull the latest version of Heimdall from DockerHub:
@@ -162,7 +163,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 </details>
 
 <details>
-  <summary>9. *Recommended*: Update and Release the SAF CLI</summary>
+  <summary>9. <strong>Recommended</strong>: Update and Release the SAF CLI</summary>
 
 - Wait for the npm workflows to finish before releasing the SAF-CLI release. Monitor [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion. _Note: Any components of the monorepo that do not have a new version (ex: InSpecJS, HDF Converters) may appropriately fail to push to npm because they do not have an updated version._
 - Follow the [SAF CLI release instructions](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI)
