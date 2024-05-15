@@ -1,5 +1,7 @@
 ## Creating a Release
 
+>**Persons facilitating a release are expected to have basic fluency with the GIT DevOps tool used for source code management**
+
 <details>
   <summary>1. Make sure your local Heimdall repo is up-to-date, install dependencies, and check latest commits.</summary>
     
