@@ -77,19 +77,20 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 2. Generate the docker secrets by executing the script `./setup-docker-env.sh`
     - The script creates a .env (same directory that the script is executed) with all of the necessary key-pair values to run the docker container. 
     - When running this script, input `1d` for the JWT_EXPIRE_TIME, `y` for enabling API keys, and `127.0.0.1` for FQDN/hostname/IP.
-    - Be sure to delete the `/data` directory beforehand if it exists.
+    - Remove any existing database content: `rm -rf data/` on Windows use `rmdir /s /q data`
 3. Pull the image for testing.
     - To pull the latest version of Heimdall from DockerHub:
-       - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. _Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch (make sure the action that updates DockerHub has finished running before you try to pull this image), while `release-latest` reflects the last tagged release._
+       - Make sure the action that updates DockerHub has finished running before you try to pull this image.
+       - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. _Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch, while `release-latest` reflects the last tagged release._
        - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; 
     - If you want to build the image locally (not recommended):
        - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
        - Run `docker compose build`.
        - **NOTE: Building this on a company network may not work given that building this image requires access to the internet and the image will not have company specific certificates.**
-4. Remove any existing database content: `rm -rf data/` on window use `rmdir /s /q data`
 5. Ensure the container starts successfully. 
     - Run `docker compose up`. 
-    - Access Heimdall in your browser at `https://localhost:443` _Note: You will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes_.
+    - Access Heimdall in your browser at `127.0.0.1` _Note: You will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes_.
+    - Afterwards, you can kill your running containers with CTLR+C and then `docker compose down`. You can remove all of these containers with `docker system prune`.
 
 </details>
 
@@ -119,7 +120,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 3. Promote `mitre-heimdall-staging` to production in [Heroku](https://dashboard.heroku.com/teams/mitre-saf/apps)
     - _Note: If you receive an error rather than the picture below, you may not have the proper authorization. In this case, reach out to the team to request proper authorization._
 ![Screenshot 2023-06-13 at 9 20 43 AM](https://github.com/mitre/heimdall2/assets/32680215/7a442916-acdc-48bc-b7d0-7e52e23b16dc)
-
+    - The production deployment should now say "Deploy at:" with the current time, and clicking "Open App" should take you to the version of Heimdall you just promoted.
 
 </details>
 
