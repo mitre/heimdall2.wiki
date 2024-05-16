@@ -1,4 +1,4 @@
-# Welcome to the Heimdall Wiki!
+#### Welcome to the Heimdall Wiki!
 
 The Heimdall Wiki provides a collection of content that informs about the capabilities and defines instruction for the Heimdall application.
 
