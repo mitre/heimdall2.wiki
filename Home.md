@@ -11,7 +11,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |[Heimdall API Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation)|List of Heimdall CRUD operations|
 |[Group and User Management](https://github.com/mitre/heimdall2/wiki/Group-and-User-Management)|Documentation about internal and external group management|
 |**Developers Corner**||
-|[Heimdall Architecture Information](https://github.com/mitre/heimdall2/wiki/Heimdall-Architecture-Information)|Provides information about Heimdall architecture, physical, logical, and deployment|
+|[Heimdall Architecture Information](https://github.com/mitre/heimdall2/wiki/%5BWIP%5D-Heimdall-Architecture-Information#server-deployments-diagram)|Provides information about Heimdall architecture, physical, logical, and deployment|
 |[Heimdall Class Diagrams](https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams)|The Heimdall architecture, classes and entity relationship diagram (DRAFT)|
 |[Heimdall Development Tips & Tricks](https://github.com/mitre/heimdall2/wiki/Heimdall-Development-Tips-&-Tricks)|Tid bits about heimdall development|
 |[Heimdall Frontend Components](https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components)||
