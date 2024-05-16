@@ -16,7 +16,6 @@ _**Security Data Visualization App**_
 * [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)
 * [Heimdall Authentication Methods](https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods)
 * [Heimdall API Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation)
-* [Heimdall Authentication Methods](https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods)
 * [Group and User Management](https://github.com/mitre/heimdall2/wiki/Group-and-User-Management)
 ***
 ### Developers Corner
