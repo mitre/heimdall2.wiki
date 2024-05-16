@@ -13,7 +13,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 |**Developers Corner**||
 |[Heimdall Architecture Information](https://github.com/mitre/heimdall2/wiki/%5BWIP%5D-Heimdall-Architecture-Information#server-deployments-diagram)|Provides information about Heimdall architecture, physical, logical, and deployment|
 |[Heimdall Class Diagrams](https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams)|The Heimdall architecture, classes and entity relationship diagram (DRAFT)|
-|[Heimdall Development Tips & Tricks](https://github.com/mitre/heimdall2/wiki/Heimdall-Development-Tips-&-Tricks)|Tid bits about heimdall development|
+|[Heimdall Development Tips & Tricks](https://github.com/mitre/heimdall2/wiki/Heimdall-Development-Tips-&-Tricks)|Tidbits about heimdall development|
 |[Heimdall Frontend Components](https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components)||
 |[Heimdall Interface Connections](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections)| Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)
 |[Heimdall Processes Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation)|Documents logic updates implemented to Heimdall, includes class and module diagrams|
