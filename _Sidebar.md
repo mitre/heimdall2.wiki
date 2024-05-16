@@ -12,4 +12,7 @@ _**Security Data Visualization App**_
 
 ## Table of Content
 * [Home](https://github.com/mitre/heimdall2/wiki)
+* [How to create a release](https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release)
+* 
+* [Technology Attributions](https://github.com/mitre/heimdall2/wiki/Technology-Attributions)
 
