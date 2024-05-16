@@ -1,8 +1,4 @@
 # Welcome to the Heimdall Wiki!
-Heimdall© is a lightweight NodeJS app that lets you view, store, and compare automated security control scan results.
-
-Heimdall© can ingest data from most commercially available security scanning tools and formats. Just load your data into the application and the MITRE SAF© converter library will do the rest for you.
-
 
 The Heimdall Wiki provides a collection of content that informs about the capabilities and defines instruction for the Heimdall application.
 
