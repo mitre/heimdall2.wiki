@@ -8,11 +8,7 @@ _**Security Data Visualization App**_
 
 </div>
 
-
 ***
-Heimdall© is a lightweight NodeJS app that lets you view, store, and compare automated security control scan results.
-
-Heimdall© can ingest data from most commercially available security scanning tools and formats. Just load your data into the application and the MITRE SAF© converter library will do the rest for you.
 
 ## Table of Content
 * [Home](https://github.com/mitre/heimdall2/wiki)
