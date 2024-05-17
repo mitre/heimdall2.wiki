@@ -149,7 +149,7 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 <img width="635" alt="image" src="https://github.com/mitre/heimdall2/assets/2015821/d6f84d3e-a282-4a71-837d-7d7d1b015666">
 
    - Heimdall Lite and Heimdall Server should both have successfully been pushed to the appropriate repositories (Dockerhub, Ironbank, hopefully Github Container Registry soon)
-       - To check if the sophos pipeline succeeded you can check Ironbank to see if the merge request for the deployment appears at [this link](https://repo1.dso.mil/dsop/mitre/security-automation-framework/heimdall2/-/merge_requests)
+       - To check if the sophos pipeline succeeded you can check Ironbank to see if the merge request for the deployment appears at [Iron Bank Repository](https://repo1.dso.mil/dsop/mitre/security-automation-framework/heimdall2/-/merge_requests)
    - The 'Deploy to Github Pages' workflow completing triggers the 'pages build and deployment' workflow, which is what actually updates heimdall-lite.mitre.org (see #8)
    - The Github Packages/NPM workflow may fail. This is expected because the overall workflow attempts to publish individual components (Heimdall Lite, InSpecJS, HDF Converters) and the overall workflow will fail if one of the components has not been updated in this release. Click on the [workflow that ran](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) to confirm the components that were updated this release were actually published.
 
