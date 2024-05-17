@@ -178,7 +178,9 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 |Workflow Name |Triggered |Release Step|
 |-|-|:-:|
 |[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|on push to master|Step 4|
-|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|on push to master|Step 4|
+|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|on push - master|Step 4|
+|[release-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-lite-to-docker.yml)|on release - publish|Step 6|
+|[release-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-server-to-docker.yml)|on release - publish|Step 6|
 
 ***
 ## Cancelling workflow runs
