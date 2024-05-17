@@ -172,6 +172,14 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 
 </details>
 
+***
+## Workflow Map to Release Step
+|Workflow Name |Triggered |Release Step|
+|-|-|:-:|
+|[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|on push to master|Step 4|
+|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|on push to master|Step 4|
+
+***
 ## Cancelling workflow runs
 
 Dependabot's PRs are currently set to have their CI/CD workflows triggered on every merge into master.  Use the following script to cancel all of the dependabot PR based workflows.
