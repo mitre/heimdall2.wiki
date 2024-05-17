@@ -175,13 +175,13 @@ _NOTE: If this is your first time running Heimdall via the docker image, conside
 
 ***
 ## Workflow Map to Release Step
-|Workflow Name |Triggered |Release Step|
-|-|-|:-:|
-|[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|on push to master|Step 4|
-|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|on push - master|Step 4|
-|[release-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-lite-to-docker.yml)|on release - publish|Step 6|
-|[release-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-server-to-docker.yml)|on release - publish|Step 6|
-
+|Workflow Name |Action|Triggered |Release Step|
+|-|-|-|:-:|
+|[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|Push Heimdall Lite to Docker Hub on every merge to master and tag as latest|on push to master|Step 4|
+|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every merge to master and tag as latest|on push - master|Step 4|
+|[release-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-lite-to-docker.yml)|Push Heimdall Lite to docker on every release and tag as release-latest and version|on release - publish|Step 6|
+|[release-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every release and tag as release-latest and version|on release - publish|Step 6|
+|[push-to-npm.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-to-npm.yml)|Push Heimdall-Lite to NPM and GitHub Packages and Push InspecJs to NPM|on release - publish|Step 7|
 ***
 ## Cancelling workflow runs
 
