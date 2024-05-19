@@ -7,8 +7,8 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 <table border=1 width=100%>
   <thead>
     <tr>
-      <th width=35%">Content</th>
-      <th width=65%">Description</th>
+      <th width=33%">Content</th>
+      <th width=67%">Description</th>
     </tr>
   </thead>
   <tbody>
@@ -56,10 +56,67 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
     </tr>
     <tr>
       <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams">Heimdall Class Diagrams</a>
+      </td>
+      <td>The Heimdall architecture, classes and entity relationship diagram (DRAFT)</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Development-Tips-&-Tricks">Heimdall Development Tips & Tricks</a>
+      </td>
+      <td>Tidbits about heimdall development</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components">Heimdall Front-end Components</a>
+      </td>
+      <td>Documentation about Heimdall Front-end logic</td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections">Heimdall Interface Connections</a>
       </td>
       <td>Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)</td>
     </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation">Heimdall Processes Documentation</a>
+      </td>
+      <td>Documents logic updates implemented to Heimdall, includes class and module diagrams</td>
+    </tr>
+   <tr>
+     <td>
+      <a href="https://github.com/mitre/heimdall2/wiki/Troubleshooting">Troubleshooting</a>
+     </td>
+     <td>List known issues while deploying Heimdall (WIP)</td>
+   </tr>
+   <tr>
+      <td colspan=2><strong>HDF / Converts / Attestation</strong></td>
+    </tr>
+   <tr>
+     <td>
+      <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings">HDF Converter Mappings</a>
+     </td>
+     <td>Mappings between 3rd party formats and HDF</td>
+   </tr>
+   <tr>
+     <td>
+      <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos">HDF Converters How Tos</a>
+     </td>
+     <td>How tos for HDF Converters</td>
+   </tr>
+   <tr>
+     <td>
+      <a href="https://github.com/mitre/heimdall2/wiki/Manual-Attestations">Manual Attestations</a>
+     </td>
+     <td>Defines instruction on how to conduct manual attestations (WIP)</td>
+   </tr>
+   <tr>
+     <td>
+      <a href="https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter">Control Correlation Identifies (CCI) Converter</a>
+     </td>
+     <td>Provides instruction on how to prepare CCI's to be imported into Heimdall</td>
+   </tr>
   </tbody>
 </table>
 
