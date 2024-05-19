@@ -3,8 +3,70 @@
 The Heimdall Wiki provides a collection of content that informs about the capabilities and defines instruction for the Heimdall application.
 
 ---
+
+<table border=1 width=100%>
+  <thead>
+    <tr>
+      <th style="width:30%">Content</th>
+      <th style="width:70%">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan=2><strong>Common Instructions</strong></td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release/">How to create a Heimdall2 release</a>
+      </td>
+      <td>Documents the process for creating a Heimdall release</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration/">Environment Variables Configuration</a>
+      </td>
+      <td>Full list of available variables utilized to configure Heimdall</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods/">Heimdall Authentication Methods</a>
+      </td>
+      <td>How to configure Heimdall for local and external authentication</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-API-Documentation/">Heimdall API Documentation</a>
+      </td>
+      <td>List of Heimdall CRUD operations</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Group-and-User-Management/">Group and User Management</a>
+      </td>
+      <td>Documentation about internal and external group management</td>
+    </tr>
+    <tr>
+      <td colspan=2><strong>Developers Corner</strong></td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/%5BWIP%5D-Heimdall-Architecture-Information#server-deployments-diagram">Heimdall Architecture Information</a>
+      </td>
+      <td>Provides information about Heimdall architecture, physical, logical, and deployment</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections">Heimdall Interface Connections</a>
+      </td>
+      <td>Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)</td>
+    </tr>
+  </tbody>
+</table>
+
+
 |Content|Description |
 |-------|------------|
+|**Common Instruction**|
 |[How to create a Heimdall2 release](https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release)|Documents the process for creating a Heimdall release|
 |[Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)|Full list of available variables utilized to configure Heimdall|
 |[Heimdall Authentication Methods](https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods)|How to configure Heimdall for local and external authentication|
