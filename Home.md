@@ -7,8 +7,8 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 <table border=1 width=100%>
   <thead>
     <tr>
-      <th width=34%">Content</th>
-      <th width=66%">Description</th>
+      <th width=35%">Content</th>
+      <th width=65%">Description</th>
     </tr>
   </thead>
   <tbody>
