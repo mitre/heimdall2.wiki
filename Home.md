@@ -7,7 +7,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
 <table border=1 width=100%>
   <thead>
     <tr>
-      <th bgcolor="#00FF00" width=33%">Content</th>
+      <th style="background-color:yellowgreen;color:white;" width=33%">Content</th>
       <th bgcolor="#00FF00" width=67%">Description</th>
     </tr>
   </thead>
