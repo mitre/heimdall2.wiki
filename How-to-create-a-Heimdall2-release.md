@@ -85,7 +85,7 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
 3. Pull the image for testing.
     - To pull the latest version of Heimdall from DockerHub:
        - Make sure the action that updates DockerHub has finished running before you try to pull this image.
-       - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. _Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch, while `release-latest` reflects the last tagged release._
+       - Edit your `docker-compose.yml` and change the server `image: mitre/heimdall2:release-latest` to `image: mitre/heimdall2:latest`. _Note that the `latest` tag for Heimdall in DockerHub reflects the current state of the master branch, while `release-latest` reflects the last tagged release._
        - Run `docker compose pull` to ensure you have the latest container images specified in your `docker-compose.yml`; 
     - If you want to build the image locally (not recommended):
        - Edit your `docker-compose.yml` and change `image: mitre/heimdall2:release-latest` to `build: .`
@@ -132,8 +132,12 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
   <summary>6. Update and publish the release.</summary>
    
    - Associate the [release](https://github.com/mitre/heimdall2/releases) with the tag created by Lerna.
-   - Remove "## New Features" header if it's there
-   - Add "## What's New" in the description if there's anything besides dependabot PRs
+   - Click on the edit (pencil) icon of the draft release
+![image](https://github.com/mitre/heimdall2/assets/13986875/bf2ba0b0-cb22-468c-82ce-3688343dff14)
+   - Update the content on the `Write` panel as follows:
+     - Remove "## New Features" and "## Bug Fixes" header if they exist
+     - Add the header "## What's New" in the description if there were any content under the previously removed headers
+     - Keep the dependabot PRs updates under the header "## Dependency Updates"
    - Update the tag by using the dropdown menu on the draft release page. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string, and pick the correct version from the list that should appear.
 
 <img width="709" alt="Screen Shot 2023-01-03 at 4 01 02 PM" src="https://user-images.githubusercontent.com/57142072/210441752-b352373c-83bb-4f3f-a5dc-2c5d8b10bbb9.png">
