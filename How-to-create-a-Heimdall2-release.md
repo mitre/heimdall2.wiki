@@ -36,6 +36,7 @@
          - If the new release only contains bug fixes to existing features (or dependency updates from dependabot), then increment he patch number (Z) by 1. 
          - If the new release contains new features that are backwards-compatible, then increment the minor version (Y). 
          - If the new release contains new features that significantly alter the core functionality of the application that aren't backwards compatible, then increment the major version (X). 
+         - _**Note:** Major version increments are a significant decision - please discuss internally before considering changing the major version._
 - `CHANGELOG` (Copy and paste from the draft release markdown)
      - Ensure that the text for the new release follows the same format as the text contained by the previous releases in this file.
     - ***Note:** There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow in some cases)*
@@ -63,7 +64,6 @@ Changes:
 
 
   - To check if the step finished successfully go to the [Releases](https://github.com/mitre/heimdall2/tags) page and ensure that a Tag with the same name you created is there (example v2.x.x).
-  - _**Note:** Major version increments are a significant decision - please discuss internally before considering changing the major version._
   - Consider prioritizing the actions required for the release by canceling the Dependabot PRs. ([SEE BELOW](#cancelling-workflow-runs)). Heimdall uses Dependabot to keep dependencies up-to-date. Dependabot usually has a large number of PRs open, all of which will try to update when a push is made to the master branch. 
 
 </details>
