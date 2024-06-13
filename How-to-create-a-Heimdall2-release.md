@@ -9,7 +9,7 @@
     - Use the command `git pull origin master` within the root directory.
 2. Do not delete or modify the `yarn.lock` file, it should be identical to the one pulled from main.
     - If you are using Windows, then you must use WSL.
-    - If using GlobalProtect need to disable it.
+    - If using a VPN or proxy software, you might need to disable it or figure out a solution to provide any needed certs.
 3. Run `yarn install --registry https://registry.npmjs.org`. Note that this may take a while and could require you to fix broken dependencies. 
     - It is recommended to delete the `node_modules` folder if it exists before installing dependencies in order to prevent conflicts.
     - We're using the `--registry` flag because using the regular yarn registry caused OpenSSL errors.
