@@ -7,7 +7,8 @@ Heimdall supports multiple authentication methods, please references the [Authen
 Local authentication is the minimal and lowest level of authentication, it is accomplished via username password. Strong passwords are enforced.
 Passwords are encrypted and stored on the application database (only applicable if deployed in server mode). 
 
-***NOTE***: Password encryption is being changed to a FIPS compliant algorithm, for this reason current deployment of Heimdall that make use of Local Authentication must ensure that all users change their passwords during the transition period.
+> [!NOTE] 
+> Password encryption is being changed to a FIPS compliant algorithm, for this reason current deployment of Heimdall that make use of Local Authentication must ensure that all users change their passwords during the transition period.
 
 # External Authentication Only
 
@@ -23,7 +24,19 @@ Instead of the standard prompt, you will be given this message and the option to
 <img width="558" alt="image" src="https://user-images.githubusercontent.com/66680985/153283335-11d9aa47-0096-4f4c-9d70-811a808d4d16.png"> 
 </div>
 
-## External Authentication Methods (Configuration/Testing)
+## External Authentication Methods - Configuration
+### LDAP
+Review the necessary environment variables required for setting up:
+* [LDAP Authentication](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#ldap)
+* [Google Authentication](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#google)
+* [GitHub](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#github)
+* [GitLab](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#gitlab)
+* [Okta](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#okta)
+* [OpenID Connect](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#open-id-connect)
+* [Keycloak]()
+
+## External Authentication Methods - Testing
+
 ### Testing Heimdall Server Integration with Okta
 
 > [!NOTE]
