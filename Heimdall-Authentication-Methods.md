@@ -1,10 +1,7 @@
-Heimdall supports multiple authentication methods:
-  - External URL
-  - LDAP
-  - OAuth Client ID (Google, GitHub, Okta Domain)
-  - Custom OIDC Service
-  - Password-based authentication (Local Authentication)
+Heimdall supports multiple authentication methods, please references the [Authentication Methods](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#authentication) in the [Environment Variables Configuration]() help page.
 
+> [!WARNING]
+> Heimdall only supports authentication using the authentication protocol `OIDC` (OpenID Connect). Currently `SAML` (Security Assertion Markup Language) is not supported.
 
 # Local Authentication
 Local authentication is the minimal and lowest level of authentication, it is accomplished via username password. Strong passwords are enforced.
@@ -26,7 +23,7 @@ Instead of the standard prompt, you will be given this message and the option to
 <img width="558" alt="image" src="https://user-images.githubusercontent.com/66680985/153283335-11d9aa47-0096-4f4c-9d70-811a808d4d16.png"> 
 </div>
 
-## Testing
+## External Authentication Methods (Configuration/Testing)
 ### Testing Heimdall Server Integration with Okta
 
 > [!NOTE]
