@@ -127,8 +127,8 @@ Your callback URL should be `https://<your.heimdall.instance>/authn/okta/callbac
 
 To test development for Okta integration, reference [this wiki](https://github.com/mitre/heimdall2/wiki/Heimdall-Authentication-Methods#testing-heimdall-server-integration-with-okta).
 
-#### Open ID Connect
-Use your own services supporting the [Open ID Connect Standard](https://openid.net/connect/).
+#### OpenID Connect
+Use your own services supporting the [OpenID Connect Standard](https://openid.net/connect/).
  - ``OIDC_NAME``: What you want your authentication method to be named within Heimdall (No default, must be set if using OIDC login)
  - ``OIDC_ISSUER``: Your OIDC base URL, for example: ``https://sample.us.auth0.com`` (No default, must be set if using OIDC login)
  - ``OIDC_AUTHORIZATION_URL``: Your OIDC authorization endpoint, for example: ``https://sample.us.auth0.com/authorize`` (No default, must be set if using OIDC login)
