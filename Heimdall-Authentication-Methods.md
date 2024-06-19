@@ -1,4 +1,4 @@
-Heimdall supports multiple authentication methods, please references the [Authentication Methods](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#authentication) in the [Environment Variables Configuration]() help page.
+Heimdall supports multiple authentication methods, please references the [Authentication Methods](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#authentication) in the [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration) help page.
 
 > [!WARNING]
 > Heimdall only supports authentication using the authentication protocol `OIDC` (OpenID Connect). Currently `SAML` (Security Assertion Markup Language) is not supported.
