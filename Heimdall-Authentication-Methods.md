@@ -32,8 +32,8 @@ Review the necessary environment variables required for setting up:
 * [GitHub Authentication](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#github)
 * [GitLab Authentication](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#gitlab)
 * [Okta Authentication (OpenID)](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#okta)
-* [Keycloak Authentication (OpenID)](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#open-id-connect)
-* [Any Authentication Method that uses OpenID Protocol](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#open-id-connect)
+* [Keycloak Authentication (OpenID)](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#open-idconnect)
+* [Any Authentication Method that uses OpenID Protocol](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#open-idconnect)
 ## External Authentication Methods - Testing
 
 ### Testing Heimdall Server Integration with Okta
