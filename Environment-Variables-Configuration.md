@@ -2,7 +2,8 @@
 
 All settings are contained within a ``.env`` file.  If doing a local/development deployment, then this file should be in the ``./apps/backend/``.  If doing a Docker production deployment, the file should be in the root directory for Heimdall (``.``).  Locally declared environment variables will take precedence over variables defined in the ``.env`` file. If any setting described below is not present in either the ``.env`` file or in local environment variables, then a default value will be used if applicable.
 
-Please see the `setup-dev-env.sh` and `setup-docker-env.sh` scripts which can build up a partial `.env` file on your behalf as well as do some other environment configuration.
+> [!TIP]
+> Please see the `setup-dev-env.(sh/bat)` and `setup-docker-env.(sh/bat)` scripts use to build a partial `.env` basic configuration file.
 
 ### Services
 
