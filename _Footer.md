@@ -1,1 +1,1 @@
-Helping the overall cybersecurity strength of organization.
+Helping the overall cybersecurity strength of organizations.
