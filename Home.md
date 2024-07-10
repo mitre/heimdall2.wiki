@@ -84,47 +84,53 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       </td>
       <td>Documents logic updates implemented to Heimdall, includes class and module diagrams</td>
     </tr>
-   <tr>
-     <td>
-      <a href="https://github.com/mitre/heimdall2/wiki/Troubleshooting">Troubleshooting</a>
-     </td>
-     <td>List known issues while deploying Heimdall (WIP)</td>
-   </tr>
-   <tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Developers-Code-Style">Developers Code Style</a>
+      </td>
+      <td>List code style guides followed by Heimdall development team (WIP)</td>
+    </tr>
+    <tr>
+      <td>
+       <a href="https://github.com/mitre/heimdall2/wiki/Troubleshooting">Troubleshooting</a>
+      </td>
+      <td>List known issues while deploying Heimdall (WIP)</td>
+    </tr>
+    <tr>
       <td colspan=2><strong>HDF / Converts / Attestation</strong></td>
     </tr>
-   <tr>
-     <td>
-      <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings">HDF Converter Mappings</a>
-     </td>
-     <td>Mappings between 3rd party formats and HDF</td>
-   </tr>
-   <tr>
-     <td>
-      <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos">HDF Converters How Tos</a>
-     </td>
-     <td>How tos for HDF Converters</td>
-   </tr>
-   <tr>
-     <td>
-      <a href="https://github.com/mitre/heimdall2/wiki/Manual-Attestations">Manual Attestations</a>
-     </td>
-     <td>Defines instruction on how to conduct manual attestations (WIP)</td>
-   </tr>
-   <tr>
-     <td>
-      <a href="https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter">Control Correlation Identifies (CCI) Converter</a>
-     </td>
-     <td>Provides instruction on how to prepare CCI's to be imported into Heimdall</td>
-   </tr>
-   <tr>
+    <tr>
+      <td>
+       <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings">HDF Converter Mappings</a>
+      </td>
+      <td>Mappings between 3rd party formats and HDF</td>
+    </tr>
+    <tr>
+      <td>
+       <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos">HDF Converters How Tos</a>
+      </td>
+      <td>How tos for HDF Converters</td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Manual-Attestations">Manual Attestations</a>
+      </td>
+      <td>Defines instruction on how to conduct manual attestations (WIP)</td>
+    </tr>
+    <tr>
+      <td>
+       <a href="https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter">Control Correlation Identifies (CCI) Converter</a>
+      </td>
+      <td>Provides instruction on how to prepare CCI's to be imported into Heimdall</td>
+    </tr>
+    <tr>
       <td colspan=2><strong>Other Documentation</strong></td>
     </tr>
-   <tr>
-     <td>
-      <a href="https://github.com/mitre/heimdall2/wiki/Technology-Attributions">Technology Attribution</a>
-     </td>
-     <td>List of module dependencies</td>
-   </tr>
+    <tr>
+      <td>
+       <a href="https://github.com/mitre/heimdall2/wiki/Technology-Attributions">Technology Attribution</a>
+      </td>
+      <td>List of module dependencies</td>
+    </tr>
   </tbody>
 </table>
