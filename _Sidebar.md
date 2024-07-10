@@ -25,7 +25,9 @@ _**Security Data Visualization App**_
 * [Heimdall Frontend Components](https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components)
 * [Heimdall Interface Connections](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections)
 * [Heimdall Processes Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation)
+* [Developers Code Style](https://github.com/mitre/heimdall2/wiki/Developers-Code-Style)
 * [Troubleshooting](https://github.com/mitre/heimdall2/wiki/Troubleshooting)
+
 ***
 ### HDF / Converts / Attestation
 * [HDF Converter Mappings](https://github.com/mitre/heimdall2/wiki/HDF-Converter-Mappings)
