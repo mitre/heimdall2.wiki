@@ -9,8 +9,8 @@ _**Security Data Visualization App**_
 </div>
 
 ***
-
-## Table of Content
+# Table of Contents
+## Common Instructions
 * [Home](https://github.com/mitre/heimdall2/wiki)
 * [How to create a release](https://github.com/mitre/heimdall2/wiki/How-to-create-a-Heimdall2-release)
 * [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)
