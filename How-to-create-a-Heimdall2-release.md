@@ -214,3 +214,20 @@ for i; do curl \
      -H "Authorization: token $token" \
      -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
 ```
+
+## Heroku Database Connection
+Heimdall is hosted in Keroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its content. If ther is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku
+Postgres credentials.
+
+## How to get the Heroku Postgres Credentials
+To retrieve the database credentials install [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and use the heroku CLI to retrieve the connection infromation for bow heimdall instances (staging and production).
+
+To get the credential for the staging instance use:
+  `heroku pg:credentials:url DATABASE -a  mitre-heimdall-staging`
+To get the credential for the production instances use:
+  `heroku pg:credentials:url DATABASE -a  mitre-heimdall`
+
+
+
+
+
