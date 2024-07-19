@@ -154,7 +154,11 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
 
   <summary>7. Validate that the workflows associated with the release succeeded.</summary>
 
+<div align="center">
+
 <img width="635" alt="image" src="https://github.com/mitre/heimdall2/assets/2015821/d6f84d3e-a282-4a71-837d-7d7d1b015666">
+
+</div>
 
    - Heimdall Lite and Heimdall Server should both have successfully been pushed to the appropriate repositories (Dockerhub, Ironbank, hopefully Github Container Registry soon)
        - To check if the sophos pipeline succeeded you can check Ironbank to see if the merge request for the deployment appears at [Iron Bank Repository](https://repo1.dso.mil/dsop/mitre/security-automation-framework/heimdall2/-/merge_requests)
@@ -215,19 +219,40 @@ for i; do curl \
      -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
 ```
 
-## Heroku Database Connection
+<details>
+  <summary><h2>Heroku Database Connection</h2></summary>
 Heimdall is hosted in Keroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its content. If ther is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku
 Postgres credentials.
 
-## How to get the Heroku Postgres Credentials
-To retrieve the database credentials install [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and use the heroku CLI to retrieve the connection infromation for bow heimdall instances (staging and production).
+### Connect to Heroku via Heroku CLI
+If operation within a restrictive network environment an organization chain certificate may be needed.
+After obtaining the necessary certificate create an environment variable called NODE_EXTRA_CA_CERTS and set it to point to the certificate
+
+Test the connection by using the CLI: `heroku login`
+
+For additional information see [Quick Start: Heroku Connect CLI](https://devcenter.heroku.com/articles/quick-start-heroku-connect-cli)
+
+### How to get the Heroku Postgres Credentials
+To retrieve the database credentials install [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and use the heroku CLI to retrieve the connection information for bow heimdall instances (staging and production).
 
 To get the credential for the staging instance use:
   `heroku pg:credentials:url DATABASE -a  mitre-heimdall-staging`
+
 To get the credential for the production instances use:
   `heroku pg:credentials:url DATABASE -a  mitre-heimdall`
 
+See [Connecting to Heroku Postgres](https://devcenter.heroku.com/articles/connecting-heroku-postgres) for additional information
 
+### How to setup pdAdmin
+The pgAdmin from PostgreSQL Tools can be use to establish a connection to the heroku database. Use the output of the `heroku pg:credentials:url` CLI command to obtain the necessary information to add a server to pdAdmin. Follow the instruction below to set us a connection to a heroku postgres.
+<div align="center">
 
+![image](https://github.com/user-attachments/assets/b3b07ef6-18a9-40f5-af44-2cda8c801942)
 
+![image](https://github.com/user-attachments/assets/89ace48e-56b5-4e95-81d6-119a28d18bb6)
 
+![image](https://github.com/user-attachments/assets/72e898f6-95d8-4244-9d1a-115bffdcdbbf)
+
+</div>
+
+</details>
