@@ -1,6 +1,10 @@
-## Creating a Release
->[!CAUTION]
+>[!WARNING]
 >**Anyone facilitating a release is expected to have basic fluency with the [GIT](https://www.git-scm.com/docs) as a DevOps tool used for source code management**
+
+<details>
+  <summary><h2>Creating a Release</h2></summary>
+
+Follow the steps listed here to conduct a release for the SAF Heimdall application.
 
 <details>
   <summary>1. Make sure your local Heimdall repo is up-to-date, install dependencies, and check latest commits.</summary>
@@ -185,8 +189,12 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
 
 </details>
 
+</details>
+
 ***
-## Workflow Map to Release Step
+<details>
+  <summary><h2>Workflow Map to Release Step</h2></summary>
+
 |Workflow Name |Action|Triggered |Release Step|
 |-|-|-|:-:|
 |[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|Push Heimdall Lite to Docker Hub on every merge to master and tag as latest|on push to master|Step 4|
@@ -194,8 +202,11 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
 |[release-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-lite-to-docker.yml)|Push Heimdall Lite to docker on every release and tag as release-latest and version|on release - publish|Step 6|
 |[release-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every release and tag as release-latest and version|on release - publish|Step 6|
 |[push-to-npm.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-to-npm.yml)|Push Heimdall-Lite to NPM and GitHub Packages and Push InspecJs to NPM|on release - publish|Step 7|
+</details>
+
 ***
-## Cancelling workflow runs
+<details>
+  <summary><h2>Cancelling workflow runs</h2></summary>
 
 Dependabot's PRs are currently set to have their CI/CD workflows triggered on every merge into master.  Use the following script to cancel all of the dependabot PR based workflows.
 
@@ -218,7 +229,9 @@ for i; do curl \
      -H "Authorization: token $token" \
      -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
 ```
+</details>
 
+***
 <details>
   <summary><h2>Heroku Database Connection</h2></summary>
 Heimdall is hosted in Keroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its content. If ther is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku
