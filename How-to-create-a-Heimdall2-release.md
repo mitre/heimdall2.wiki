@@ -233,19 +233,19 @@ for i; do curl \
 
 ***
 <details>
-  <summary><h2>Heroku Database Connection</h2></summary>
+  <summary><h2>Heimdall Heroku Database Connection</h2></summary>
 Heimdall is hosted in Keroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its content. If there is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku
 Postgres credentials.
 
 ### Connect to Heroku via Heroku CLI
-If operation within a restrictive network environment an organization chain certificate may be needed.
+If operating within a restrictive network environment an organization chain certificate may be needed.
 After obtaining the necessary certificate create an environment variable called NODE_EXTRA_CA_CERTS and set it to point to the certificate
 
 Test the connection by using the CLI: `heroku login`
 
 For additional information see [Quick Start: Heroku Connect CLI](https://devcenter.heroku.com/articles/quick-start-heroku-connect-cli)
 
-### How to get the Heroku Postgres Credentials
+### How to get Heimdall Heroku Postgres Credentials
 To retrieve the database credentials install [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and use the heroku CLI to retrieve the connection information for both Heimdall instances (staging and production).
 
 To get the credential for the staging instance use:
@@ -256,8 +256,8 @@ To get the credential for the production instances use:
 
 See [Connecting to Heroku Postgres](https://devcenter.heroku.com/articles/connecting-heroku-postgres) for additional information
 
-### How to setup pdAdmin4
-The pgAdmin4 from PostgreSQL Tools can be use to establish a connection to the heroku database. Use the output of the `heroku pg:credentials:url` CLI command to obtain the necessary information to add a server to pdAdmin4.
+### Use pdAdmin4 to Connect to Heimdall Heroku Postgres Instances 
+The pgAdmin4 from PostgreSQL Tools can be use to establish a connection to the Heimdall Heroku Database. Use the output of the `heroku pg:credentials:url` CLI command to obtain the necessary information to add a server to pdAdmin4.
 
 Follow the instruction below to setup a connection to a Heroku Postgres.
 <div align="center">
