@@ -1,6 +1,6 @@
 >[!NOTE]
 > Heimdall can connect to several systems/application to automate retrieval of scans.
-> Listed here are interfaces currently available in Heimdall. For additional interfaces please contact us at [Request Additional Interfaces](mailto:opensource@mitre.org?subject=Request%20Additional%20Format%20Support)
+> Listed here are interfaces currently available in Heimdall. For additional interfaces please contact us at [Request Additional Interfaces](mailto:opensource@mitre.org?subject=Request%20Additional%20Interfacet%20Connection)
 ***
 <details>
   <summary><h2>Splunk</h2></summary>
