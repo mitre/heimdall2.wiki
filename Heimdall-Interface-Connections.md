@@ -1,3 +1,6 @@
+### Heimdall can connect to several systems/application to automate retrieval of scans.
+### Instruction on how to connect to systems/application currently available in Heimdall are listed here.
+***
 <details>
   <summary><h2>Splunk</h2></summary>
 
