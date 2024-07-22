@@ -46,6 +46,12 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       <td>Documentation about internal and external group management</td>
     </tr>
     <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections">Heimdall Interface Connections</a>
+      </td>
+      <td>Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)</td>
+    </tr>
+    <tr>
       <td colspan=2><strong>Developers Corner</strong></td>
     </tr>
     <tr>
@@ -71,12 +77,6 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
         <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components">Heimdall Front-end Components</a>
       </td>
       <td>Documentation about Heimdall Front-end logic</td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections">Heimdall Interface Connections</a>
-      </td>
-      <td>Documentation about available Heimdall interfaces to other systems (Splunk, Tenable.SC, S3 Bucket)</td>
     </tr>
     <tr>
       <td>
