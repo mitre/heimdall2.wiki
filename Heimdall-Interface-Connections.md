@@ -1,16 +1,15 @@
-## Splunk
 <details>
-  <summary>Instruction</summary>
+  <summary><h2>Splunk</h2></summary>
 
-## Splunk Interfacing Guide
-## Table of Contents
+### Splunk Interfacing Guide
+### Table of Contents
 - [Login via Heimdall](#login-via-heimdall)
 - [Splunk Set Up](#splunk-set-up)
 - [Splunk Data](#splunk-data)
 - [Splunk Indexes](#splunk-indexes)
 - [Splunk Docker Image](#splunk-docker-image)
 
-## Login via Heimdall
+### Login via Heimdall
 
 Accessing a Splunk instance from Heimdall requires the input of the following information:
 
@@ -23,17 +22,17 @@ An example of a valid login request in Heimdall:
 
 <img width="1201" alt="login" src="https://github.com/mitre/heimdall2/assets/106095667/06074c12-c255-464e-ac08-038d8c1ce336">
 
-## Splunk Set Up
+### Splunk Set Up
 
 The default configuration for a Splunk instance can result in data loss or interfacing errors when communicating with Heimdall. It is highly recommended to [change these default configurations as specified here](https://github.com/mitre/saf/wiki/Splunk-Configuration).
 
 To use a Splunk Docker Image for the purpose of testing the interface, reference the instructions provided in the [Splunk Docker Image](#splunk-docker-image) section.
 
-## Splunk Data
+### Splunk Data
 
 The Splunk platform accepts any type of data. In particular, it works with all IT streaming and historical data. The source of the data can be event logs, web logs, live application logs, network feeds, system metrics, change monitoring, message queues, archive files, and so on.
 
-## Splunk Indexes
+### Splunk Indexes
 
 An index in Splunk serves as a repository for data. When raw data is added to Splunk, it indexes the data (i.e., uses the data to update its indexes) and creates events for later reference.
 
@@ -66,11 +65,11 @@ To create an index using the Splunk GUI:
 
 
 
-## Splunk Docker Image
+### Splunk Docker Image
 
 These instructions are for creating a `Splunk Docker Container` and connecting to Heimdall Lite for interface testing.
 
-### Set Up Heimdall Lite and the Splunk Enterprise Container
+#### Set Up Heimdall Lite and the Splunk Enterprise Container
 1. To install and run Heimdall Lite in `Development Mode` following these steps:
     - **Step 1**. Retrieve the repository from GitHub using the following command:
       ```
@@ -149,7 +148,7 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
 
     ***NOTE***: [For additional instructions reference the official documentation for Splunk in Docker](https://hub.docker.com/r/splunk/splunk/).
 
-### Connecting Heimdall Lite to the Splunk Enterprise Container
+#### Connecting Heimdall Lite to the Splunk Enterprise Container
 
 1. Disable CORS on your browser. This can be achieved with Google Chrome using the following command to open a CORS-disabled tab:
 
@@ -174,20 +173,18 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
 
 ***NOTE***: If you receive an `Error: Login timed out. Please check your CORS configuration or validate you have inputted the correct domain`, you most likely have an issue related to CORS. Ensure that CORS is disabled on your browser or recreate your Splunk container using the provided default.yml.
 
-
 </details>
 
-### Tenable.SC
 <details>
-  <summary>Instruction</summary>
+  <summary><h2>Tenable.SC</h2></summary>
 
-## Table of Contents
+### Table of Contents
 - [Login via Heimdall](#login-to-tenablesc)
 - [Import Scans into Heimdall](#import-scans-from-tenablesc)
 - [CORS Configuration](#tenablesc-cors-configuration)
 
 
-## Login to Tenable.SC
+### Login to Tenable.SC
 
 Accessing a Tenable.sc instance via the Heimdall interface requires API Key Authorization as an authentication method for Tenable.sc API requests.
 
@@ -202,7 +199,7 @@ Once the API Keys are available authenticate to tenable.sc by providing the foll
 
 ![image](https://github.com/mitre/heimdall2/assets/13986875/5e87c53e-66d7-4cea-a4ff-d2c1051bdf19)
 
-## Import Scans from Tenable.SC
+### Import Scans from Tenable.SC
 To download scans from the tenable.sc select one of the options `Today's`, `30 Days`,  `60 Days`, or `90 Days`.
 
 To load available scans select the scans and click on the into Heimdall click on the `Load Selected` icon
@@ -210,7 +207,7 @@ To load available scans select the scans and click on the into Heimdall click on
 ![image](https://github.com/mitre/heimdall2/assets/13986875/7f06f019-1b4a-44d0-9d85-641258320dbc)
 
 
-## Tenable.SC CORS Configuration
+### Tenable.SC CORS Configuration
 In order to allow Heimdall to connect to a Tenable.SC instance, the hosting services should be configured with an allowlist that includes the calling domain where Heimdall resides as a trusted domain to perform CORS requests.
 
 For information on how to enable [open access across domain boundaries](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing), please reference the [CORS Enabled W3C wiki](https://www.w3.org/wiki/CORS_Enabled).
@@ -225,16 +222,15 @@ Create a short cut, in the "Type the location of the item:" text box enter the f
  ```
 </details>
 
-### AWS S3
 <details>
-  <summary>Instruction</summary>
+  <summary><h2>AWS S3</h2></summary>
 
-## Table of Contents
+### Table of Contents
 - [AWS Login via Heimdall](#login-to-aws)
 - [Import Scans into Heimdall](#import-scans-from-s3)
 - [CORS Configuration](#aws-cors-configuration)
 
-## Login to AWS
+### Login to AWS
 
 Accessing an AWS S3 bucket via the Heimdall interface requires the input of the following information:
 
@@ -262,7 +258,7 @@ Lastly, you will need to provide the bucket name and choose which files to impor
 
 - `Bucket name`: The bucket name containing scans to be imported into Heimdall
 
-## Import Scans from S3
+### Import Scans from S3
 To download scans from the S3 bucket click on the download icon 
 ![image](https://github.com/mitre/heimdall2/assets/13986875/da933759-876c-43fd-9571-2c18664e67de)
 
@@ -273,7 +269,7 @@ icon next to the appropriate entry
 ![image](https://github.com/mitre/heimdall2/assets/13986875/48a2bc05-8a46-48f4-9284-9c94ca75ca3a)
 
 
-## AWS CORS Configuration
+### AWS CORS Configuration
 In order to allow Heimdall to connect to an AWS S3 bucket, we need to [add a Cross-Origin Resource Sharing policy](https://docs.aws.amazon.com/AmazonS3/latest/userguide/enabling-cors-examples.html) within the AWS Console.
 Some examples on how to accomplish is provide in the [CORS configuration](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html#cors-example-1) web page
 
