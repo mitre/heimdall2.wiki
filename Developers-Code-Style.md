@@ -9,6 +9,7 @@ Heimdall development follows the TypeScript style guide provided by [TS Style Gu
 Use this space to add common code style practices used for developing Heimdall
 
 - [Async/Await vs `then()`](#asyncawait-vs-then)
+- [Array Methods](#array-methods)
 
 ***
 ### Async/Await vs `then()`
@@ -21,4 +22,29 @@ If using promise chaining with `.then()`, we need to put any logic we want to ex
 From a performance point of view, await is just an internal version of `.then()` (doing basically the same thing). The reason to choose one over the other doesn't really have to do with performance, but has to do with desired coding style or coding convenience.
 
 [References](https://dev.to/masteringjs) [Top](#common-practices)
+***
+### Array Methods
+An array is a homogenous collection of values. To simplify, an array is a collection of values of the same data type. It is a user defined type.
+
+Best usages for `Filter` vs `Map` vs `Reduce` vs `Foreach`
+
+#### Foreach
+Foreach takes a callback function and run that callback function on each element of array one by one. The 'forEach()' method calls a function for each element in the array.
+
+**_Basically `forEach()` works as a traditional for loop looping over the array and providing you array elements to do operations on them._**
+
+#### Filter
+Filter provides a callback for every element and returns a filtered array. The `filter()` method creates a new array with all elements that pass the test implemented by the provided function.
+
+**_The main difference between `forEach()` and `filter()` is that forEach just loop over the array and executes the callback but filter executes the callback and check its return value._**
+
+### Map
+Map provides a callback that modifies the array elements and save them into the new array, that is returned once the entire mapped array is finished.  The `map()` method creates a new array with the results of calling a provided function on every element in this array.
+
+**_Basically map() creates a new array from calling a function for every array element, it does not execute the function for empty elements, and does not change the original array._**
+
+>[!NOTE]
+> The `filter()` and `map()` methods do not update the existing array, they create and return a new array every time
+
+[References](https://codeburst.io/array-methods-explained-filter-vs-map-vs-reduce-vs-foreach-ea3127c6d319) [Top](#common-practices)
 ***
