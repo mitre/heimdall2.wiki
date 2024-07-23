@@ -39,9 +39,14 @@ Filter provides a callback for every element and returns a filtered array. The `
 **_The main difference between `forEach()` and `filter()` is that forEach just loop over the array and executes the callback but filter executes the callback and check its return value._**
 
 ### Map
-Map provides a callback that modifies the array elements and save them into the new array, that is returned once the entire mapped array is finished.  The `map()` method creates a new array with the results of calling a provided function on every element in this array.
+Map provides a callback that modifies (by means of operations) the array elements and save them into the new array, that is returned once the entire mapped array is finished.  The `map()` method creates a new array with the results of calling a provided function on every element in this array.
 
-**_Basically map() creates a new array from calling a function for every array element, it does not execute the function for empty elements, and does not change the original array._**
+**_Basically `map()` creates a new array from calling a function for every array element, it does not execute the function for empty elements, and does not change the original array._**
+
+### Reduce
+Reduce provides a callback that modifies (by means of removing) array elements into one single value and returns it upon completion.
+
+**_Basically `reduce()` applies a function simultaneously against two values of the array (from left-to-right) as to reduce it to a single value._**
 
 >[!NOTE]
 > The `filter()` and `map()` methods do not update the existing array, they create and return a new array every time
