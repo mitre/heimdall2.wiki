@@ -86,6 +86,13 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
     </tr>
     <tr>
       <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Heroku-Documentation">Heimdall Heroku Documentation</a>
+      </td>
+      <td>Documentation on how to conduct maintenance on Heroku (Platform as a Service (PaaS)) where Heimdall demonstration and staging is deployed</td>
+    </tr>
+    <tr>
+    <tr>
+      <td>
         <a href="https://github.com/mitre/heimdall2/wiki/Developers-Code-Style">Developers Code Style</a>
       </td>
       <td>List code style guides followed by Heimdall development team (WIP)</td>
