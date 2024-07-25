@@ -232,10 +232,25 @@ for i; do curl \
 </details>
 
 ***
+
 <details>
-  <summary><h2>Heimdall Heroku Database Connection</h2></summary>
+  <summary><h2>Heimdall Heroku Database Maintenances</h2></summary>
 Heimdall is hosted in Keroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its content. If there is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku
 Postgres credentials.
+
+### Database Exceeds Size Limit
+If Heroku notifies that the database size limit (based on the PLAN being used - we are using essential-0, it has a limit of 1GB ) is or has been exceeded, follow these procedures to reduce its size.
+
+* [Backup the Database](https://devcenter.heroku.com/articles/heroku-postgres-backups#manual-backups)
+* Delete data from the database as needed - [Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances](#use-pgAdmin4-to-connect-to-heimdall-heroku-postgres-instances) or
+* [Reset the Database](https://data.heroku.com/datastores/f740da1d-4f71-4d51-b92e-2699c8ed8ba7#administration)
+
+
+>_**NOTES:**_<br>
+>PGBackups stores backups in a [compressed binary format](https://www.postgresql.org/docs/current/app-pgdump.html). The backups include commands to recreate indexes instead of storing the indexes themselves.<br>
+>The backups are store in Heroku Datastores for the database. The mitre-heimdall datastore is located [here](https://data.heroku.com/datastores/f740da1d-4f71-4d51-b92e-2699c8ed8ba7#durability)<br>
+>_Reset Database_ - resets the database to its originally-provisioned state, deleting all data inside it. This action may require that the session table be created manually, see [How to Create the `session` Table](#how-to-create-the-session-table)
+
 
 ### Connect to Heroku via Heroku CLI
 If operating within a restrictive network environment an organization chain certificate may be needed.
@@ -268,6 +283,19 @@ Follow the instruction below to setup a connection to a Heroku Postgres.
 
 ![image](https://github.com/user-attachments/assets/e4f9cfbb-5bc8-4698-8be3-791ac94ffe10)
 
+![image](https://github.com/user-attachments/assets/b9a1684c-5a35-4655-9d41-95879b89e69f)
+
 </div>
+
+### How to Create the `session` Table
+To manually create the `session` table connect to the database using [pgAdmin4](#use-pgAdmin4-to-connect-to-heimdall-heroku-postgres-instances) open a `Query Tool` panel and invoke this `SQL` command:
+
+`CREATE TABLE public."session"(
+  sid character varying(255) NOT NULL,
+  sess json NOT NULL,
+  expire timestamp with time zone NOT NULL,
+  CONSTRAINT session_pkey PRIMARY KEY(sid)
+);`
+
 
 </details>
