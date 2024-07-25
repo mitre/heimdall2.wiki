@@ -25,6 +25,7 @@ _**Security Data Visualization App**_
 * [Heimdall Development Tips & Tricks](https://github.com/mitre/heimdall2/wiki/Heimdall-Development-Tips-&-Tricks)
 * [Heimdall Frontend Components](https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components)
 * [Heimdall Processes Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Processes-Documentation)
+* [Heimdall Heroku Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Heroku-Documentation)
 * [Developers Code Style](https://github.com/mitre/heimdall2/wiki/Developers-Code-Style)
 * [Troubleshooting](https://github.com/mitre/heimdall2/wiki/Troubleshooting)
 
