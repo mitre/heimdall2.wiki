@@ -17,6 +17,35 @@ If Heroku notifies that the database size limit (based on the PLAN being used - 
 >_Reset Database_ - resets the database to its originally-provisioned state, deleting all data inside it. This action may require that the session table be created manually, see [How to Create the `session` Table](#how-to-create-the-session-table)
 
 
+### How to get Heimdall Heroku Postgres Credentials
+Credentials for Heroku-Postgres can be retrieved as follows:
+* From the [Heroku Hosting Site](#get-heroku-postgres-credentials-from-hosting-site)
+* Using the [Heroku CLI](#get-heroku-postgres-credentials-from-heroku-cli)
+
+#### Get Heroku-Postgres Credentials from Hosting Site 
+Connect to the Heroku hosting site, [navigate to the appropriate project](https://dashboard.heroku.com/teams/mitre-saf/apps), select the appropriate deployed instance (e.g., staging or prod), on the provided dashboard select (click) on the Heroku-Postgres link (
+![image](https://github.com/user-attachments/assets/ec6454c7-ab64-4656-a87c-2e00fb8b0409)) to open the Datastore dashboard.
+On the Datastore dashboard select the setting link and click on the View Credentials button 
+
+![image](https://github.com/user-attachments/assets/fa291deb-2d9d-45ac-b01e-1a33d11c3755)
+
+The provided values for the following fields are used to establish a connection to the database: `Host`, `Database`, `User`, `Port`, `Password`
+
+See [Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances](#use-pgAdmin4-to-connect-to-heimdall-heroku-postgres-instances) for establishing a connection to the database.
+
+#### Get Heroku-Postgres Credentials from Heroku CLI
+To retrieve the database credentials we need to install [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) and [Connect to Heroku via Heroku CLI](connect-to-heroku-via-heroku-cli).
+
+Next use the Heroku CLI to retrieve the connection information for a hosting Heroku-Postgres database.
+
+To get the credential for the `mitre-heimdall` staging instance use:
+  `heroku pg:credentials:url DATABASE -a mitre-heimdall-staging`
+
+To get the credential for the `mitre-staging` production instance use:
+  `heroku pg:credentials:url DATABASE -a mitre-heimdall`
+
+See [Connecting to Heroku Postgres](https://devcenter.heroku.com/articles/connecting-heroku-postgres) for additional information
+
 ### Connect to Heroku via Heroku CLI
 If operating within a restrictive network environment an organization chain certificate may be needed.
 After obtaining the necessary certificate create an environment variable called NODE_EXTRA_CA_CERTS and set it to point to the certificate
@@ -25,16 +54,7 @@ Test the connection by using the CLI: `heroku login`
 
 For additional information see [Quick Start: Heroku Connect CLI](https://devcenter.heroku.com/articles/quick-start-heroku-connect-cli)
 
-### How to get Heimdall Heroku Postgres Credentials
-To retrieve the database credentials install [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli), and use the heroku CLI to retrieve the connection information for both Heimdall instances (staging and production).
 
-To get the credential for the staging instance use:
-  `heroku pg:credentials:url DATABASE -a mitre-heimdall-staging`
-
-To get the credential for the production instances use:
-  `heroku pg:credentials:url DATABASE -a mitre-heimdall`
-
-See [Connecting to Heroku Postgres](https://devcenter.heroku.com/articles/connecting-heroku-postgres) for additional information
 
 ### Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances 
 The pgAdmin4 from PostgreSQL Tools can be use to establish a connection to the Heimdall Heroku Database. Use the output of the `heroku pg:credentials:url` CLI command to obtain the necessary information to add a server to pgAdmin4.
