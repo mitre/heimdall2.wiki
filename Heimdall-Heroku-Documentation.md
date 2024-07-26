@@ -1,14 +1,13 @@
 <details open>
   <summary><h2>Heimdall Heroku Database Maintenances</h2></summary>
-Heimdall is hosted in Keroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its content. If there is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku
-Postgres credentials.
+Heimdall is hosted in Heroku, there are two instances, one for staging, and another for production. Both instances use the Heroku Postgres add-on where Heimdall Server stores its contents. If there is a need to do any database maintenances, it can be accomplished locally using the appropriate Heroku Postgres credentials.
 
 ### Database Exceeds Size Limit
-If Heroku notifies that the database size limit (based on the PLAN being used - we are using essential-0, it has a limit of 1GB ) is or has been exceeded, follow these procedures to reduce its size.
+If Heroku notifies that the database size limit (based on the PLAN being used - we are using essential-0, it has a limit of 1GB storage) is or has been exceeded, follow these procedures to reduce its size.
 
 * [Backup the Database](https://devcenter.heroku.com/articles/heroku-postgres-backups#manual-backups)
 * Delete data from the database as needed - [Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances](#use-pgAdmin4-to-connect-to-heimdall-heroku-postgres-instances) or
-* [Reset the Database](https://data.heroku.com/datastores/f740da1d-4f71-4d51-b92e-2699c8ed8ba7#administration)
+* [Reset the Database](#reset-the-database)
 
 
 >_**NOTES:**_<br>
@@ -25,7 +24,7 @@ Credentials for Heroku-Postgres can be retrieved as follows:
 #### Get Heroku-Postgres Credentials from Hosting Site 
 Connect to the Heroku hosting site, [navigate to the appropriate project](https://dashboard.heroku.com/teams/mitre-saf/apps), select the appropriate deployed instance (e.g., staging or prod), on the provided dashboard select (click) on the Heroku-Postgres link (
 ![image](https://github.com/user-attachments/assets/ec6454c7-ab64-4656-a87c-2e00fb8b0409)) to open the Datastore dashboard.
-On the Datastore dashboard select the setting link and click on the View Credentials button 
+On the Datastore dashboard select the settings link and click on the View Credentials button 
 
 ![image](https://github.com/user-attachments/assets/fa291deb-2d9d-45ac-b01e-1a33d11c3755)
 
@@ -71,6 +70,12 @@ Follow the instruction below to setup a connection to a Heroku Postgres.
 ![image](https://github.com/user-attachments/assets/b9a1684c-5a35-4655-9d41-95879b89e69f)
 
 </div>
+
+### Reset the Database
+Connect to the Heroku hosting site, [navigate to the appropriate project](https://dashboard.heroku.com/teams/mitre-saf/apps), select the appropriate deployed instance (e.g., staging or prod), on the provided dashboard select (click) on the Heroku-Postgres link (
+![image](https://github.com/user-attachments/assets/ec6454c7-ab64-4656-a87c-2e00fb8b0409)) to open the Datastore dashboard.
+On the Datastore dashboard select the settings link and click on the Reset Database button.
+![image](https://github.com/user-attachments/assets/60a8a43f-e830-431a-999d-fc7fe98b7b9e)
 
 ### How to Create the `session` Table
 To manually create the `session` table connect to the database using [pgAdmin4](#use-pgAdmin4-to-connect-to-heimdall-heroku-postgres-instances) open a `Query Tool` panel and invoke this `SQL` command:
