@@ -28,7 +28,7 @@ On the Datastore dashboard select the settings link and click on the View Creden
 
 ![image](https://github.com/user-attachments/assets/fa291deb-2d9d-45ac-b01e-1a33d11c3755)
 
-The provided values for the following fields are used to establish a connection to the database: `Host`, `Database`, `User`, `Port`, `Password`
+The provided values from the following fields are used to establish a connection to the database: `Host`, `Database`, `User`, `Port`, `Password`
 
 See [Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances](#use-pgAdmin4-to-connect-to-heimdall-heroku-postgres-instances) for establishing a connection to the database.
 
@@ -53,24 +53,6 @@ Test the connection by using the CLI: `heroku login`
 
 For additional information see [Quick Start: Heroku Connect CLI](https://devcenter.heroku.com/articles/quick-start-heroku-connect-cli)
 
-
-
-### Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances 
-The pgAdmin4 from PostgreSQL Tools can be use to establish a connection to the Heimdall Heroku Database. Use the output of the `heroku pg:credentials:url` CLI command to obtain the necessary information to add a server to pgAdmin4.
-
-Follow the instruction below to setup a connection to a Heroku Postgres.
-<div align="center">
-
-![image](https://github.com/user-attachments/assets/4892b550-2800-4dfc-8380-52504861369c)
-
-![image](https://github.com/user-attachments/assets/13f8b673-1329-4d06-a944-146809c159a5)
-
-![image](https://github.com/user-attachments/assets/e4f9cfbb-5bc8-4698-8be3-791ac94ffe10)
-
-![image](https://github.com/user-attachments/assets/b9a1684c-5a35-4655-9d41-95879b89e69f)
-
-</div>
-
 ### Reset the Database
 Connect to the Heroku hosting site, [navigate to the appropriate project](https://dashboard.heroku.com/teams/mitre-saf/apps), select the appropriate deployed instance (e.g., staging or prod), on the provided dashboard select (click) on the Heroku-Postgres link (
 ![image](https://github.com/user-attachments/assets/ec6454c7-ab64-4656-a87c-2e00fb8b0409)) to open the Datastore dashboard.
@@ -87,5 +69,20 @@ To manually create the `session` table connect to the database using [pgAdmin4](
   CONSTRAINT session_pkey PRIMARY KEY(sid)
 );`
 
+***
+### Use pgAdmin4 to Connect to Heimdall Heroku Postgres Instances 
+The pgAdmin4 from PostgreSQL Tools can be use to establish a connection to the Heimdall Heroku Database. Use the output of the `heroku pg:credentials:url` CLI command to obtain the necessary information to add a server to pgAdmin4.
 
+Follow the instruction below to setup a connection to a Heroku Postgres.
+<div align="center">
+
+![image](https://github.com/user-attachments/assets/4892b550-2800-4dfc-8380-52504861369c)
+
+![image](https://github.com/user-attachments/assets/13f8b673-1329-4d06-a944-146809c159a5)
+
+![image](https://github.com/user-attachments/assets/e4f9cfbb-5bc8-4698-8be3-791ac94ffe10)
+
+![image](https://github.com/user-attachments/assets/b9a1684c-5a35-4655-9d41-95879b89e69f)
+
+</div>
 </details>
