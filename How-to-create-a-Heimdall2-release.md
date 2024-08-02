@@ -166,7 +166,7 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
 
    - Heimdall Lite and Heimdall Server should both have successfully been pushed to the appropriate repositories (Dockerhub, Ironbank, hopefully Github Container Registry soon)
        - To check if the sophos pipeline succeeded you can check Ironbank to see if the merge request for the deployment appears at [Iron Bank Repository](https://repo1.dso.mil/dsop/mitre/security-automation-framework/heimdall2/-/merge_requests)
-   - The 'Deploy to Github Pages' workflow completing triggers the 'pages build and deployment' workflow, which is what actually updates heimdall-lite.mitre.org (see #8)
+   - The `Deploy to Github Pages` workflow completing triggers the 'pages build and deployment' workflow, which is what actually updates heimdall-lite.mitre.org (see #8)
    - The Github Packages/NPM workflow may fail. This is expected because the overall workflow attempts to publish individual components (Heimdall Lite, InSpecJS, HDF Converters) and the overall workflow will fail if one of the components has not been updated in this release. Click on the [workflow that ran](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) to confirm the components that were updated this release were actually published.
 
 </details>
@@ -195,13 +195,14 @@ _****NOTE:**** If this is your first time running Heimdall via the docker image,
 <details>
   <summary><h2>Workflow Map to Release Step</h2></summary>
 
-|Workflow Name |Action|Triggered |Release Step|
-|-|-|-|:-:|
-|[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|Push Heimdall Lite to Docker Hub on every merge to master and tag as latest|on push to master|Step 4|
-|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every merge to master and tag as latest|on push - master|Step 4|
-|[release-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-lite-to-docker.yml)|Push Heimdall Lite to docker on every release and tag as release-latest and version|on release - publish|Step 6|
-|[release-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every release and tag as release-latest and version|on release - publish|Step 6|
-|[push-to-npm.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-to-npm.yml)|Push Heimdall-Lite to NPM and GitHub Packages and Push InspecJs to NPM|on release - publish|Step 7|
+|Workflow Name |Workflow File |Action |Triggered |Release Step|
+|-|-|-|-|:-:|
+|Push Heimdall Lite to Docker Hub on every merge to master and tag as latest|[push-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-lite-to-docker.yml)|Push Heimdall Lite to Docker Hub on every merge to master and tag as latest|on push to master|Step 4|
+|Push Heimdall Server to Docker Hub on every merge to master and tag as latest|[push-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every merge to master and tag as latest|on push - master|Step 4|
+|Push Heimdall Lite to docker on every release and tag as release-latest and version|[release-lite-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-lite-to-docker.yml)|Push Heimdall Lite to docker on every release and tag as release-latest and version|on release - publish|Step 6|
+|Push Heimdall Server to Docker Hub on every release and tag as release-latest and version|[release-server-to-docker.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/release-server-to-docker.yml)|Push Heimdall Server to Docker Hub on every release and tag as release-latest and version|on release - publish|Step 6|
+|Push Heimdall-Lite to NPM and GitHub Packages and Push InspecJs to NPM|[push-to-npm.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/push-to-npm.yml)|Push Heimdall-Lite to NPM and GitHub Packages and Push InspecJs to NPM|on release - publish|Step 7|
+|Deploy to Github Pages|[gh-pages.yml](https://github.com/mitre/heimdall2/blob/master/.github/workflows/gh-pages.yml)|Generate the GitHub Pages and deployment - updates [Heimdall Lite](https://heimdall-lite.mitre.org/)|on release - publish|Step 7|
 </details>
 
 ***
