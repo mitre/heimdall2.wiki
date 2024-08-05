@@ -10,6 +10,7 @@ Use this space to add common code style practices used for developing Heimdall
 
 - [Async/Await vs `then()`](#asyncawait-vs-then)
 - [Array Methods](#array-methods)
+- [Looping over Arrays](#looping-over-arrays)
 
 ***
 ### Async/Await vs `then()`
@@ -52,4 +53,12 @@ Reduce provides a callback that modifies (by means of removing) array elements i
 > The `filter()` and `map()` methods do not update the existing array, they create and return a new array every time
 
 [References](https://codeburst.io/array-methods-explained-filter-vs-map-vs-reduce-vs-foreach-ea3127c6d319) [Top](#common-practices)
+***
+
+### Looping over Arrays
+Recommend using `for ... of` loop that was added to JavaScript in ECMAScript 6. The `for...of` loop lets us loop through arrays, array-like objects, and user-defined iterables. It lets us loop through all of them without using different kinds of methods and loops.
+
+One of the best advantages of using the `for...of` loop is the ability to iterate through array-like objects like NodeLists using user-defined iterable objects.
+
+[References](https://2ality.com/2021/01/looping-over-arrays.html) [Top](#common-practices)
 ***
