@@ -101,7 +101,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       <td>
        <a href="https://github.com/mitre/heimdall2/wiki/Troubleshooting">Troubleshooting</a>
       </td>
-      <td>List known issues while deploying Heimdall (WIP)</td>
+      <td>List known issues while configuring and deploying Heimdall (WIP)</td>
     </tr>
     <tr>
       <td colspan=2><strong>HDF / Converts / Attestation</strong></td>
@@ -116,7 +116,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       <td>
        <a href="https://github.com/mitre/heimdall2/wiki/HDF-Converters-How-Tos">HDF Converters How Tos</a>
       </td>
-      <td>How tos for HDF Converters</td>
+      <td>How Tos for HDF Converters</td>
     </tr>
     <tr>
       <td>
