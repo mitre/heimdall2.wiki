@@ -1,4 +1,6 @@
-Some common issues have occurred while deploying Heimdall. Below are the ones that we know of:
+This page is use to record any issues encountered while configuring, deploying Heimdall, as well as any other development configuration and setup issues. 
+
+Below are the some of known issues and how to remediate them.
 
 <details>
   <summary>OpenID Connect/OAuth</summary>
@@ -30,6 +32,11 @@ Some common issues have occurred while deploying Heimdall. Below are the ones th
 </details>
 <details>
   <summary>Setting Up Heimdall Server in Windows</summary>
+
+   **NOTE:**
+
+    This issue occurs if you are using both Windows and WSL terminals - To avoid the issue entirely, don't mixed terminals while installing or 
+    running Heimdall. Either use a Windows or WSL terminal for the entire installation process.
 
    After downloading the local copy of the repository and invoking the `yarn install` the `heimdall2\node_modules\@heimdall` and the `heimdall2\apps\backend\node_modules\@heimdall` link directories are not accessible.
 
