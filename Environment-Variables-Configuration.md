@@ -61,7 +61,10 @@ Heimdall is cable of connecting to external interfaces for the purposes of retri
   TENABLE_HOST_URL=https://tenable.myorganiztion.org
 ``
 > [!NOTE] 
-> If trying to access services from another domain and the URL variable is not set, the request is blocked because it violates the content security policy directive
+> If trying to access services from another domain and the URL variable is not set, the request is blocked because it violates the content security policy directive.
+
+> [!IMPORTANT] 
+> If the browser being used has CORS enable, it is necessary to disabled, references [Tenable.SC CORS Configuration](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections#tenablesc-cors-configuration) for instruction on how to disable CORS on the browser.
 
 ***
 
