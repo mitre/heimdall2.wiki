@@ -51,7 +51,7 @@ Heimdall is able to display a classification banner.
 
 ***
 ### External Interfaces
-Heimdall is cable of connecting to external interfaces for the purposes of retrieving scans. Due to the [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) implemented by Heimdall Server it is necessary to provide the hosts URLs in the environment variables. The following variables are used for external interfaces:
+Heimdall is capable of connecting to external interfaces for the purposes of retrieving scans. Due to the [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) implemented by Heimdall Server it is necessary to provide the external host URL for each specific interface on the appropriate environment variable. The following variables are used for external interfaces:
  - ``SPLUNK_HOST_URL``: The full Uniform Resource Locator (URL) without the port for the Splunk host.
  - ``TENABLE_HOST_URL``: The full Uniform Resource Locator (URL) without the port for the Tenable.SC host.
 
