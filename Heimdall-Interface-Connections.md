@@ -186,8 +186,8 @@ These instructions are for creating a `Splunk Docker Container` and connecting t
 ### Table of Contents
 - [Login via Heimdall](#login-to-tenablesc)
 - [Import Scans into Heimdall](#import-scans-from-tenablesc)
+- [Content Security Policy Configuration](#content-security-policy-configuration)
 - [CORS Configuration](#tenablesc-cors-configuration)
-
 
 ### Login to Tenable.SC
 
@@ -211,6 +211,10 @@ To load available scans select the scans and click on the into Heimdall click on
 
 ![image](https://github.com/mitre/heimdall2/assets/13986875/7f06f019-1b4a-44d0-9d85-641258320dbc)
 
+### Content Security Policy Configuration
+Heimdall uses Content Security Policy ([CSP](https://developer.mozilla.org/en-US/docs/Glossary/CSP)) as an added layer of security that helps detect and mitigate Cross-Site Scripting ([XSS](https://developer.mozilla.org/en-US/docs/Glossary/Cross-site_scripting)) and data injection attacks. 
+
+For this reason there is a need to explicit specify the Tenable.SC URL in the `TENABLE_HOST_URL` environment configuration file (.env) during deployment of Heimdall Server.
 
 ### Tenable.SC CORS Configuration
 In order to allow Heimdall to connect to a Tenable.SC instance, the hosting services should be configured with an allowlist that includes the calling domain where Heimdall resides as a trusted domain to perform CORS requests.
