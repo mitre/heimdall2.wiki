@@ -139,5 +139,11 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       </td>
       <td>List of module dependencies</td>
     </tr>
+    <tr>
+      <td>
+       <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Security-Control-Responses">Heimdall Server Security Control Responses</a>
+      </td>
+      <td>Based on the Application Security & Development STIG guidance</td>
+    </tr>
   </tbody>
 </table>
