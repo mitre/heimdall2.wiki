@@ -38,4 +38,5 @@ _**Security Data Visualization App**_
 ***
 ### Others
 * [Technology Attributions](https://github.com/mitre/heimdall2/wiki/Technology-Attributions)
+* [Heimdall Server Security Control Responses](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Security-Control-Responses)
 
