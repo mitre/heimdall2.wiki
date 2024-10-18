@@ -1,7 +1,7 @@
 >[!NOTE]
-> Heimdall provides interfaces for several Systems/Applications to automate retrieval of Cybersecurity scan results.
-> <br>The interfaces listed here are include in the Heimdall communication infrastructure providing access to scan resources.
-> <br><br>_**For additional interfaces please contact the SAF team at**_ [Request Heimdall Interface Connection](mailto:opensource@mitre.org?subject=Request%20Heimdall%20Interface%20Connection)
+> Heimdall provides interfaces to several Systems/Applications for the purposes of automation retrieval of Cybersecurity scan results.<br>
+> Documented here is the `how-to` establish connectivity with the interfaces provided by the Heimdall infrastructure.<br><br>
+> _**For additional interfaces please contact the SAF team at**_ [Request Heimdall Interface Connection](mailto:opensource@mitre.org?subject=Request%20Heimdall%20Interface%20Connection)
 ***
 <details>
   <summary><h2>Splunk</h2></summary>
