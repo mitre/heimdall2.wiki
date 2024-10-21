@@ -6,10 +6,10 @@ Heimdall provides the following capabilities via CRUD operations:
 * [Programmatic User API Key Generation](#programmatic-api-key-generation)
 * [Generate Group API Keys](#how-to-generate-api-keys-for-groups)
 
-***NOTE:***
-* To use any available CRUD capabilities provided by Heimdall, the environment variable `API_KEY_SECRET` must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)). 
-* To create a secret to be used with the API_KEY_SECRET run: `openssl rand -hex 33` then assing the value to the variable in the .env configuration file:
-  - `API_KEY_SECRET=91f82f...082fee`
+>[!IMPORTANT]
+> * To use any available CRUD capabilities provided by Heimdall, the environment variable `API_KEY_SECRET` must be set (see [Environment Variable Configurations](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)).<br> 
+> * To create a secret to be used with the API_KEY_SECRET run: `openssl rand -hex 33` then assign the value to the variable in the .env configuration file:
+>   - `API_KEY_SECRET=91f82f...082fee`
 
 ## Upload evaluations scans via cURL
 Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line using `Users` or `Groups` API Keys.
@@ -43,10 +43,10 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
   -H 'Content-Type: application/json' \
   --data-raw '{"email":"<email>","password":"<password>"}'
 ```
-*NOTES:*
-- If you are running Heimdall via a local Docker deployment, you may not need a `PORT`, given that it is likely running on standard `443` or `80`.
-- Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.
-- If your login is handled through a third party authentication service, you must complete the third party login flow programmatically or insert a user record into the database containing the email address of the user for which you wish to create the API key
+> [!TIP]
+> * If you are running Heimdall via a local Docker deployment, you may not need a `PORT`, given that it is likely running on standard `443` or `80`.<br>
+> * Add `-k` to ignore SSL certificate validation. This is unsafe. Do not use in production.<br>
+> * If your login is handled through a third party authentication service, you must complete the third party login flow programmatically or insert a user record into the database containing the email address of the user for which you wish to create the API key<br>
 
 ### The server returns a live [JWT](https://jwt.io/) access token in response
 
@@ -58,7 +58,7 @@ curl '<your-heimdall-instance>:<PORT>/authn/login' \
 ```
 
 ### The access token is used to issue an API key
-*NOTE:* Use the returned `accessToken` for the `-H 'Authorization: Bearer <accessToken>'`
+***NOTE:*** Use the returned `accessToken` for the `-H 'Authorization: Bearer <accessToken>'`
 
 Issue an API key utilizing user identification (userID), the one returned by the login API call use:
 ```bash
@@ -114,7 +114,7 @@ The "Group API Keys" dialog window allows the user to do the following:
 * Regenerate an new API Key (if the old one is lost or compromised)
 * Delete an API Key 
 
-***NOTE*** To create a new API Key users must provide their password 
+***NOTE:*** To create a new API Key users must provide their password 
 
 <div align="center">
  <img src="https://user-images.githubusercontent.com/13986875/217095674-5c670fa5-5f98-42e4-bbb5-1dcac45e728c.png">
