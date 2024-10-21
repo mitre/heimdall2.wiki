@@ -17,9 +17,9 @@ Heimdall enables data exchange between a device and the server through a termina
 ```
 curl -F "data=@<Path to Evaluation File>" -F "filename=<Filename To Show in Heimdall>" -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
-**NOTE the flags formats**
+***NOTE:*** Flag formats and description
 
-|Flags                   | Description              |
+|Flag                    | Description              |
 |------------------------|:-------------------------|
 |**-F "data=@ ..."**     |File(s) to be uploaded    |
 |**-F "filename= ..."**  |File(s) display name      |
