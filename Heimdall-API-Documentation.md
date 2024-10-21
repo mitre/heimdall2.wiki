@@ -1,6 +1,6 @@
 # Heimdall API Capabilities
 
-Heimdall provides the following capabilities via CRUD operations:
+The Heimdall Application Programming Interface (API) provides the following Representational State Transfer (REST) and Create, Read, Update, and Delete (CRUD) operations:
 
 * [Upload scans from a pipeline or Command Line (CMD)](#upload-evaluations-scans-via-curl)
 * [Programmatic User API Key Generation](#programmatic-api-key-generation)
