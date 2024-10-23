@@ -24,10 +24,12 @@ curl -F "data=@<Path to Evaluation File>" \
 ```
 ***NOTE:*** Flag formats and description
 
-|Flag                    | Description              |
-|------------------------|:-------------------------|
-|**-F "data=@ ..."**     |File(s) to be uploaded    |
-|**-F "filename= ..."**  |File(s) display name      |
+|Flag                         | Description              |
+|-----------------------------|:-------------------------|
+|**-F "data=@ ..."**          |File(s) to be uploaded    |
+|**-F "filename= ..."**       |File(s) display name      |
+|**-F "public=true/false"**   |Set the scan visibility   |
+|**-F "evaluationTags= ..."** |Set Tag(s) associated with this scan|
 |**-H  "Authorization: Api-Key ..."**|API Key value |
 
 
