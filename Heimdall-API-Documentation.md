@@ -44,26 +44,28 @@ curl -F "data=@<Path to first evaluation File>" \
 
 ## Retrieve Evaluations from Heimdall
 The Heimdall API supports the capability of retrieving results information previously uploaded to the Heimdall server. Evaluations are retrieved for a single `user` or for a `group`. Two options are available:
- - [Retrieve evaluations (scans) by ID](#find-by-id)
+ - [Retrieve evaluations (scan's) for provided user or group by ID](#find-by-id)
  - [Retrieve all evaluations (scans) for provided user or group](#find-all).
 
 ### Find by ID #
 To obtain the data from a specific scan and additional metadata from Heimdall Server accessible to a `user` or `group`, use the appropriate API key. If the key does not have permissions to access a particular scan (the scan is not affiliated with the user/group making the request), a 403 Forbidden status will be returned.
+
+**API `cURL` format for retrieving a specific evaluation ID:**
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key apikeyhere" \
   "<heimdall url>:<port>/evaluations/<ID#>"  
 ```
-|Flag/Parameters         | Description              |
+|Flag/Parameter          | Description              |
 |------------------------|:-------------------------|
-|**-X GET**|Explicity specify HTTP GET  |
+|**-X GET**|Explicitly specify HTTP GET  |
 |**-H  "Authorization: Api-Key ..."**|API Key value |
-|||
-|**\<heimdall url>**|The URL that Heimdal Server is deployed|
+||
+|**\<heimdall url>**|The URL that Heimdall Server is deployed|
 |**\<port\>**|The port Heimdall Server is listening on|
-|**\<ID#\>** |The unqiue ID number of the evaluation to retrieve|
+|**\<ID#\>** |The unique ID number of the evaluation to retrieve|
 
-**Example of a `GET` call**
+**API `cURL` example:**
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
@@ -74,7 +76,7 @@ curl -X GET \
 {
     "id": "1",
     "filename": "test1",
-    "data": // all data from the Inspec scan
+    "data": // all data from the InSpec scan
     {
         "platform":
         {
@@ -89,7 +91,7 @@ curl -X GET \
         },
         "version": "..."
     },
-    "evaluationTags": // tag(s) assigned to file
+    "evaluationTags": // tag(s) assigned to scan
     [
         {
             "id": "1",
@@ -99,7 +101,7 @@ curl -X GET \
             "updatedAt": "..."
         }
     ],
-    "groups":
+    "groups": // group(s) this scan belongs to
     [],
     "userId": "1",
     "groupId": null,
@@ -112,19 +114,30 @@ curl -X GET \
 
 [top](#heimdall-api-capabilities)
 ## Find All
-Unlike [Find by ID #](#find-by-id) which returns all data associated with a particular scan, Find All returns the metadata of all results files from what is available to the API key. Use the appropriate API key of the `user` or `group` to make the request. 
+Unlike [Find by ID #](#find-by-id) which returns all data associated with a particular scan ID, the `Find All` returns all scans belonging to the provided `user` or `group` API key provided. The returned data is limited by URL query parameters (see table below for details)
+
+
+**API `cURL` format for retrieving all (see offset/limit) evaluations for a given `user` or `group`:**
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key apikeyhere" \
   "<heimdall url>:<port>/evaluations?offset=0&limit=10&order\[\]=createdAt&order\[\]=DESC"  
 ```
-|Flag                    | Description              |
+|Flag/Parameter          | Description              |
 |------------------------|:-------------------------|
-|**-X GET**|Explicity specify HTTP GET  |
+|**-X GET**|Explicitly specify HTTP GET  |
 |**-H  "Authorization: Api-Key ..."**|API Key value |
-|||
-|**\<heimdall url>**|The URL that Heimdal Server is deployed|
+||
+|**\<heimdall url>**|The URL that Heimdall Server is deployed|
 |**\<port\>**|The port Heimdall Server is listening on|
+|**offset**  |Used to exclude from the response the first N items of a resource collection<br> (0 means start from the first record, 10, would mean start from the 10 record)|
+|**limit**   |Specifies the number of scans that a single response page contains<br> (how many records are returned)
+|**order**   |The first `order` parameter specifies the field to sort<br> (possible fields are: `createdAt`, `filename`, `groupId`, and `evaluationTagId`)
+|**order**   |The second `order` parameter specifies the order type, `ASC` or `DESC`
+
+***NOTE:*** The URL query parameters are separated by the charact `&`
+
+**API `cURL` example:**
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
