@@ -2,7 +2,8 @@
 
 The Heimdall Application Programming Interface (API) provides the following Representational State Transfer (REST) and Create, Read, Update, and Delete (CRUD) operations:
 
-* [Upload scans from a pipeline or Command Line (CMD)](#upload-evaluations-scans-via-curl)
+* [Upload Evaluation (scans) from a Pipeline or Command Line (CMD)](#upload-evaluations-scans-via-curl)
+* [Retrieve Evaluation (scans) from a Pipeline or Command Line (CMD)](#retrieve-evaluations-from-heimdall)
 * [Programmatic User API Key Generation](#programmatic-api-key-generation)
 * [Generate Group API Keys](#how-to-generate-api-keys-for-groups)
 
@@ -14,7 +15,7 @@ The Heimdall Application Programming Interface (API) provides the following Repr
 ## Upload evaluations scans via cURL
 Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line using `Users` or `Groups` API Keys.
 
-```
+``` bash
 curl -F "data=@<Path to Evaluation File>" -F "filename=<Filename To Show in Heimdall>" -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
 ***NOTE:*** Flag formats and description
@@ -31,6 +32,146 @@ To upload multiple files at once (up to 100) use
 curl -F "data=@<Path to first evaluation File>" -F "data=@<Path to second evaluation File>" ... -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
 
+[top](#heimdall-api-capabilities)
+
+## Retrieve Evaluations from Heimdall
+The Heimdall API supports the capability of retrieving results information previously uploaded to the Heimdall server. Evaluations are retrieved for an single `user` or for a `group`. Two options are available:
+ - [Retrieve evaluations (scan's) by ID](#find-by-id)
+ - [Retrieve all evaluations (scan's) for provided user or group](#find-all).
+
+### Find by ID #
+To obtain the data from a specific scan and additional metadata from Heimdall Server accessible to a `user` or `group`, use the appropriate API key. If the key does not have permissions to access a particular scan (the scan is not affiliated with the user/group making the request), a 403 Forbidden status will be returned.
+```bash
+curl -X GET \
+  -H "Authorization: Api-Key apikeyhere" \
+  "<heimdall url>:<port>/evaluations/<ID#>"  
+```
+|Flag/Parameters         | Description              |
+|------------------------|:-------------------------|
+|**-X GET**|Explicity specify HTTP GET  |
+|**-H  "Authorization: Api-Key ..."**|API Key value |
+|||
+|**\<heimdall url>**|The URL that Heimdal Server is deployed|
+|**\<port\>**|The port Heimdall Server is listening on|
+|**\<ID\>** | Is the user or group API key|
+
+**Example of a `GET` call**
+```bash
+curl -X GET \
+  -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
+  "localhost:3000/evaluations/1"  
+```
+#### Returns
+```json
+{
+    "id": "1",
+    "filename": "test1",
+    "data": // all data from the Inspec scan
+    {
+        "platform":
+        {
+        },
+        "profiles":
+        [
+            {
+            }
+        ],
+        "statistics":
+        {
+        },
+        "version": "..."
+    },
+    "evaluationTags": // tag(s) assigned to file
+    [
+        {
+            "id": "1",
+            "value": "tag1",
+            "evaluationId": "1",
+            "createdAt": "...",
+            "updatedAt": "..."
+        }
+    ],
+    "groups":
+    [],
+    "userId": "1",
+    "groupId": null,
+    "public": false,
+    "createdAt": "...",
+    "updatedAt": "...",
+    "editable": true
+}
+```
+
+[top](#heimdall-api-capabilities)
+## Find All
+Unlike [Find by ID #](#find-by-id) which returns all data associated with a particular scan, Find All returns the metadata of all results files from what is available to the API key. Use the appropriate API key of the `user` or `group` to make the request. 
+```bash
+curl -X GET \
+  -H "Authorization: Api-Key apikeyhere" \
+  "localhost:3000/evaluations?offset=0&limit=10&order\[\]=createdAt&order\[\]=DESC"  
+```
+|Flag                    | Description              |
+|------------------------|:-------------------------|
+|**-X GET**|Explicity specify HTTP GET  |
+|**-H  "Authorization: Api-Key ..."**|API Key value |
+```bash
+curl -X GET \
+  -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
+  "localhost:3000/evaluations?offset=0&limit=10&order\[\]=createdAt&order\[\]=DESC"  
+```
+#### Returns
+```json
+{
+    "evaluations": // this particular user has 2 scans stored
+    [
+        {
+            "id": "2",
+            "filename": "test2",
+            "evaluationTags":
+            [
+                {
+                    "id": "2",
+                    "value": "tag2",
+                    "evaluationId": "2",
+                    "createdAt": "...",
+                    "updatedAt": "..."
+                }
+            ],
+            "groups":
+            [],
+            "userId": "1",
+            "groupId": null,
+            "public": false,
+            "createdAt": "...",
+            "updatedAt": "...",
+            "editable": true
+        },
+        {
+            "id": "1",
+            "filename": "test1",
+            "evaluationTags":
+            [
+                {
+                    "id": "1",
+                    "value": "tag1",
+                    "evaluationId": "1",
+                    "createdAt": "...",
+                    "updatedAt": "..."
+                }
+            ],
+            "groups":
+            [],
+            "userId": "1",
+            "groupId": null,
+            "public": false,
+            "createdAt": "...",
+            "updatedAt": "...",
+            "editable": true
+        }
+    ],
+    "totalCount": 2
+}
+```
 [top](#heimdall-api-capabilities)
 
 ## Programmatic API Key Generation
