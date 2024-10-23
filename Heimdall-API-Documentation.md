@@ -16,7 +16,11 @@ The Heimdall Application Programming Interface (API) provides the following Repr
 Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line using `Users` or `Groups` API Keys.
 
 ``` bash
-curl -F "data=@<Path to Evaluation File>" -F "filename=<Filename To Show in Heimdall>" -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
+curl -F "data=@<Path to Evaluation File>" \
+-F "filename=<Filename To Show in Heimdall>" \
+-F "public=true/false" \
+-F "evaluationTags=<tag-name>,<another-tag-name>..." \
+-H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
 ***NOTE:*** Flag formats and description
 
@@ -28,8 +32,12 @@ curl -F "data=@<Path to Evaluation File>" -F "filename=<Filename To Show in Heim
 
 
 To upload multiple files at once (up to 100) use
-```
-curl -F "data=@<Path to first evaluation File>" -F "data=@<Path to second evaluation File>" ... -F "public=true/false" -F "evaluationTags=<tag-name>,<another-tag-name>..." -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
+```bash
+curl -F "data=@<Path to first evaluation File>" \
+-F "data=@<Path to second evaluation File>" ... \
+-F "public=true/false" \
+-F "evaluationTags=<tag-name>,<another-tag-name>..." \
+-H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
 
 [top](#heimdall-api-capabilities)
