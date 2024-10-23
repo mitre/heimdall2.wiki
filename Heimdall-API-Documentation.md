@@ -53,7 +53,7 @@ curl -X GET \
 |||
 |**\<heimdall url>**|The URL that Heimdal Server is deployed|
 |**\<port\>**|The port Heimdall Server is listening on|
-|**\<ID\>** | Is the user or group API key|
+|**\<ID#\>** |The unqiue ID number of the evaluation to retrieve|
 
 **Example of a `GET` call**
 ```bash
@@ -108,12 +108,15 @@ Unlike [Find by ID #](#find-by-id) which returns all data associated with a part
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key apikeyhere" \
-  "localhost:3000/evaluations?offset=0&limit=10&order\[\]=createdAt&order\[\]=DESC"  
+  "<heimdall url>:<port>/evaluations?offset=0&limit=10&order\[\]=createdAt&order\[\]=DESC"  
 ```
 |Flag                    | Description              |
 |------------------------|:-------------------------|
 |**-X GET**|Explicity specify HTTP GET  |
 |**-H  "Authorization: Api-Key ..."**|API Key value |
+|||
+|**\<heimdall url>**|The URL that Heimdal Server is deployed|
+|**\<port\>**|The port Heimdall Server is listening on|
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
