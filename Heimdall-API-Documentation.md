@@ -35,9 +35,9 @@ curl -F "data=@<Path to first evaluation File>" -F "data=@<Path to second evalua
 [top](#heimdall-api-capabilities)
 
 ## Retrieve Evaluations from Heimdall
-The Heimdall API supports the capability of retrieving results information previously uploaded to the Heimdall server. Evaluations are retrieved for an single `user` or for a `group`. Two options are available:
- - [Retrieve evaluations (scan's) by ID](#find-by-id)
- - [Retrieve all evaluations (scan's) for provided user or group](#find-all).
+The Heimdall API supports the capability of retrieving results information previously uploaded to the Heimdall server. Evaluations are retrieved for a single `user` or for a `group`. Two options are available:
+ - [Retrieve evaluations (scans) by ID](#find-by-id)
+ - [Retrieve all evaluations (scans) for provided user or group](#find-all).
 
 ### Find by ID #
 To obtain the data from a specific scan and additional metadata from Heimdall Server accessible to a `user` or `group`, use the appropriate API key. If the key does not have permissions to access a particular scan (the scan is not affiliated with the user/group making the request), a 403 Forbidden status will be returned.
