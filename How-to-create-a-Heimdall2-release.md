@@ -102,7 +102,7 @@ Changes:
 5. Ensure the container starts successfully. 
     - Run `docker compose up`. 
     - Access Heimdall in your browser at `127.0.0.1` _**Note:** You will get a self-signed certificate warning from your browser if you did not provide your own; this is not a problem for testing purposes_.
-    - Afterwards, you can kill your running containers with CTLR+C and then `docker compose down`. You can remove all of these containers with `docker system prune`.
+    - Afterwards, you can kill your running containers with CTRL+C and then `docker compose down`. You can remove all of these containers with `docker system prune`.
 
 </details>
 
