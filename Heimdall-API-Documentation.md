@@ -134,8 +134,8 @@ curl -X GET \
 |**\<port\>**|The port Heimdall Server is listening on|
 |**offset**  |Used to exclude from the response the first N items of a resource collection<br> (0 means start from the first record, 10, would mean start from the 10 record)|
 |**limit**   |Specifies the number of scans that a single response page contains<br> (how many records are returned)
-|**order**   |The first `order` parameter specifies the field to sort<br> (possible fields are: `createdAt`, `filename`, `groupId`, and `evaluationTagId`)
-|**order**   |The second `order` parameter specifies the order type, `ASC` or `DESC`
+|**order**   |`order` is an array (2 or 3 indices) query string parameter<br>As such it has the following format:<br>```order\[\]=<value>&order\[\]=<value>...``` (note brackets [ ] need to be escaped)<br>Available sort order fields are: `createdAt`, `filename`, `groups`, and `evaluationTags`)<br><br>When sorting by `createdAt`, `filename` fields use this format:<br>```order\[\]=createdAt&order\[\]=[ASC or DESC]```<br><br>When sorting by `groups` field use this format:<br>```order\[\]=groups&order\[\]=name&order\[\]=[ASC or DESC}```<br><br>When sorting by `evaluationTags` field use this format:<br>```order\[\]=enaluationTags&order\[\]=value&order\[\]=[ASC or DESC}```
+
 
 ***NOTE:*** The URL query parameters are separated by the charact `&`
 
