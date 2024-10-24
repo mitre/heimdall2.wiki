@@ -36,7 +36,7 @@ _**Security Data Visualization App**_
 * [Manual Attestations](https://github.com/mitre/heimdall2/wiki/Manual-Attestations)
 * [Control Correlation Identifier (CCI) Converter](https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter)
 ***
-### Others
+### Other Documentation
 * [Technology Attributions](https://github.com/mitre/heimdall2/wiki/Technology-Attributions)
 * [Heimdall Server Security Control Responses](https://github.com/mitre/heimdall2/wiki/Heimdall-Server-Security-Control-Responses)
 
