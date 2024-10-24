@@ -245,7 +245,7 @@ If using zsh or if you get an error of malformed URL, try the following after ru
 list=("${(@f)ids}")
 for i in $list; do curl \
      -H "Authorization: token $token" \
-     -X POST "[https://api.github.com/repos/$repo/actions/runs/$i/cancel";](https://api.github.com/repos/$repo/actions/runs/$i/cancel%22;) done
+     -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
 ```
 </details>
 
