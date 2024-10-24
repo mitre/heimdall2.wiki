@@ -23,7 +23,7 @@ Follow the steps listed here to conduct a release for the SAF Heimdall applicati
       - Windows: `set CYPRESS_INSTALL_BINARY=0`
       - Linux / Mac: `export CYPRESS_INSTALL_BINARY=0`
 4. Run `yarn frontend build`.  This will build the latest version of the Tailwind CSS for inclusion within Heimdall / the HTML export.  Make sure to commit the changes! (changes are commit directly to master)
-     - use `git status` within the application's root directory to check for changes. If there are changes, use `git add <file1 file2 file3>` for all files that have changed, then `git commit -sm "<message>"` followed by `git push` to commit these changes to master
+     - use `git status` within the application's root directory to check for changes. If there are changes, use `git add <file1 file2 file3>` for all files that have changed, then `git commit -sm "<message>"` (Note: lerna will push changes in step 3)
 5. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none, make a new commit in `frontend`.
      - **How to Check**: To check if a commit to the `frontend` has been done since the last release go to the [releases page](https://github.com/mitre/heimdall2/releases), check the Draft release commits to determine if any of them were for the `frontend` of the application.
      - **Explanation**: At the moment, a commit in the Heimdall frontend directory is required so that Heimdall-lite has a version bump, allowing the Heimdall-lite version number to match the overall repository version number. If the version numbers do not match, a warning message reading 'Heimdall is out of date' will display on Heimdall-lite. 
@@ -37,7 +37,7 @@ Follow the steps listed here to conduct a release for the SAF Heimdall applicati
 
 - `VERSION` (with the new version number) 
      - The new version number will follow semantic versioning rules by incrementing one of three numbers of the format X.Y.Z (Major.Minor.Patch). 
-         - If the new release only contains bug fixes to existing features (or dependency updates from dependabot), then increment he patch number (Z) by 1. 
+         - If the new release only contains bug fixes to existing features (or dependency updates from dependabot), then increment the patch number (Z) by 1. 
          - If the new release contains new features that are backwards-compatible, then increment the minor version (Y). 
          - If the new release contains new features that significantly alter the core functionality of the application that aren't backwards compatible, then increment the major version (X). 
          - _**Note:** Major version increments are a significant decision - please discuss internally before considering changing the major version._
@@ -45,7 +45,7 @@ Follow the steps listed here to conduct a release for the SAF Heimdall applicati
      - Ensure that the text for the new release follows the same format as the text contained by the previous releases in this file.
     - ***Note:** There might not be a draft release until a human-origin commit has been merged (i.e. the dependabot PRs being merged will not trigger the draft release workflow in some cases)*
 
-- Commit and push the changes. You can commit directly to master.
+- Commit the changes directly to master (Note: lerna will push changes in step 3)
 </details>
 
 <details>
