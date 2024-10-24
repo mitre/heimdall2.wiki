@@ -11,7 +11,7 @@ Follow the steps listed here to conduct a release for the SAF Heimdall applicati
     
 1. Ensure you have the latest version of the Heimdall repository's master branch.
     - Use the command `git pull origin master` within the root directory.
-2. Do not delete or modify the `yarn.lock` file, it should be identical to the one pulled from main.
+2. Do not delete or modify the `yarn.lock` file, it should be identical to the one pulled from master.
     - If you are using Windows, then you must use WSL.
     - If using a VPN or proxy software, you might need to disable it or figure out a solution to provide any needed certs.
 3. Run `yarn install --registry https://registry.npmjs.org`. Note that this may take a while and could require you to fix broken dependencies. 
@@ -22,8 +22,8 @@ Follow the steps listed here to conduct a release for the SAF Heimdall applicati
     - If the cypress command fails (exit code 1) turn cypress checking off by setting the `CYPRESS_INSTALL_BINARY` variable on the terminal that the `yarn` command is being executed:
       - Windows: `set CYPRESS_INSTALL_BINARY=0`
       - Linux / Mac: `export CYPRESS_INSTALL_BINARY=0`
-4. Run `yarn frontend build`.  This will build the latest version of the Tailwind css for inclusion within Heimdall / the HTML export.  Make sure to commit the changes! (changes are commit directly to master)
-     - use `git status` within the application's root directory to check for changes. If there are changes, use `git add <file1 file2 file3>` for all files that have changed, then `git commit -m "<message>"` followed by `git push` to commit these changes to master
+4. Run `yarn frontend build`.  This will build the latest version of the Tailwind CSS for inclusion within Heimdall / the HTML export.  Make sure to commit the changes! (changes are commit directly to master)
+     - use `git status` within the application's root directory to check for changes. If there are changes, use `git add <file1 file2 file3>` for all files that have changed, then `git commit -sm "<message>"` followed by `git push` to commit these changes to master
 5. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none, make a new commit in `frontend`.
      - **How to Check**: To check if a commit to the `frontend` has been done since the last release go to the [releases page](https://github.com/mitre/heimdall2/releases), check the Draft release commits to determine if any of them were for the `frontend` of the application.
      - **Explanation**: At the moment, a commit in the Heimdall frontend directory is required so that Heimdall-lite has a version bump, allowing the Heimdall-lite version number to match the overall repository version number. If the version numbers do not match, a warning message reading 'Heimdall is out of date' will display on Heimdall-lite. 
