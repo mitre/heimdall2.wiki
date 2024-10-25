@@ -15,7 +15,7 @@ The Heimdall Application Programming Interface (API) provides the following Repr
 ## Upload evaluations scans via cURL
 Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line using `Users` or `Groups` API Keys.
 
-The format to upload (POST) an evaluation to Heimdall is as follows:
+**API `cURL` format to upload (POST) an evaluation to Heimdall:**
 ``` bash
 curl -F "data=@<Path to Evaluation File>" \
 -F "filename=<Filename To Show in Heimdall>" \
@@ -36,7 +36,7 @@ curl -F "data=@<Path to Evaluation File>" \
 |**-F "evaluationTags= ..."** |Set Tag(s) associated with this scan|
 |**-H  "Authorization: Api-Key ..."**|API Key value |
 
-The format to upload (POST) multiple files at once (up to 100) to Heimdall is as follows:
+**API `cURL` format to upload (POST) multiple files at once (up to 100) to Heimdall:**
 ```bash
 curl -F "data=@<Path to first evaluation File>" \
 -F "data=@<Path to second evaluation File>" ... \
@@ -51,6 +51,10 @@ curl -F "data=@<Path to first evaluation File>" \
 The Heimdall API supports the capability of retrieving results information previously uploaded to the Heimdall server. Evaluations are retrieved for a single `user` or for a `group`. Two options are available:
  - [Retrieve evaluations (scan's) for provided user or group by ID](#find-by-id)
  - [Retrieve all evaluations (scans) for provided user or group](#find-all).
+
+>[!IMPORTANT]
+> * Retrieving a single evaluation returns all data content, where retrieving all evaluations only returns the scan metadata
+
 
 ### Find by ID #
 To obtain the data from a specific scan and additional metadata from Heimdall Server accessible to a `user` or `group`, use the appropriate API key. If the key does not have permissions to access a particular scan (the scan is not affiliated with the user/group making the request), a 403 Forbidden status will be returned.
