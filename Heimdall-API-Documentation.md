@@ -141,7 +141,7 @@ curl -X GET \
 |**\<port\>**|The port Heimdall Server is listening on|
 |**offset**  |Used to exclude from the response the first N items of a resource collection<br> (0 means start from the first record, 10, would mean start from the 10 record)|
 |**limit**   |Specifies the number of scans that a single response page contains<br> (how many records are returned)
-|**order**   |`order` is an array (2 or 3 indices) query string parameter<br>As such it has the following format:<br>```order\[\]=<value>&order\[\]=<value>...``` (note brackets [ ] need to be escaped)<br>Available sort order fields are: `createdAt`, `filename`, `groups`, and `evaluationTags`)<br><br>When sorting by `createdAt`, `filename` fields use this format:<br>```order\[\]=createdAt&order\[\]=[ASC or DESC]```<br><br>When sorting by `groups` field use this format:<br>```order\[\]=groups&order\[\]=name&order\[\]=[ASC or DESC}```<br><br>When sorting by `evaluationTags` field use this format:<br>```order\[\]=evaluationTags&order\[\]=value&order\[\]=[ASC or DESC}```
+|**order**   |`order` is an array (2 or 3 indices) query string parameter<br>As such it has the following format:<br>```order\[\]=<value>&order\[\]=<value>...``` (note brackets [ ] need to be escaped on some platforms)<br>Available sort order fields are: `createdAt`, `filename`, `groups`, and `evaluationTags`)<br><br>When sorting by `createdAt`, `filename` fields use this format:<br>```order\[\]=createdAt&order\[\]=[ASC or DESC]```<br><br>When sorting by `groups` field use this format:<br>```order\[\]=groups&order\[\]=name&order\[\]=[ASC or DESC}```<br><br>When sorting by `evaluationTags` field use this format:<br>```order\[\]=evaluationTags&order\[\]=value&order\[\]=[ASC or DESC}```
 
 
 ***NOTE:*** The URL query parameters are separated by the charact `&`
@@ -205,6 +205,23 @@ curl -X GET \
     "totalCount": 2
 }
 ```
+
+Filtering can be used whit this API endpoint to restrict return values. Filtering can be applied to these fields: file, group, and/or tag name
+The additional query parameters for filtering are:
+
+|Filtering Query Parameters| Description              |
+|--------------------------|:-------------------------|
+|**useClause**   |Must be set to true (`useClause=true`)   |
+|**operator**    |The operation logic: `OR` or `AND` (`operator=OR`)|
+|**searchFields**|The searchFields is an array variable that represents file, group, and tag name<br>The first index is used for filename `searchFields[]=(rhel_8)`<br>The second index is used for group name `searchFields[]=(myGroup)`<br>The third index is used for tag name `searchFields[]=(rhel8)`<br><br>Multiple entries can be provided to each searchFields delimited by a space or comma<br>The text provided doesn't need to be exact, partial match supported |
+
+**API `cURL` example filtering on scans containing filename `rhel_8` or group name `myGroup` or tag names `rhel8`:** 
+```bash
+curl -X GET \
+  -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
+  "localhost:3000/evaluations?offset=0&limit=10&order[]=createdAt&order[]=DESC&useClause=true&operator=OR&searchFields[]=(rhel_8)&searchFields[]=(myGroup)&searchFields[]=(rhel8)"
+```
+
 [top](#heimdall-api-capabilities)
 
 ## Programmatic API Key Generation
