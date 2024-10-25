@@ -206,7 +206,7 @@ curl -X GET \
 }
 ```
 
-Filtering can be used whit this API endpoint to restrict return values. Filtering can be applied to these fields: file, group, and/or tag name
+Filtering can be used on this API endpoint to restrict return values. Filtering can be applied to these fields: file, group, and/or tag name
 The additional query parameters for filtering are:
 
 |Filtering Query Parameters| Description              |
