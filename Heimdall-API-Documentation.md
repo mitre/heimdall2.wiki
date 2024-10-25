@@ -53,7 +53,7 @@ The Heimdall API supports the capability of retrieving results information previ
  - [Retrieve all evaluations (scans) for provided user or group](#find-all).
 
 >[!IMPORTANT]
-> * Retrieving a single evaluation returns all data content, where retrieving all evaluations only returns the scan metadata
+> * Retrieving a single evaluation returns all data content, where retrieving all evaluations only returns the evaluation metadata
 
 
 ### Find by ID #
