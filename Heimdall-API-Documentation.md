@@ -215,7 +215,7 @@ The additional query parameters for filtering are:
 |**operator**    |The operation logic: `OR` or `AND` (`operator=OR`)|
 |**searchFields**|The searchFields is an array variable that represents file, group, and tag name<br>The first index is used for filename `searchFields[]=(rhel_8)`<br>The second index is used for group name `searchFields[]=(myGroup)`<br>The third index is used for tag name `searchFields[]=(rhel8)`<br><br>Multiple entries can be provided to each searchFields delimited by a space or comma<br>The text provided doesn't need to be exact, partial match supported |
 
-**API `cURL` example filtering on scans containing filename `rhel_8` or group name `myGroup` or tag names `rhel8`:** 
+**API `cURL` example filtering on scans containing filename `rhel_8` or group name `myGroup` or tag name `rhel8`:** 
 ```bash
 curl -X GET \
   -H "Authorization: Api-Key eyJhbGc...E-4QtA" \
