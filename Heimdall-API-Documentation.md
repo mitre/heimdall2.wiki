@@ -15,6 +15,7 @@ The Heimdall Application Programming Interface (API) provides the following Repr
 ## Upload evaluations scans via cURL
 Heimdall enables data exchange between a device and the server through a terminal utilizing the client URL (cURL) command line using `Users` or `Groups` API Keys.
 
+The format to upload (POST) an evaluation to Heimdall is as follows:
 ``` bash
 curl -F "data=@<Path to Evaluation File>" \
 -F "filename=<Filename To Show in Heimdall>" \
@@ -22,7 +23,10 @@ curl -F "data=@<Path to Evaluation File>" \
 -F "evaluationTags=<tag-name>,<another-tag-name>..." \
 -H "Authorization: Api-Key apikeygoeshere" "http://localhost:3000/evaluations"
 ```
-***NOTE:*** Flag formats and description
+***NOTE: cURL flags***
+* The `-F` makes curl POST data using the Content-Type multipart/form-data
+* The `@` makes a file get attached in the post as a file upload
+* The `-H` is used add the authorization to the regular request headers
 
 |Flag                         | Description              |
 |-----------------------------|:-------------------------|
@@ -32,8 +36,7 @@ curl -F "data=@<Path to Evaluation File>" \
 |**-F "evaluationTags= ..."** |Set Tag(s) associated with this scan|
 |**-H  "Authorization: Api-Key ..."**|API Key value |
 
-
-To upload multiple files at once (up to 100) use
+The format to upload (POST) multiple files at once (up to 100) to Heimdall is as follows:
 ```bash
 curl -F "data=@<Path to first evaluation File>" \
 -F "data=@<Path to second evaluation File>" ... \
