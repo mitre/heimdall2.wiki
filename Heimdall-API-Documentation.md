@@ -123,7 +123,7 @@ curl -X GET \
 
 [top](#heimdall-api-capabilities)
 ## Find All
-Unlike [Find by ID #](#find-by-id) which returns all data associated with a particular scan ID, the `Find All` returns all scans (within the provided query parameters - `offset` and `limit`) belonging to the provided `user` or `group` API key provided. The returned data is limited by URL query parameters (see table below for details)
+Unlike [Find by ID #](#find-by-id) which returns all data associated with a particular scan ID, the `Find All` returns the metadata of scans (within the provided query parameters - `offset` and `limit`) belonging to the provided `user` or `group` API key provided. The returned data is limited by URL query parameters (see table below for details)
 
 
 **API `cURL` format for retrieving all (see offset/limit) evaluations for a given `user` or `group`:**
