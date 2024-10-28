@@ -231,22 +231,14 @@ repo=your_user/your_repo # mitre/heimdall2
 ids=$(curl -s -H "Authorization: token $token" \
      https://api.github.com/repos/$repo/actions/runs?per_page=100 | \
      jq '.workflow_runs[] | select(([.status] | inside(["in_progress", "queued"])) and (.head_branch | startswith("dependabot/"))) | .id')
-# set ids to be a positional value that the for-loop iterates over
-set -- $ids
-# can't batch cancel workflows so have to iterate
-for i; do curl \
-     -H "Authorization: token $token" \
-     -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
-```
-
-If using zsh or if you get an error of malformed URL, try the following after running commands from above:
-```zsh
-# this will split the ids into an array
+# create a list of ids that the for-loop iterates over
 list=("${(@f)ids}")
+# can't batch cancel workflows so have to iterate
 for i in $list; do curl \
      -H "Authorization: token $token" \
      -X POST "https://api.github.com/repos/$repo/actions/runs/$i/cancel"; done
 ```
+
 </details>
 
 <details>
