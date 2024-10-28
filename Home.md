@@ -126,7 +126,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
     </tr>
     <tr>
       <td>
-       <a href="https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter">Control Correlation Identifies (CCI) Converter</a>
+       <a href="https://github.com/mitre/heimdall2/wiki/Control-Correlation-Identifier-(CCI)-Converter">Control Correlation Identifier (CCI) Converter</a>
       </td>
       <td>Provides instruction on how to prepare CCI's to be imported into Heimdall</td>
     </tr>
