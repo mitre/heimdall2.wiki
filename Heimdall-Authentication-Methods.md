@@ -85,6 +85,7 @@ EXTERNAL_URL=https://localhost
 </details>
 
 **5.** Build Heimdall, for example, using the docker build to allow for https (http does not work with the Okta integration)
+
 **6.** Create users in Okta and assign them to the Heimdall application. Users must have a username for it to work correctly.
 
 <details>
