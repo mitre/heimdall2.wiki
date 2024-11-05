@@ -4,5 +4,5 @@ To accomplish this process, follow the instructions listed below.
 
 The process to convert the U_CCI_List.xml file from XML to JSON is as follows:
  - Get the most recent version of the [U_CCI_List file](https://public.cyber.mil/stigs/cci/)
- - and run: ``yarn workspace @mitre/hdf-converters cciListXml2json <Path/To/U_CCI_List.xml> <Path/To/U_CCI_List.nist.json> <Path/To/U_CCI_List.defs.json>``
+ - and run: ``yarn workspace @mitre/hdf-converters cciListXml2json -i <Path/To/U_CCI_List.xml> -n <Path/To/U_CCI_List.nist.json> -d <Path/To/U_CCI_List.defs.json> -c <Path/To/U_CCI_List.ccis.json>``
 
