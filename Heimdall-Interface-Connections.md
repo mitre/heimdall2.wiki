@@ -2,6 +2,11 @@
 > Heimdall provides interfaces to several Systems/Applications for the purposes of automation retrieval of Cybersecurity scan results.<br>
 > Documented here is the `how-to` establish connectivity with the interfaces provided by the Heimdall infrastructure.<br><br>
 > _**For additional interfaces please contact the SAF team at**_ [Request Heimdall Interface Connection](mailto:opensource@mitre.org?subject=Request%20Heimdall%20Interface%20Connection)
+
+>[!TIP]
+> Both Splunk and Tenable.SC require a connection variable containing the external host URL to be properly configured prior of deploying Heimdall.<br>
+> **See [External Interface](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#external-interfaces) for additional information**
+
 ***
 <details>
   <summary><h2>Splunk</h2></summary>
