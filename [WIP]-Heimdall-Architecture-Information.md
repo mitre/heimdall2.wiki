@@ -50,7 +50,7 @@ It is a TypeScript and NestJs based, server-side application that leverages the 
 <details>
   <summary><h2>Server Deployment(s) Diagram</h2></summary>
 <p align="center">
-  <img src=https://user-images.githubusercontent.com/13986875/150415483-2462f5d2-57b6-45fb-ad07-27fe4755e0f8.png />
+  <img src=https://github.com/user-attachments/assets/42241bdd-f8e3-472f-b89c-7c4f7911bba5 />
 </p>
 </details>
 
