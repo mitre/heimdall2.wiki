@@ -56,7 +56,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/mitre/heimdall2/wiki/%5BWIP%5D-Heimdall-Architecture-Information#server-deployments-diagram">Heimdall Architecture Information</a>
+        <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Architecture-Information">Heimdall Architecture Information</a>
       </td>
       <td>Provides information about Heimdall architecture, physical, logical, and deployment</td>
     </tr>
