@@ -20,7 +20,7 @@ _**Security Data Visualization App**_
 * [Heimdall Interface Connections](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections)
 ***
 ### Developers Corner
-* [Heimdall Architecture Information](https://github.com/mitre/heimdall2/wiki/%5BWIP%5D-Heimdall-Architecture-Information#server-deployments-diagram)
+* [Heimdall Architecture Information](https://github.com/mitre/heimdall2/wiki/Heimdall-Architecture-Information)
 * [Heimdall Class Diagrams](https://github.com/mitre/heimdall2/wiki/Heimdall-Class-Diagrams)
 * [Heimdall Development Tips & Tricks](https://github.com/mitre/heimdall2/wiki/Heimdall-Development-Tips-&-Tricks)
 * [Heimdall Frontend Components](https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components)
