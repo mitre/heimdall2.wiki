@@ -88,7 +88,7 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       <td>
         <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Heroku-Documentation">Heimdall Heroku Documentation</a>
       </td>
-      <td>Documentation on how to conduct maintenance on Heroku (Platform as a Service (PaaS)) where Heimdall demonstration and staging is deployed</td>
+      <td>Documentation on how to conduct maintenance on Heroku (Platform as a Service (PaaS)) where Heimdall Demo (demonstration) and Staging are deployed</td>
     </tr>
     <tr>
     <tr>
