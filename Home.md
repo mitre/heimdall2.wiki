@@ -91,6 +91,12 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
       <td>Documentation on how to conduct maintenance on Heroku (Platform as a Service (PaaS)) where Heimdall Demo (demonstration) and Staging are deployed</td>
     </tr>
     <tr>
+      <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/MITRE-Heimdall-Lite-and-MITRE-Heimdall-Demo-Deployment-Configurations">MITRE Heimdall Deployment Configurations</a>
+      </td>
+      <td>Documentation on how MITRE Heimdall deployments, including heimdall-lite and heimdall-demo are deployed and configured.</td>
+    </tr>
+    <tr>
     <tr>
       <td>
         <a href="https://github.com/mitre/heimdall2/wiki/Developers-Code-Style">Developers Code Style</a>
