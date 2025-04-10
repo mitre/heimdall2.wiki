@@ -4,6 +4,8 @@
 MITRE Heimdall Lite is deployed using GitHub pages.
 The deployment is done using the [GitHub workflow for deploying GitHub pages](https://github.com/mitre/heimdall2/blob/master/.github/workflows/gh-pages.yml).
 
+For more information on Heroku, reference the [Heimdall Heroku Documentation](https://github.com/mitre/heimdall2/wiki/Heimdall-Heroku-Documentation).
+
 ### DNS entry
 
 ## MITRE Heimdall Demo - https://heimdall-demo.mitre.org/
