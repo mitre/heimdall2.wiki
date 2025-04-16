@@ -58,7 +58,7 @@ It is a TypeScript and NestJs based, server-side application that leverages the 
 <details>
   <summary><h2>Server Logic Diagram</h2></summary>
 <p align="center">
-  <img src=https://github.com/user-attachments/assets/75a5aa53-1a36-483b-9084-a50f57997df9 />
+  <img src=https://github.com/user-attachments/assets/64f0c8af-f886-4037-9cbf-36acb44b64d9 />
 </p>
 
 </details>
