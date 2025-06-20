@@ -222,7 +222,7 @@ Heimdall uses Content Security Policy ([CSP](https://developer.mozilla.org/en-US
 For this reason there is a need to explicit specify the Tenable.SC URL in the `TENABLE_HOST_URL` environment configuration file (.env) during deployment of Heimdall Server.
 
 ### Tenable.SC CORS Configuration
-In order to allow Heimdall to connect to a Tenable.SC instance, the hosting services should be configured with an allowlist that includes the calling domain where Heimdall resides as a trusted domain to perform CORS requests.
+In order to allow Heimdall to connect to a Tenable.SC instance, the hosting services (NGINX, Apache HTTP Server, Apache Tomcat, MS IIS) should be configured with an allowlist that includes the calling domain where Heimdall resides as a trusted domain to perform CORS requests (CORS is a response header).
 
 For information on how to enable [open access across domain boundaries](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing), please reference the [CORS Enabled W3C wiki](https://www.w3.org/wiki/CORS_Enabled).
 
