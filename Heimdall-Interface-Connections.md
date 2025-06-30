@@ -222,9 +222,9 @@ Heimdall uses Content Security Policy ([CSP](https://developer.mozilla.org/en-US
 For this reason there is a need to explicit specify the Tenable.SC URL in the `TENABLE_HOST_URL` environment configuration file (.env) during deployment of Heimdall Server.
 
 ### Tenable.SC CORS Configuration
-Heimdall Server proxies the API requests through the server backend logic, which then forwards the request to the external API. This way, the browser makes requests to the same origin (the Heimdall server), thus avoiding CORS restrictions (see [No CORS FLOW (Heimdall-Server)](#no-cors-flow-(heimdall-server)) diagram).
+Heimdall Server proxies the API requests through the server backend logic, which then forwards the request to the external API. This way, the browser makes requests to the same origin (the Heimdall server), thus avoiding CORS restrictions (see [No CORS FLOW (Heimdall-Server)](#no-cors-flow-heimdall-server) diagram).
 
-Heimdall Lite is a web-based application therefore it is subjected to Cross-Origin Resource Sharing (CORS), the browser security feature that controls whether a web page can access resources from a different domain (where Heimdall-Lite is running) than its own (see [CORS FLOW (Heimdall-Server)](#cors-flow-(heimdall-server)) diagram)..
+Heimdall Lite is a web-based application therefore it is subjected to Cross-Origin Resource Sharing (CORS), the browser security feature that controls whether a web page can access resources from a different domain (where Heimdall-Lite is running) than its own (see [CORS FLOW (Heimdall-Lite)](#cors-flow-heimdall-lite) diagram).
 
 In order to allow Heimdall-Lite to connect to a Tenable.SC instance CORS need to be properly configure, see the table below for the best approach for your deployment environment.
 
