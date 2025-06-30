@@ -222,7 +222,20 @@ Heimdall uses Content Security Policy ([CSP](https://developer.mozilla.org/en-US
 For this reason there is a need to explicit specify the Tenable.SC URL in the `TENABLE_HOST_URL` environment configuration file (.env) during deployment of Heimdall Server.
 
 ### Tenable.SC CORS Configuration
-In order to allow Heimdall to connect to a Tenable.SC instance, the hosting services (NGINX, Apache HTTP Server, Apache Tomcat, MS IIS) should be configured with an allowlist that includes the calling domain where Heimdall resides as a trusted domain to perform CORS requests (CORS is a response header).
+Heimdall Server proxies the API requests through the server backend logic, which then forwards the request to the external API. This way, the browser makes requests to the same origin (the Heimdall server), thus avoiding CORS restrictions (see [No CORS FLOW (Heimdall-Server)](#no-cors-flow-(heimdall-server)) diagram).
+
+Heimdall Lite is a web-based application therefore it is subjected to Cross-Origin Resource Sharing (CORS), the browser security feature that controls whether a web page can access resources from a different domain (where Heimdall-Lite is running) than its own (see [CORS FLOW (Heimdall-Server)](#cors-flow-(heimdall-server)) diagram)..
+
+In order to allow Heimdall-Lite to connect to a Tenable.SC instance CORS need to be properly configure, see the table below for the best approach for your deployment environment.
+
+CORS Configuration Summary
+Approach | Where to Configure | Who Controls It | Can Fix CORS? | Recommended for Production?
+-- | -- | -- | -- | --
+Enable CORS on Tenable API | `https://tenable.example.net` server headers | Tenable (external vendor) | ✅ Yes | ✅ Best if possible
+Backend Proxy via App Server | App server on `https://api.example.com` (same origin as frontend) | You (your own server) | ✅ Yes | ✅ Yes
+Third-party CORS Proxy | Use e.g. https://cors-anywhere.com in frontend fetch URLs | Third party | ✅ Temporarily | ❌ No (for dev only)
+Browser CORS Extension | Dev machine’s browser | Developer only | ✅ Locally | ❌ No
+no-cors fetch mode | Frontend JavaScript (fetch call) | You | ❌ Limited | ❌ No
 
 For information on how to enable [open access across domain boundaries](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing), please reference the [CORS Enabled W3C wiki](https://www.w3.org/wiki/CORS_Enabled).
 
@@ -234,6 +247,15 @@ Create a short cut, in the "Type the location of the item:" text box enter the f
 ```
   "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --user-data-dir="C:/Chrome dev session" --disable-web-security"
  ```
+
+#### No CORS FLOW (Heimdall-Server)
+
+![cors_servers_configuration-server-based drawio](https://github.com/user-attachments/assets/52b0068a-1985-435b-866a-aa54b68d1d2d)
+
+#### CORS FLOW (Heimdall-Lite)
+
+![cors_servers_configuration-browser-based drawio](https://github.com/user-attachments/assets/05da6b93-84df-41d7-9359-81c1865a24a6)
+
 </details>
 
 <details>
