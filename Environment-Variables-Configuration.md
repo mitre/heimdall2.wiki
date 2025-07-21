@@ -17,6 +17,7 @@ Heimdall is able to display a classification banner.
 **_Node and environment_**
  - `NODE_ENV`: The environment you're deploying Heimdall in, for general deployment use `production` (No default, must be set)
  - `PORT`: The port that Heimdall starts up on. (Defaults to port `3000`)
+ - `HTTPS_PROXY`: The proxy to use for HTTPS connections, ex. http://my.proxy.com:8000.  (No default) NOTE: setting this proxy will not apply to all network requests that Heimdall can do - you will likely need to set additional envvars to enable proxy usage in select areas.
 
 **_Default administrator_**
  - `ADMIN_EMAIL`: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
@@ -138,11 +139,16 @@ Create an OAuth 2.0 app in Okta. For more instructions see [this](https://develo
 Okta integration is only successful with SSL enabled Heimdall deployments, i.e. `https://<your-heimdall-instance>`. Okta integration is also only available using OIDC - OpenID Connect as the Sign-in method.
 
 *During the process of adding a client application (Heimdall) to use the Okta APIs the `Client Id` and `Client Secret` values are generated.*
- - `OKTA_DOMAIN`: Your assigned Okta domain (No default, must be set if using Okta login)
+ - `OKTA_DOMAIN`: Your assigned Okta domain (No default, if using Okta login either this variable or `OKTA_ISSUER`, `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, and `OKTA_USER_INFO_URL` must be set)
+ - `OKTA_ISSUER`: Your Okta base URL, for example: `https://domain.octa.com` (No default, if using Okta login either `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
+ - `OKTA_AUTHORIZATION_URL`: Your Okta authorization endpoint, for example: `https://domain.octa.com/oauth2/v1/authorize` (No default, if using Okta login either `OKTA_ISSUER`, `OKTA_TOKEN_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
+ - `OKTA_TOKEN_URL`: Your Okta token endpoint, for example: `https://domain.octa.com/oauth2/v1/token` (No default, if using Okta login either `OKTA_ISSUER`, `OKTA_AUTHORIZATION_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
+ - `OKTA_USER_INFO_URL`: Your Okta user info endpoint, for example: `https://domain.octa.com/oauth2/v1/userinfo` (No default, if using Okta login either `OKTA_ISSUER`, `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, and this variable or `OKTA_DOMAIN` must be set)
  - `OKTA_CLIENTID`: Your application's client ID (No default, must be set if using Okta login)
  - `OKTA_CLIENTSECRET`: Your application's client secret (No default, must be set if using Okta login)
+ - `OKTA_USE_HTTPS_PROXY`: Enables proxy support when connecting with Okta.  (Defaults to false, requires the `HTTPS_PROXY` envvar also being set)
 > [!NOTE] 
-> Your callback URL should be `https://<your.heimdall.instance>/authn/okta/callback`
+> Your callback URL should be `https://<your.heimdall.instance>/authn/okta_callback`.  Please note that this is a change from older versions of Heimdall where it was `https://<your.heimdall.instance>/authn/okta/callback`.
 
 > [!TIP]
 > Make sure to set the EXTERNAL_URL variable to the correct domain that is hosting the Heimdall server.
@@ -158,14 +164,16 @@ Use your own services supporting the [OpenID Connect Standard](https://openid.ne
  - `OIDC_USER_INFO_URL`: Your OIDC user info endpoint, for example: `https://sample.us.auth0.com/userinfo` (No default, must be set if using OIDC login)
  - `OIDC_CLIENTID`: Your OIDC Client ID (No default, must be set if using OIDC login)
  - `OIDC_CLIENT_SECRET`: Your OIDC Client Secret (No default, must be set if using OIDC login)
- - `OIDC_EXTERNAL_GROUPS`: Synchronize user groups from external OIDC provider; Groups are not created automatically, users are only mapped into existing groups - true or false (defaults to false if not provided).  NOTE: Not recommended if you have any other authentication methods enabled.
- - 
+ - `OIDC_EXTERNAL_GROUPS`: Synchronize user groups from external OIDC provider; groups are not created automatically, users are only mapped into existing groups - true or false (defaults to false if not provided).  NOTE: Not recommended if you have any other authentication methods enabled.
+ - `OIDC_USES_PKCE_S256`: Enable PKCE support with the code challenge method being `S256` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `plain` code challenge method)
+ - `OIDC_USES_PKCE_PLAIN`: Enable PKCE support with the code challenge method being `plain` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `S256` code challenge method).  NOTE: If you have set both `OIDC_USES_PKCE_S256` and `OIDC_USES_PKCE_PLAIN`, then `OIDC_USES_PKCE_S256` takes priority.
+ - `OIDC_USE_HTTPS_PROXY`: Enables proxy support when connecting with your OIDC provider.  (Defaults to false, requires the `HTTPS_PROXY` envvar also being set) 
 
 > [!NOTE] 
-> Your callback URL should be `https://<your.heimdall.instance>/authn/oidc/callback`
+> Your callback URL should be `https://<your.heimdall.instance>/authn/oidc_callback`.  Please note that this is a change from older versions of Heimdall where it was `https://<your.heimdall.instance>/authn/oidc/callback`.
 
 > [!TIP]
 > Make sure to set the EXTERNAL_URL variable to the correct domain that is hosting the Heimdall server.
 
 > [!IMPORTANT]
-> All user emails must be "verified" by your OIDC provider to prevent unauthorized access. With Keycloak for example, this is a field on the user's page in settings.**
+> All user emails must be "verified" by your OIDC provider to prevent unauthorized access. With Keycloak for example, this is a field on the user's page in settings.
