@@ -75,10 +75,10 @@ Heimdall supports two modes for connecting to Tenable.SC:
 ##### Controlling the Connection Method
 
 - `FORCE_TENABLE_FRONTEND`: For controlling the connection method to Tenable.
+  - If `FORCE_TENABLE_FRONTEND` is set to `true`, Heimdall will **always** use the frontend client to connect to Tenable.SC, regardless of proxy settings.  
+    This is useful if you wish to manage CORS issues locally (e.g., by disabling CORS in your browser or configuring Tenable.SC to allow cross-origin requests).
+  - If `FORCE_TENABLE_FRONTEND` is set to `false` or unset, Heimdall will use the backend proxy connection when available, which is recommended to avoid CORS issues.
 
-- If `FORCE_TENABLE_FRONTEND` is set to `true`, Heimdall will **always** use the frontend client to connect to Tenable.SC, regardless of proxy settings.  
-  This is useful if you wish to manage CORS issues locally (e.g., by disabling CORS in your browser or configuring Tenable.SC to allow cross-origin requests).
-- If `FORCE_TENABLE_FRONTEND` is set to `false` or unset, Heimdall will use the backend proxy connection when available, which is recommended to avoid CORS issues.
 ***
 
 ### Authentication
