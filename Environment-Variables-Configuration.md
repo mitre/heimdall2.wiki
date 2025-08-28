@@ -60,8 +60,25 @@ Heimdall is capable of connecting to external interfaces for the purposes of ret
 > If trying to access services from another domain and the URL variable is not set, the request is blocked because it violates the content security policy directive.
 
 > [!IMPORTANT] 
-> If the browser being used has CORS enable, it is necessary to disabled, references [Tenable.SC CORS Configuration](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections#tenablesc-cors-configuration) for instruction on how to disable CORS on the browser.
+> If the browser being used has [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) enabled, it may be necessary to disable CORS. Please reference [Tenable.SC CORS Configuration](https://github.com/mitre/heimdall2/wiki/Heimdall-Interface-Connections#tenablesc-cors-configuration) for instruction on how to disable CORS on the browser.
 
+#### Tenable Integration Connection Options
+
+Heimdall supports two modes for connecting to Tenable.SC:
+
+1. **Frontend Client Connection (Default):**  
+   By default, Heimdall attempts to connect to the Tenable instance directly from the frontend client (browser). This method is straightforward but may encounter [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) issues if the Tenable.SC server does not allow cross-origin requests.
+
+2. **Backend Proxy Connection:**  
+   Alternatively, Heimdall can connect to Tenable.SC through a backend proxy. In this mode, API requests from the frontend are forwarded by Heimdall's backend server to Tenable.SC using a proxy, bypassing CORS restrictions and enabling data retrieval even when the backend and Tenable.SC are on different domains.
+
+##### Controlling the Connection Method
+
+- `FORCE_TENABLE_FRONTEND`: For controlling the connection method to Tenable.
+
+- If `FORCE_TENABLE_FRONTEND` is set to `true`, Heimdall will **always** use the frontend client to connect to Tenable.SC, regardless of proxy settings.  
+  This is useful if you wish to manage CORS issues locally (e.g., by disabling CORS in your browser or configuring Tenable.SC to allow cross-origin requests).
+- If `FORCE_TENABLE_FRONTEND` is set to `false` or unset, Heimdall will use the backend proxy connection when available, which is recommended to avoid CORS issues.
 ***
 
 ### Authentication
