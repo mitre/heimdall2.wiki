@@ -66,11 +66,11 @@ Heimdall is capable of connecting to external interfaces for the purposes of ret
 
 Heimdall supports two modes for connecting to Tenable.SC:
 
-1. **Frontend Client Connection (Default):**  
-   By default, Heimdall attempts to connect to the Tenable instance directly from the frontend client (browser). This method is straightforward but may encounter [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) issues if the Tenable.SC server does not allow cross-origin requests.
+1. **Frontend Client Connection:**  
+   Heimdall attempts to connect to the Tenable instance directly from the frontend client (browser). This method is straightforward but may encounter [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) issues if the Tenable.SC server does not allow cross-origin requests.
 
 2. **Backend Proxy Connection:**  
-   Alternatively, Heimdall can connect to Tenable.SC through a backend proxy. In this mode, API requests from the frontend are forwarded by Heimdall's backend server to Tenable.SC using a proxy, bypassing CORS restrictions and enabling data retrieval even when the backend and Tenable.SC are on different domains.
+   Heimdall can connect to the Tenable instance through a backend proxy. In this mode, API requests from the frontend are forwarded by Heimdall's backend server to Tenable.SC using a proxy, bypassing CORS restrictions and enabling data retrieval even when the backend and Tenable instance are on different domains.
 
 ##### Controlling the Connection Method
 
