@@ -70,7 +70,7 @@ Heimdall supports two modes for connecting to Tenable.SC:
    Heimdall attempts to connect to the Tenable.SC host directly from the frontend client (browser). This method is straightforward but may encounter [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) issues if the Tenable.SC host server does not allow cross-origin requests.
 
 2. **Backend Proxy Connection:**  
-   Heimdall can connect to the Tenable.SC host through a backend proxy. In this mode, API requests from the frontend are forwarded by Heimdall's backend server to the Tenable.SC host using a reverse proxy, bypassing CORS restrictions and enabling data retrieval even when the backend and Tenable instance are on different domains.
+   Heimdall can connect to the Tenable.SC host via its backend server acting as a reverse proxy. In this mode, API requests from the frontend are sent to Heimdall’s backend, which forwards them to the Tenable.SC host. This approach bypasses CORS restrictions and enables data retrieval, even when Heimdall and the Tenable instance are on different domains.
 
 ##### Controlling the Connection Method
 
