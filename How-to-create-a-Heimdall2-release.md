@@ -189,7 +189,7 @@ Changes:
 - Wait for the npm workflows to finish before releasing the SAF-CLI release. Monitor [Push-To-NPM](https://github.com/mitre/heimdall2/actions/workflows/push-to-npm.yml) Action to validate completion.
 
    _**Note:** Any components of the monorepo that do not have a new version (ex: InSpecJS, HDF Converters) may appropriately fail to push to npm because they do not have an updated version._
-- Follow the [SAF CLI release instructions](https://github.com/mitre/saf/wiki/Creating-a-Release-of-the-SAF-CLI)
+- Follow the [SAF CLI release instructions](https://github.com/mitre/saf/wiki/How%E2%80%90to-Create-a-SAF-CLI-Release)
 
    _**Note:** This action may fail if HDF-Converters and/or InspectJS does not have a version update. Refer to the results of the `lerna` command previously ran_
 
