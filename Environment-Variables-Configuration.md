@@ -96,9 +96,9 @@ Using alternative authentication providers will create a local user that will au
 #### If you would like support for another system, please open a feature request [here](https://github.com/mitre/heimdall2/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Add%20___%20Authentication%20Support).
 
 > [!IMPORTANT] 
-> Most strategies has their own values for Client ID, Client Secret, and extras (detailed below).  However, when setting up alternate authentication, the `EXTERNAL_URL` (see example below) variable is require. 
+> Most strategies has their own values for Client ID, Client Secret, and extras (detailed below).  However, when setting up alternate authentication, the `EXTERNAL_URL` (see example below) variable is required. 
 
- * `EXTERNAL_URL`: The external URL for your Heimdall deployment, for example `https://heimdall.mitre.org`. (No default, must be set)
+ * `EXTERNAL_URL`: The external URL for your Heimdall deployment, for example `https://heimdall.mitre.org`. (No default, must be set - ensure that the protocol (http vs https) is in the url too)
 
 #### LDAP:
 The default values are centered towards Active Directory, but Heimdall will work with most standard LDAP setups.
