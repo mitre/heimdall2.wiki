@@ -144,10 +144,8 @@ Changes:
 ![image](https://github.com/mitre/heimdall2/assets/13986875/bf2ba0b0-cb22-468c-82ce-3688343dff14)
 
    - Update the content on the `Write` panel as follows:
-     - Remove "## New Features" and "## Bug Fixes" header if they exist
-     - Add the header "## What's New" in the description if there were any content under the previously removed headers
      - Keep the dependabot PRs updates under the header "## Dependency Updates"
-   - Update the tag by using the dropdown menu on the draft release page. At first, it will be populated with the string `untagged` followed by a long hash. Click the dropdown, delete the existing tag string, and pick the correct version from the list that should appear.
+   - Ensure the tag is correct by using the dropdown menu on the draft release page
 <div align="center">
 <img width="709" alt="Screen Shot 2023-01-03 at 4 01 02 PM" src="https://user-images.githubusercontent.com/57142072/210441752-b352373c-83bb-4f3f-a5dc-2c5d8b10bbb9.png">
 </div>
