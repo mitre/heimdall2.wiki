@@ -184,7 +184,8 @@ Use your own services supporting the [OpenID Connect Standard](https://openid.ne
  - `OIDC_EXTERNAL_GROUPS`: Synchronize user groups from external OIDC provider; groups are not created automatically, users are only mapped into existing groups - true or false (defaults to false if not provided).  NOTE: Not recommended if you have any other authentication methods enabled.
  - `OIDC_USES_PKCE_S256`: Enable PKCE support with the code challenge method being `S256` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `plain` code challenge method)
  - `OIDC_USES_PKCE_PLAIN`: Enable PKCE support with the code challenge method being `plain` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `S256` code challenge method).  NOTE: If you have set both `OIDC_USES_PKCE_S256` and `OIDC_USES_PKCE_PLAIN`, then `OIDC_USES_PKCE_S256` takes priority.
- - `OIDC_USE_HTTPS_PROXY`: Enables proxy support when connecting with your OIDC provider.  (Defaults to false, requires the `HTTPS_PROXY` envvar also being set) 
+ - `OIDC_USE_HTTPS_PROXY`: Enables proxy support when connecting with your OIDC provider.  (Defaults to false, requires the `HTTPS_PROXY` envvar also being set)
+ - `OIDC_USES_VERIFIED_EMAIL`: Requires user accounts in your OIDC provider to have verified emails (Defaults to true)
 
 > [!NOTE] 
 > Your callback URL should be `https://<your.heimdall.instance>/authn/oidc_callback`.  Please note that this is a change from older versions of Heimdall where it was `https://<your.heimdall.instance>/authn/oidc/callback`.
