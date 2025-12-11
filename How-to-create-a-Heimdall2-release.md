@@ -119,7 +119,7 @@ Changes:
       - Click "Deploy"![Deploy](https://github.com/mitre/heimdall2/assets/32680215/f3df468a-27af-4f54-925a-aff26722f1b1)
 
 2. Verify the staging environment before promoting to production by validating the functionality below. If there are issues, address them with the team prior to moving forward with the release.
-    - Uploading an Evaluation and Profile
+    - Uploading an Evaluation and Profile (both from the samples and from an actual results file)
     - Compare View
     - Filtering
     - Database Storage 
