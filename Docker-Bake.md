@@ -67,19 +67,17 @@ Control the tags applied to built images:
 
 ```bash
 # Add a custom tag suffix (e.g., git commit SHA)
-export TAG_SUFFIX=$(git rev-parse HEAD)
+export TAG_SUFFIXES=$(git rev-parse HEAD)
 docker buildx bake server
-# Results in: mitre/heimdall2:latest AND mitre/heimdall2:<commit-sha>
+# Results in: mitre/heimdall2:<commit-sha>
 
-# If TAG_SUFFIX is not set, only :latest is used
+# Add several custom tag suffixes - comma-delimited list
+export TAG_SUFFIXES="$(git rev-parse HEAD),dev-test"
 docker buildx bake server
-# Results in: mitre/heimdall2:latest
-
-# You can set TAG_SUFFIX to any value
-export TAG_SUFFIX=v2.0.0-beta
-docker buildx bake server
-# Results in: mitre/heimdall2:latest AND mitre/heimdall2:v2.0.0-beta
+# Results in: mitre/heimdall2:<commit-sha> AND mitre/heimdall2:dev-test
 ```
+
+If TAG_SUFFIXES is unset, the image will not be tagged with a human-friendly name (but can still be referenced by the raw image ID).
 
 ### Custom Base Container
 
@@ -112,6 +110,14 @@ docker buildx bake server --push
 docker buildx bake server \
   --set DOCKER_HUB_REPO=your-registry.com/heimdall2 \
   --push
+```
+
+### Build a Local Image Export (tarball)
+
+```bash
+# build and export at 
+docker buildx bake server \
+  --set "*.output=type=docker,dest=./heimdall.tar"
 ```
 
 ## Using Docker Build Cloud (Fast Builds)
