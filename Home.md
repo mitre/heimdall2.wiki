@@ -74,6 +74,12 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
     </tr>
     <tr>
       <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Docker-Bake">Docker Bake</a>
+      </td>
+      <td>Building the Heimdall Docker container for local development using Docker Bake</td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/mitre/heimdall2/wiki/Heimdall-Frontend-Components">Heimdall Front-end Components</a>
       </td>
       <td>Documentation about Heimdall Front-end logic</td>
