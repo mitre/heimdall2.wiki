@@ -1,5 +1,3 @@
-# Heimdall2 Production Install on Oracle Linux
-
 ## 1. Set up system dependencies
 
 ```bash
