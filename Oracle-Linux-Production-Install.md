@@ -108,6 +108,9 @@ yarn build
 yarn start
 ```
 
+> [!NOTE]
+> This application does not terminate TLS/HTTPS connections itself. It listens for plain HTTP traffic and must be deployed behind a TLS-terminating reverse proxy (for example, NGINX or a cloud load balancer) that handles certificates and forwards requests to the application over HTTP.
+
 ## 8. Troubleshooting: verify password format (optional)
 
 If PostgreSQL database creation fails, or login is unsuccessful, follow this sequence.
