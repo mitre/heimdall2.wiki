@@ -105,6 +105,13 @@ The Heimdall Wiki provides a collection of content that informs about the capabi
     <tr>
     <tr>
       <td>
+        <a href="https://github.com/mitre/heimdall2/wiki/Oracle-Linux-Production-Install">Oracle Linux Production Install</a>
+      </td>
+      <td>Documentation on how to deploy Heimdall for Oracle Linux</td>
+    </tr>
+    <tr>
+    <tr>
+      <td>
         <a href="https://github.com/mitre/heimdall2/wiki/Developers-Code-Style">Developers Code Style</a>
       </td>
       <td>List code style guides followed by Heimdall development team (WIP)</td>
