@@ -9,7 +9,7 @@ sudo dnf install -y nodejs git
 sudo npm install -g yarn
 ```
 
-Optional version checks:
+Check if they are installed:
 
 ```bash
 node --version
