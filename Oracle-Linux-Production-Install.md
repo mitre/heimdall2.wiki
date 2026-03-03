@@ -15,6 +15,7 @@ Check if they are installed:
 node --version
 npm --version
 yarn --version
+git --version
 ```
 
 ## 2. Install and start PostgreSQL
