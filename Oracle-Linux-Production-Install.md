@@ -35,7 +35,7 @@ sudo systemctl start postgresql-18
 
 If you want to use another version, follow the PostgreSQL Red Hat guide: <https://www.postgresql.org/download/linux/redhat/>
 
-PostgreSQL version must be greater than 10:
+PostgreSQL version must be 13 or later:
 
 ```bash
 psql --version
