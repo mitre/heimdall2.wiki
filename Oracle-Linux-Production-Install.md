@@ -74,7 +74,7 @@ exit
 Make sure that these commands are executed in the root directory of the repository:
 
 ```bash
-yarn install
+yarn install --frozen-lockfile
 ./setup-dev-env.sh
 ```
 
