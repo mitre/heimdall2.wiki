@@ -112,7 +112,9 @@ yarn start
 > [!NOTE]
 > This application does not terminate TLS/HTTPS connections itself. It listens for plain HTTP traffic and must be deployed behind a TLS-terminating reverse proxy (for example, NGINX or a cloud load balancer) that handles certificates and forwards requests to the application over HTTP.
 
-## 8. Troubleshooting: verify password format (optional)
+## 8. Troubleshooting
+
+### Verify password format (optional)
 
 If PostgreSQL database creation fails, or login is unsuccessful, follow this sequence.
 
@@ -152,3 +154,22 @@ Run this from your original OS user shell:
     ```bash
     sudo systemctl reload postgresql-18
     ```
+### PostgreSQL on a separate server
+
+If PostgreSQL is hosted on a different server than the Heimdall2 application server, update both `pg_hba.conf` and `postgresql.conf`.
+
+In `pg_hba.conf`, allow the Heimdall2 application server IP:
+
+```conf
+host    all    all    <Application_Server_IP>/32    scram-sha-256
+```
+
+In `postgresql.conf`, set `listen_addresses` to listen on the PostgreSQL server’s interfaces:
+
+```
+listen_addresses = '0.0.0.0'
+```
+
+> [!NOTE]
+> `pg_hba.conf` controls which remote clients are allowed to connect and `listen_addresses` controls which addresses PostgreSQL binds to on the database server itself. See the PostgreSQL documentation for [listen_addresses](https://www.postgresql.org/docs/current/runtime-config-connection.html#GUC-LISTEN-ADDRESSES).
+> Do not use CIDR notation or the application server IP for `listen_addresses`. This setting must use `*`, `0.0.0.0`, or an IP address assigned to the PostgreSQL server itself.
