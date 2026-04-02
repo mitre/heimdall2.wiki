@@ -71,6 +71,14 @@ exit
 
 ## 5. Install project dependencies and generate backend env file
 
+> [!NOTE]
+> If you do not want to place your database credentials in the `.env` for security concerns, you can set them manually as environment variables before running the setup:
+
+>```bash
+>export DATABASE_USERNAME=<username>
+>export DATABASE_PASSWORD=<password>
+>```
+
 Make sure that these commands are executed in the root directory of the repository:
 
 ```bash
