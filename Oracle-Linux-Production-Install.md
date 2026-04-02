@@ -79,23 +79,22 @@ exit
 > export DATABASE_PASSWORD=<password>
 > export ADMIN_PASSWORD=<password>
 > ```
+(Make sure to set the DATABASE_USERNAME and DATABASE_PASSWORD fields with the values you set for PostgresDB in the previous step.)
 
-Make sure that these commands are executed in the root directory of the repository:
+Make sure that these commands are executed in the root directory of the repository to generate a new .env file for other environment variables:
 
 ```bash
 yarn install --frozen-lockfile
 ./setup-dev-env.sh
 ```
 
-Make sure to set the DATABASE_USERNAME and DATABASE_PASSWORD fields with the values you set for PostgresDB in the previous step.
-
-Then manually update `apps/backend/.env` to set `NODE_ENV=production`
+At a minimum, manually update `apps/backend/.env` to set `NODE_ENV=production`
 
 ```dotenv
 NODE_ENV=production
 ```
 
-For more info on configuration values see [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration).
+Additional configuration values can be set, see [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration).
 
 > [!NOTE]
 > The .env file in the root repository is for the Docker deployment of the Heimdall application. Running a local build will use the .env file in the `apps/backend` directory for the database configurations.
