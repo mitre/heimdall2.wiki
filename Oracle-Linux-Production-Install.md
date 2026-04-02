@@ -93,9 +93,6 @@ Then manually update `apps/backend/.env` to set `NODE_ENV=production`
 
 ```dotenv
 NODE_ENV=production
-DATABASE_USERNAME=<username>
-DATABASE_PASSWORD=<password>
-NGINX_HOST=<fqdn-or-hostname>
 ```
 
 For more info on configuration values see [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration).
