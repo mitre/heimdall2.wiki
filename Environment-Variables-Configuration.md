@@ -18,6 +18,7 @@ Heimdall is able to display a classification banner.
  - `NODE_ENV`: The environment you're deploying Heimdall in, for general deployment use `production` (No default, must be set)
  - `PORT`: The port that Heimdall starts up on. (Defaults to port `3000`)
  - `HTTPS_PROXY`: The proxy to use for HTTPS connections, ex. http://my.proxy.com:8000.  (No default) NOTE: setting this proxy will not apply to all network requests that Heimdall can do - you will likely need to set additional envvars to enable proxy usage in select areas.
+ - `EXTERNAL_URL`: The external URL for your Heimdall deployment, for example `https://heimdall.mitre.org`. (No default, must be set - ensure that the protocol (http vs https) is in the url too)
 
 **_Default administrator_**
  - `ADMIN_EMAIL`: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
@@ -96,9 +97,7 @@ Using alternative authentication providers will create a local user that will au
 #### If you would like support for another system, please open a feature request [here](https://github.com/mitre/heimdall2/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=Add%20___%20Authentication%20Support).
 
 > [!IMPORTANT] 
-> Most strategies has their own values for Client ID, Client Secret, and extras (detailed below).  However, when setting up alternate authentication, the `EXTERNAL_URL` (see example below) variable is required. 
-
- * `EXTERNAL_URL`: The external URL for your Heimdall deployment, for example `https://heimdall.mitre.org`. (No default, must be set - ensure that the protocol (http vs https) is in the url too)
+> Most strategies have their own values for Client ID, Client Secret, and extras (detailed below).  However, when setting up alternate authentication, the `EXTERNAL_URL` variable is required. 
 
 #### LDAP:
 The default values are centered towards Active Directory, but Heimdall will work with most standard LDAP setups.
