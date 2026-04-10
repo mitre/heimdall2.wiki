@@ -22,7 +22,7 @@ Follow the steps listed here to conduct a release for the SAF Heimdall applicati
     - If the cypress command fails (exit code 1) turn cypress checking off by setting the `CYPRESS_INSTALL_BINARY` variable on the terminal that the `yarn` command is being executed:
       - Windows: `set CYPRESS_INSTALL_BINARY=0`
       - Linux / Mac: `export CYPRESS_INSTALL_BINARY=0`
-4. Run `yarn build`.  This will build the latest version of the Tailwind CSS for inclusion within Heimdall / the HTML export.  Make sure to commit the changes! (changes are commit directly to master)
+4. Run `yarn run build`.  This will build the latest version of the Tailwind CSS for inclusion within Heimdall / the HTML export.  Make sure to commit the changes! (changes are commit directly to master)
      - use `git status` within the application's root directory to check for changes. If there are changes, use `git add <file1 file2 file3>` for all files that have changed, then `git commit -sm "<message>"` (Note: lerna will push changes in step 3)
 5. Check the repository to identify if there has been a commit in the `frontend` since the last release. If there were none, make a new commit in `frontend`.
      - **How to Check**: To check if a commit to the `frontend` has been done since the last release go to the [releases page](https://github.com/mitre/heimdall2/releases), check the Draft release commits to determine if any of them were for the `frontend` of the application.
