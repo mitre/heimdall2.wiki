@@ -181,7 +181,7 @@ listen_addresses = '0.0.0.0'
 
 ### 8.3 Offline Dependency and Build Workaround
 
-If package installation or Yarn commands behave unexpectedly in an offline environment, one option is to prepare the dependencies outside the restricted network and then transfer them in.
+If package installation or Yarn commands behave unexpectedly in an offline environment, one option is to prepare the dependencies outside the restricted network on a similar machine and then transfer them in.
 
 1. Build Heimdall2 on a connected system.
 
