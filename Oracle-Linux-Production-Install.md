@@ -1,5 +1,8 @@
 ## 1. Set up system dependencies
 
+> [!NOTE]
+> Heimdall requires FIPS to be disabled since it uses cryptographic algorithms that are not FIPS compliant.
+
 ```bash
 sudo dnf -y update
 
