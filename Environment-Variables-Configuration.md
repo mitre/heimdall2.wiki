@@ -1,9 +1,19 @@
 ## Configuration:
 
-All settings are contained within a `.env` file.  If doing a local/development deployment, then this file should be in the `./apps/backend/`.  If doing a Docker production deployment, the file should be in the root directory for Heimdall (`.`).  Locally declared environment variables will take precedence over variables defined in the `.env` file. If any setting described below is not present in either the `.env` file or in local environment variables, then a default value will be used if applicable.
+Nearly all settings are contained within a `.env` file.  If doing a local/development deployment, then this file should be in the `./apps/backend/`.  If doing a Docker production deployment, the file should be in the root directory for Heimdall (`.`).  Locally declared environment variables will take precedence over variables defined in the `.env` file. If any setting described below is not present in either the `.env` file or in local environment variables, then a default value will be used if applicable.
 
 > [!TIP]
 > Please see the `setup-dev-env.(sh/bat)` and `setup-docker-env.(sh/bat)` scripts use to build a partial `.env` basic configuration file.
+
+> [!IMPORTANT] 
+> The exceptions for settings that might not be within the `.env` file are for variables that affect the programming language runtime (ex. Node.js) directly.  In this case, you will need to export those variables directly yourself in the manner appropriate for your environment/operating system.
+
+### External variables
+ - `NODE_EXTRA_CA_CERTS`: A path to a certificates file.  "When set, the well known 'root' CAs (like VeriSign) will be extended with the extra certificates in file. The file should consist of one or more trusted certificates in PEM format." as per [Node.js's documentation](https://nodejs.org/api/cli.html#node_extra_ca_certsfile).  (No default, must be set if using non-well-known certificates such as self-signed certificates) 
+
+    NOTE: The Docker Compose and Helm chart orchestration solutions have mechanisms to either work around this trusted certificates issue or assign this variable, but bare-metal deployments of Heimdall will need to either work around this issue themselves (such as by updating the system certificates) or manually export this variable if it is necessary.  In a Linux environment, that will look like `export NODE_EXTRA_CA_CERTS=/path/to/certificates.pem`. 
+
+    NOTE: The file must be readable by the user that is running Node.js / Heimdall. 
 
 ### Services
 
@@ -17,7 +27,9 @@ Heimdall is able to display a classification banner.
 **_Node and environment_**
  - `NODE_ENV`: The environment you're deploying Heimdall in, for general deployment use `production` (No default, must be set)
  - `PORT`: The port that Heimdall starts up on. (Defaults to port `3000`)
- - `HTTPS_PROXY`: The proxy to use for HTTPS connections, ex. http://my.proxy.com:8000.  (No default) NOTE: setting this proxy will not apply to all network requests that Heimdall can do - you will likely need to set additional envvars to enable proxy usage in select areas.
+ - `HTTPS_PROXY`: The proxy to use for HTTPS connections, ex. http://my.proxy.com:8000.  (No default) 
+
+    NOTE: setting this proxy will not apply to all network requests that Heimdall can do - you will likely need to set additional envvars to enable proxy usage in select areas. 
  - `EXTERNAL_URL`: The external URL for your Heimdall deployment, for example `https://heimdall.mitre.org`. (No default, must be set - ensure that the protocol (http vs https) is in the url too)
 
 **_Default administrator_**
@@ -180,9 +192,13 @@ Use your own services supporting the [OpenID Connect Standard](https://openid.ne
  - `OIDC_USER_INFO_URL`: Your OIDC user info endpoint, for example: `https://sample.us.auth0.com/userinfo` (No default, must be set if using OIDC login)
  - `OIDC_CLIENTID`: Your OIDC Client ID (No default, must be set if using OIDC login)
  - `OIDC_CLIENT_SECRET`: Your OIDC Client Secret (No default, must be set if using OIDC login)
- - `OIDC_EXTERNAL_GROUPS`: Synchronize user groups from external OIDC provider; groups are not created automatically, users are only mapped into existing groups - true or false (defaults to false if not provided).  NOTE: Not recommended if you have any other authentication methods enabled.
+ - `OIDC_EXTERNAL_GROUPS`: Synchronize user groups from external OIDC provider; groups are not created automatically, users are only mapped into existing groups - true or false (defaults to false if not provided). 
+
+    NOTE: Not recommended if you have any other authentication methods enabled. 
  - `OIDC_USES_PKCE_S256`: Enable PKCE support with the code challenge method being `S256` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `plain` code challenge method)
- - `OIDC_USES_PKCE_PLAIN`: Enable PKCE support with the code challenge method being `plain` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `S256` code challenge method).  NOTE: If you have set both `OIDC_USES_PKCE_S256` and `OIDC_USES_PKCE_PLAIN`, then `OIDC_USES_PKCE_S256` takes priority.
+ - `OIDC_USES_PKCE_PLAIN`: Enable PKCE support with the code challenge method being `plain` (Defaults to false, must be set if using PKCE, must not be set if you want to use the `S256` code challenge method). 
+
+    NOTE: If you have set both `OIDC_USES_PKCE_S256` and `OIDC_USES_PKCE_PLAIN`, then `OIDC_USES_PKCE_S256` takes priority. 
  - `OIDC_USE_HTTPS_PROXY`: Enables proxy support when connecting with your OIDC provider.  (Defaults to false, requires the `HTTPS_PROXY` envvar also being set)
  - `OIDC_USES_VERIFIED_EMAIL`: Requires user accounts in your OIDC provider to have verified emails (Defaults to true)
 
