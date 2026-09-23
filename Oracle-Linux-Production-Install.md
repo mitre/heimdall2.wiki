@@ -102,7 +102,13 @@ Additional configuration values can be set, see [Environment Variables Configura
 > [!NOTE]
 > The .env file in the root repository is for the Docker deployment of the Heimdall application. Running a local build will use the .env file in the `apps/backend` directory for the database configurations.
 
-## 6. Create, migrate, and seed the database
+## 6. Build Heimdall
+
+```bash
+yarn build
+```
+
+## 7. Create, migrate, and seed the database
 
 ```bash
 yarn backend sequelize-cli db:create
@@ -110,10 +116,9 @@ yarn backend sequelize-cli db:migrate
 yarn backend sequelize-cli db:seed:all
 ```
 
-## 7. Build and start Heimdall in production
+## 8. Start Heimdall in production
 
 ```bash
-yarn build
 yarn start
 ```
 
