@@ -31,6 +31,7 @@ Heimdall is able to display a classification banner.
 
     NOTE: setting this proxy will not apply to all network requests that Heimdall can do - you will likely need to set additional envvars to enable proxy usage in select areas. 
  - `EXTERNAL_URL`: The external URL for your Heimdall deployment, for example `https://heimdall.mitre.org`. (No default, must be set - ensure that the protocol (http vs https) is in the url too)
+ - `UPGRADE_INSECURE_REQUESTS_DISABLED`: Enable when serving Heimdall in an HTTP-only environment - specifically, enabling this envvar will make Heimdall omit the upgrade-insecure-requests CSP response header thereby allowing Heimdall to pull its JS and CSS resources and display a GUI (if nothing is provided, defaults to false)
 
 **_Default administrator_**
  - `ADMIN_EMAIL`: Email for default admin user (if nothing is provided, defaults to admin@heimdall.local)>
