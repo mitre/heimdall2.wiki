@@ -65,3 +65,12 @@ Below are the some of known issues and how to remediate them.
 
 *NOTE* make sure to be in the heimdall2\apps\backend\node_modules\\@heimdall before creating the links
 </details>
+<details>
+  <summary>SSL Errors When Running In HTTP-Only Mode</summary>
+
+PROBLEM: The Heimdall app in HTTP-only mode does not render while the console displays SSL errors as Heimdall tries to pull down the JS and CSS bundles.
+
+<img width="800" height="471" alt="heimdall_ssl_protocol_error_upgrade_insecure_requests_failure" src="https://github.com/user-attachments/assets/0d537b8d-157e-4b67-916c-6e378f18fde8" />
+
+SOLUTION: Set the `UPGRADE_INSECURE_REQUESTS_DISABLED` envvar to `true` so that the UPGRADE_INSECURE_REQUESTS header is not set to its default state of being enabled.
+</details>
