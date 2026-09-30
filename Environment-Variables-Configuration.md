@@ -174,7 +174,7 @@ Okta integration is only successful with SSL enabled Heimdall deployments, i.e. 
 
 *During the process of adding a client application (Heimdall) to use the Okta APIs the `Client Id` and `Client Secret` values are generated.*
  - `OKTA_DOMAIN`: Your assigned Okta domain (No default, if using Okta login either this variable or `OKTA_ISSUER`, `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, and `OKTA_USER_INFO_URL` must be set)
- - `OKTA_ISSUER`: Your Okta base URL, for example: `https://domain.octa.com` (No default, if using Okta login either `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
+ - `OKTA_ISSUER_URL`: Your Okta base URL, for example: `https://domain.octa.com` (No default, if using Okta login either `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
  - `OKTA_AUTHORIZATION_URL`: Your Okta authorization endpoint, for example: `https://domain.octa.com/oauth2/v1/authorize` (No default, if using Okta login either `OKTA_ISSUER`, `OKTA_TOKEN_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
  - `OKTA_TOKEN_URL`: Your Okta token endpoint, for example: `https://domain.octa.com/oauth2/v1/token` (No default, if using Okta login either `OKTA_ISSUER`, `OKTA_AUTHORIZATION_URL`, `OKTA_USER_INFO_URL`, and this variable or `OKTA_DOMAIN` must be set)
  - `OKTA_USER_INFO_URL`: Your Okta user info endpoint, for example: `https://domain.octa.com/oauth2/v1/userinfo` (No default, if using Okta login either `OKTA_ISSUER`, `OKTA_AUTHORIZATION_URL`, `OKTA_TOKEN_URL`, and this variable or `OKTA_DOMAIN` must be set)
