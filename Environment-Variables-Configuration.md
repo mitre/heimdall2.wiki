@@ -67,8 +67,8 @@ Heimdall is able to display a classification banner.
 ***
 ### External Interfaces
 Heimdall is capable of connecting to external interfaces for the purposes of retrieving scans. Due to the [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) implemented by Heimdall Server it is necessary to provide the external host URL for each specific interface on the appropriate environment variable. The following variables are used for external interfaces:
- - `SPLUNK_HOST_URL`: The full Uniform Resource Locator (URL) without the port for the Splunk host, ex. `https://my.splunk.com`.
- - `TENABLE_HOST_URL`: The full URL for the Tenable.SC host, including port (defaults to :443 if the client doesn't specify one). For multiple allowed hosts, wrap the value in quotes and separate with newlines, e.g. 
+ - `SPLUNK_HOST_URL`: The full Uniform Resource Locator (URL) for the Splunk host, optionally including port (defaults to :8089 if the client doesn't specify one), ex. `https://my.splunk.com`.
+ - `TENABLE_HOST_URL`: The full URL for the Tenable.SC host, optionally including port (defaults to :443 if the client doesn't specify one). For multiple allowed hosts, wrap the value in quotes and separate with newlines, e.g. 
 ```
 TENABLE_HOST_URL='https://a.example.com
 https://b.example.com:8443'
