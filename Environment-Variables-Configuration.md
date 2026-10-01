@@ -39,8 +39,8 @@ Heimdall is able to display a classification banner.
  - `ADMIN_PASSWORD`: To specify an administrator password that will be used during initial setup. (Will generate a random password by default, it will only be shown to you during the initial setup)
 
 **_User account_**
- - `LOCAL_LOGIN_DISABLED`: If internal user login should be allowed, if not then only alternative authentication providers can be used, (if nothing provided, defaults to false)
- - `REGISTRATION_DISABLED`: If public user registration should be allowed, if not then only the administrator user can create users (defaults to false)
+ - `LOCAL_LOGIN_DISABLED`: If internal user login should be disallowed, in which case only alternative authentication providers can be used, (if nothing provided, defaults to false)
+ - `REGISTRATION_DISABLED`: If public user registration should be disallowed, in which case only the administrator user can create users (defaults to false)
  - `ONE_SESSION_PER_USER`: If users are only allowed to be logged in on one browser (defaults to `false`)
  - `JWT_SECRET`: JSON Web Token Secret, you can quickly generate this by running `openssl rand -hex 128` (No default, must be set)
  - `JWT_EXPIRE_TIME`: How long you want each user session to last (e.g 30m, 1h, 1d. Default is `60s`)
