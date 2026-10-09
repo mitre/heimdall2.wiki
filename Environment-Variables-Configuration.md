@@ -23,6 +23,9 @@ Heimdall is able to display a classification banner.
  - `CLASSIFICATION_BANNER_TEXT_COLOR`: The color of the text on the sensitivity classification banner, if enabled (defaults to white)
  - `CLASSIFICATION_BANNER_COLOR`: The color of the sensitivity classification banner, if enabled (defaults to red)
 
+Heimdall is able to display a warning banner on the file upload modal.
+ - `WARNING_BANNER`: If a warning banner on the upload banner should be shown to users, for example 'STAGING ENVIRONMENT RESULTS ONLY' (if nothing is provided, no banner is shown)
+
 #### Backend
 **_Node and environment_**
  - `NODE_ENV`: The environment you're deploying Heimdall in, for general deployment use `production` (No default, must be set)
