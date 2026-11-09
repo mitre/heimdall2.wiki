@@ -50,7 +50,9 @@ Heimdall is able to display a warning banner on the file upload modal.
 
 **_API_**
  - `API_KEY_SECRET`: API Key Token Secret (no default, API keys are disabled if this is not set)
- - `MAX_FILE_UPLOAD_SIZE`: The maximum size for evaluation uploads in megabytes (Defaults to `50`)
+ - `MAX_FILE_UPLOAD_SIZE`: The maximum per-file evaluation upload size in MiB (Defaults to `50`; disabled with `0`)
+ - `MAX_FILES_PER_UPLOAD`: The maximum number of files per evaluation upload (Defaults to `100`; disabled with `0`)
+ - `MAX_UPLOAD_FIELD_SIZE`: The maximum size of each text metadata field in MiB (Defaults to `1`; disabled with `0`)
 
 #### Database
  - `DATABASE_HOST`: The host where your PostgreSQL instance is running (Defaults to `127.0.0.1`)
@@ -65,7 +67,8 @@ Heimdall is able to display a warning banner on the file upload modal.
  - `DATABASE_SSL_CA`: Full path to SSL certificate authority OR the certificate authority itself (no default, must be set if using SSL)
 
 #### Reverse proxy
- - `NGINX_HOST`: Templated out as the 'server_name' for the NGINX configuration (no default, must be set if using the provided example NGINX configuration)
+ - `NGINX_HOST`: Templated out as the `server_name` for the NGINX configuration (no default, must be set if using the provided example NGINX configuration)
+ - `NGINX_CLIENT_MAX_BODY_SIZE`: Templated out as the `client_max_body_size` for the NGINX configuration (Defaults to `100m`; disabled with `0`)
 
 ***
 ### External Interfaces
