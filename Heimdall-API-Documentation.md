@@ -36,7 +36,7 @@ curl -F "data=@<Path to Evaluation File>" \
 |**-F "evaluationTags= ..."** |Set Tag(s) associated with this scan|
 |**-H  "Authorization: Api-Key ..."**|API Key value |
 
-**API `cURL` format to upload (POST) multiple files at once (up to 100) to Heimdall:**
+**API `cURL` format to upload (POST) multiple files at once (up to 100 by default) to Heimdall:**
 ```bash
 curl -F "data=@<Path to first evaluation File>" \
 -F "data=@<Path to second evaluation File>" ... \
